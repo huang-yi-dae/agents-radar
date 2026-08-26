@@ -1,49 +1,48 @@
-# Open-Source Trending Daily Report 2026-08-26
+# Open-Source Trends Daily Report 2026-08-26
 
-> Generated: 2026-08-26 02:30 (GMT+8) | Sources: GitHub Trending page + `gh search repos` across 6 AI topics (7-day window)
-> Data source: raw scrape, no LLM used. This report is produced by the agents-radar local automation; all writing was done by the executing agent.
+> Generated: 2026-08-26 02:30 (GMT+8)
+> Data source: GitHub Trending page + `gh search repos` across 6 AI topics (7-day window from 2026-08-19). No LLM was used.
+> This digest is produced by the agents-radar local automation. All summaries and writing are done by the executing agent — no external LLM API was called.
 
 ---
 
-## 1. GitHub Trending Today (top 15)
+## Open-Source Trends Overview
 
-> Note: the GitHub Trending page did not expose a "stars today" field, so the table lists repos and descriptions only — it does not represent daily star increments.
+# Open-Source Trends Daily Report (2026-08-26)
 
-| # | Repo | Description |
-|---|------|-------------|
-| 1 | [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) | Prompt as Code: industrial-grade GPT-Image2 prompt engine & template library (530+ reverse-engineered cases) |
-| 2 | [anthropics/claude-plugins-community](https://github.com/anthropics/claude-plugins-community) | Community plugin marketplace for Claude Cowork / Claude Code |
-| 3 | [apache/maka](https://github.com/apache/maka) | Apache Maka (Incubating): a local-first AI agent workspace |
-| 4 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | Multi-agent LLM financial trading framework |
-| 5 | [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | Self-organizing AI second brain for Obsidian + Claude Code |
-| 6 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | Learn it. Build it. Ship it: AI engineering from zero |
-| 7 | [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) | Your personal AI super-intelligence: a local-first brain that builds its own knowledge |
-| 8 | [basecamp/omarchy](https://github.com/basecamp/omarchy) | Beautiful, Modern & Opinionated Linux configuration |
-| 9 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 100+ open-source AI Agents / Agent Skills / RAG apps |
-| 10 | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md to improve Claude Code behavior, derived from Karpathy's style |
-| 11 | [openai/codex](https://github.com/openai/codex) | Lightweight coding agent that runs in your terminal |
-| 12 | [marin-community/marin](https://github.com/marin-community/marin) | Open-source framework for foundation-model R&D |
-| 13 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the laziest senior dev in the room |
-| 14 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | Official, Anthropic-managed directory of Claude Code plugins |
-| 15 | [asciimoo/hister](https://github.com/asciimoo/hister) | Your own search engine |
+## 1. GitHub Trending (daily)
 
-**Trend read**: today's board is dominated by the "Claude Code spillover ecosystem" — a community plugin marketplace (#2), the official plugin directory (#14), a Karpathy-style CLAUDE.md skill (#10), and an Obsidian second brain (#5) all extend Claude Code; the rest are "local-first agent workspaces" (apache/maka, openhuman) and vertical frameworks (TradingAgents for finance, ponytail for engineered thinking). Prompt engineering (awesome-gpt-image-2) and "learn AI engineering from scratch" still hold steady traffic.
+> Note: the trending page did not expose a "stars today" field this run, so projects are listed in ranking order without fabricated numbers.
 
-## 2. Hot AI-Topic Repos (updated in last 7 days, sorted by stars)
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) — Anthropic's officially maintained directory of high-quality Claude Code plugins.
+- [anthropics/claude-plugins-community](https://github.com/anthropics/claude-plugins-community) — Community plugin marketplace for Claude Cowork and Claude Code.
+- [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) — Self-organizing AI second brain for Obsidian + Claude Code.
+- [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) — A single CLAUDE.md derived from Karpathy's methodology to improve Claude Code behavior.
+- [apache/maka](https://github.com/apache/maka) — Apache (Incubating) local-first AI agent workspace.
+- [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) — Your local-first personal AI super-intelligence "brain."
+- [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) — GPT-Image2 industrial prompt engine and template library (530+ reverse-engineered cases).
+- [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) — Multi-Agent LLM financial trading framework.
+- [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) — 100+ open-source AI Agents, Agent Skills and RAG apps.
+- [basecamp/omarchy](https://github.com/basecamp/omarchy) — Beautiful, modern, opinionated Linux from Basecamp.
+- [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) — Learn it, build it, ship it for others.
+- [marin-community/marin](https://github.com/marin-community/marin) — Open-source framework for foundation-model research and development.
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — Makes your AI agent think like the laziest senior dev in the room.
+- [openai/codex](https://github.com/openai/codex) — OpenAI's lightweight terminal coding agent (long-standing trending resident).
+- [asciimoo/hister](https://github.com/asciimoo/hister) — Your own search engine.
 
-| Topic | Representative repos (stars) |
-|-------|------------------------------|
-| AI Agent frameworks | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) (236k), [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) (75k), [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) (75k) |
-| LLM (large models) | [affaan-m/ECC](https://github.com/affaan-m/ECC) (243k), [ollama/ollama](https://github.com/ollama/ollama) (179k), [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) (172k) |
-| RAG | [open-webui/open-webui](https://github.com/open-webui/open-webui) (150k), [langchain-ai/langchain](https://github.com/langchain-ai/langchain) (145k), [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) (92k) |
-| Vector databases | [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) (65k), [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) (59k), [run-llama/llama_index](https://github.com/run-llama/llama_index) (52k), [milvus-io/milvus](https://github.com/milvus-io/milvus) (46k) |
-| LLM models | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) (55k, train a 64M-param LLM from scratch in 2h), [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) (30k), [PocketFlow](https://github.com/The-Pocket/PocketFlow) (11k) |
-| Machine learning | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) (198k), [f/prompts.chat](https://github.com/f/prompts.chat) (168k), [huggingface/transformers](https://github.com/huggingface/transformers) (164k), [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) (104k), [pytorch/pytorch](https://github.com/pytorch/pytorch) (103k) |
+## 2. Topic Search Signals (7-day window, sorted by stars)
 
-> Reading note: results above match the topic, have a push in the last 7 days, and are sorted by stars — they reflect **sustained-interest AI-topic repos, not daily new stars**. Note `claude-mem` (persistent context) and `minimind` (train a small model from scratch) entering the high-star zone, echoing the "session persistence" push across CLI/Claw repos.
+| Topic | Representative repos (stars) | Signal |
+|-------|------------------------------|--------|
+| AI Agent frameworks | hermes-agent (236k), learn-claude-code (75k), Agent-Reach (75k), career-ops (68k) | agent harness + Claude Code learning material stay hot |
+| LLM | ECC (243k), hermes-agent (236k), AutoGPT (186k), ollama (179k), firecrawl (172k) | agent-harness perf optimization + self-hosted inference (ollama now serves Kimi-K2.6/GLM-5.2) |
+| RAG | open-webui (149k), langchain (144k), awesome-llm-apps (134k), claude-mem (91k) | persistent context (claude-mem) enters mainstream view |
+| Vector DB | anything-llm (65k), meilisearch (59k), llm-app (58k), llama_index (51k), milvus (45k) | hybrid search / enterprise RAG pipeline templates |
+| LLM models | minimind (55k), ScrapeGraphAI (29k), PocketFlow (11k) | train small models from scratch + 100-line LLM frameworks |
+| Machine Learning | tensorflow (197k), prompts.chat (167k), transformers (164k), LLMs-from-scratch (103k), pytorch (102k) | classic ML frameworks remain evergreen |
 
-## 3. Cross-cutting Summary
+## 3. Key Observations
 
-- **Claude Code spillover is the single biggest trend gravity**: plugin marketplaces (community + official), skill libraries, second brains, and CLAUDE.md derivatives all hit the board at once — the ecosystem is moving from "a tool" to "composable workflow assets".
-- **Local-first is back**: apache/maka, openhuman, and claude-obsidian all lead with local/privacy-first positioning, echoing the "trusted sandbox execution"议题 on the CLI side at the product level.
-- **"Memory / persistence" is a cross-layer consensus**: from claude-mem on Trending to high-star RAG repos to session-persistence PRs in every CLI/Claw — the whole stack is pouring the "controllable state" foundation.
+1. **The Claude Code plugin ecosystem erupted today**: the official `claude-plugins-official` directory and the `claude-plugins-community` marketplace both hit trending, joined by `claude-obsidian`, `andrej-karpathy-skills`, and `learn-claude-code`. Claude Code's "plugins / skills / second-brain" toolchain is today's clearest hotspot — Anthropic is expanding Claude Code from a single CLI into an extensible platform.
+2. **Local-first AI workspaces arrived in a batch**: apache/maka, openhuman, and omarchy point to a "local-first, privacy-first" AI workspace trend, echoing the OpenClaw ecosystem's "household edge mesh" direction.
+3. **Agent-harness performance optimization is the hidden thread**: ECC (agent harness perf system, 243k) and hermes-agent (236k) top both the LLM and Agent charts, signaling the community's focus shifting from "can it run" to "does it run fast and cheap."
