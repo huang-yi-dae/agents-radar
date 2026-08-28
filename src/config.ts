@@ -92,6 +92,7 @@ const DEFAULT_CLI_REPOS: RepoConfig[] = [
   { id: "kimi-cli", repo: "MoonshotAI/kimi-cli", name: "Kimi Code CLI" },
   { id: "opencode", repo: "anomalyco/opencode", name: "OpenCode" },
   { id: "qwen-code", repo: "QwenLM/qwen-code", name: "Qwen Code" },
+  { id: "deepseek-harness", repo: "deepseek-ai/deepseek-harness", name: "DeepSeek Harness" },
 ];
 
 /** Default skills repository. */

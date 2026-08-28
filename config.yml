@@ -29,6 +29,9 @@ cli_repos:
   - id: qwen-code
     repo: QwenLM/qwen-code
     name: Qwen Code
+  - id: deepseek-harness
+    repo: deepseek-ai/deepseek-harness
+    name: DeepSeek Harness
 
 # ── Claude Code Skills ────────────────────────────────────────────────────────
 # Tracked separately without a date filter, sorted by community engagement.
