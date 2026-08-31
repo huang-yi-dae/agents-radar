@@ -6,7 +6,1692 @@
     <description>AI 开源生态每日简报 · Daily AI ecosystem digest</description>
     <language>zh-CN</language>
     <atom:link href="https://huang-yi-dae.github.io/agents-radar/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 30 Aug 2026 05:10:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 31 Aug 2026 11:24:54 +0000</lastBuildDate>
+    <item>
+      <title>AI CLI 工具社区动态日报 2026-08-31</title>
+      <link>https://huang-yi-dae.github.io/agents-radar/#2026-08-31/ai-cli</link>
+      <guid isPermaLink="true">https://huang-yi-dae.github.io/agents-radar/#2026-08-31/ai-cli</guid>
+      <pubDate>Mon, 31 Aug 2026 00:00:00 +0000</pubDate>
+      <description>AI CLI 工具社区动态日报（2026-08-31） 生成时间：2026-08-31 02:30 CST ｜ 数据窗口：2026-08-30 00:00 UTC 起近 24h 本报告由 agents-radar 自动化代理人工撰写，全程不调用任何外部大模型 API。 ⭐ 信息来源：8 个 AI 编码 CLI 工具 + Claude Code Skills（DeepSeek Harness 持续在榜）。 说明：下表「活跃 Issue / PR」为 GitHub 近 24h 窗口内被创建或更新的条目数（API 上限 100，达上限即记为 ≥100）。 今日总览 今日 CLI 圈两条主线：① Codex 连发三个 alpha（rust-v0.152.0-alpha.4/5/6，其中 alpha.6 与 alpha.5 均在今日），迭代节奏重新提速；② OpenCode 的 [FEATURE] 原生 session goals /goal（#27167，139👍/77💬）成为全场互动最高的功能请求，社区对「目标驱动型 agent」的渴望明确。Claude Code 今日无新发版（仍 v2...</description>
+      <content:encoded><![CDATA[<h1>AI CLI 工具社区动态日报（2026-08-31）</h1>
+<blockquote>
+<p>生成时间：2026-08-31 02:30 CST ｜ 数据窗口：2026-08-30 00:00 UTC 起近 24h
+本报告由 agents-radar 自动化代理人工撰写，全程不调用任何外部大模型 API。
+⭐ 信息来源：8 个 AI 编码 CLI 工具 + Claude Code Skills（DeepSeek Harness 持续在榜）。
+说明：下表「活跃 Issue / PR」为 GitHub 近 24h 窗口内被创建或更新的条目数（API 上限 100，达上限即记为 ≥100）。</p>
+</blockquote>
+<h2>今日总览</h2>
+<p>今日 CLI 圈两条主线：<strong>① Codex 连发三个 alpha（rust-v0.152.0-alpha.4/5/6，其中 alpha.6 与 alpha.5 均在今日）</strong>，迭代节奏重新提速；<strong>② OpenCode 的 <code>[FEATURE] 原生 session goals /goal</code>（#27167，139👍/77💬）成为全场互动最高的功能请求</strong>，社区对「目标驱动型 agent」的渴望明确。Claude Code 今日无新发版（仍 v2.1.251），但桌面端崩溃（Windows MSIX 自动更新覆盖运行中的 claude.exe）与一处名为 <code>heron_brook</code> 的 prompt 段注入 bug（#80988，66👍/36💬）集中爆发。Qwen Code 以 20 个 PR、评论密度全场最高（#9607 单条 116💬）继续平台化狂奔；Kimi 连续约 46 天无发版。国产 CLI（Kimi / OpenCode / Qwen / DeepSeek）占 8 席中 4 席格局不变。</p>
+<h2>工具动态对比表</h2>
+<table>
+<thead>
+<tr>
+<th>工具</th>
+<th>最新版本（窗口内）</th>
+<th>窗口活跃 Issue</th>
+<th>窗口活跃 PR</th>
+<th>活跃度</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Claude Code</td>
+<td>v2.1.251 (08-28)</td>
+<td>100</td>
+<td>0</td>
+<td>🔥 高</td>
+</tr>
+<tr>
+<td>OpenAI Codex</td>
+<td>rust-v0.152.0-alpha.6/.5/.4 (08-31/30)</td>
+<td>100</td>
+<td>1</td>
+<td>🔥 高</td>
+</tr>
+<tr>
+<td>GitHub Copilot CLI</td>
+<td>v1.0.82 (08-29)</td>
+<td>13</td>
+<td>0</td>
+<td>🟠 中</td>
+</tr>
+<tr>
+<td>Kimi Code CLI</td>
+<td>1.49.0 (07-16)</td>
+<td>3</td>
+<td>0</td>
+<td>🔴 静默</td>
+</tr>
+<tr>
+<td>OpenCode</td>
+<td>v1.18.25 (08-28)</td>
+<td>100</td>
+<td>19</td>
+<td>🔥 高</td>
+</tr>
+<tr>
+<td>Qwen Code</td>
+<td>v0.22.3-nightly (08-29)</td>
+<td>100</td>
+<td>20</td>
+<td>🔥 高</td>
+</tr>
+<tr>
+<td><strong>DeepSeek Harness</strong> ⭐</td>
+<td>dsh-v0.1.2-alpha.2 (08-30)</td>
+<td>0</td>
+<td>0</td>
+<td>🟡 在榜</td>
+</tr>
+<tr>
+<td>Gemini CLI</td>
+<td>v0.59.0-nightly (08-31)</td>
+<td>100</td>
+<td>0</td>
+<td>🟡 低</td>
+</tr>
+</tbody></table>
+<h2>各工具详情</h2>
+<h3>Claude Code（anthropics/claude-code）</h3>
+<ul>
+<li><strong>发版</strong>：窗口内无新发版，最新仍为 v2.1.251（08-28），日更节奏暂歇。</li>
+<li>🔴 <strong><code>heron_brook</code> prompt 段注入（高互动）</strong>：#80988「v2.1.219 的 <code>heron_brook</code> prompt 段注入『不要调用 AgentTool……』指令」⭐66 💬36 —— 系统 prompt 段硬性抑制子 Agent 调用，被用户质疑「反向削弱多 agent 编排能力」；这是近期最值得关注的内部行为回归。</li>
+<li>🔴 <strong>桌面端崩溃集中（Windows MSIX 自动更新）</strong>：<ul>
+<li>#85199「Claude Desktop 反复崩溃，需『高级选项 → 修复』」⭐6 💬43；</li>
+<li>#83932「Windows 自动更新直接覆盖运行中的 claude.exe + CoworkVMService（0x800…）」⭐0 💬17；</li>
+<li>#81992「反复进入『Modified, NeedsRemediation』状态无法启动」⭐0 💬15；</li>
+<li>#81306「崩溃卡死 MSIX 包，需手动重装」、#82134「自动更新在 hang 时损坏包注册」。</li>
+</ul>
+</li>
+<li>#83403「浏览器预览渲染 Cloudflare Turnstile 时 Desktop 崩溃」⭐3 💬17；#60562「服务端限流破坏并行 agent 工作流，请求透明化」⭐4 💬6。</li>
+<li><strong>结论</strong>：Claude Code 桌面端的「自动更新覆盖运行进程 + 包注册损坏」是 Windows 用户的高频痛点；<code>heron_brook</code> 抑制 AgentTool 的回归值得所有多 agent 编排用户警惕。</li>
+</ul>
+<h3>OpenAI Codex（openai/codex）</h3>
+<ul>
+<li><strong>发版</strong>：<strong>连发三个 alpha —— rust-v0.152.0-alpha.4（08-30）、alpha.5 与 alpha.6（均 08-31）</strong>，预发布通道重新提速（继 08-29 稳定版 v0.151.0 之后）。</li>
+<li>🔥 <strong>TUI 输出可读性</strong>：#39903「增加选项禁用『Ran N commands』折叠、始终展示已执行命令」⭐70 💬52 —— 全场互动最高的 issue，透明化执行过程是高频诉求。</li>
+<li><strong>容量与调度</strong>：#28507「所选模型容量已满，请换模型」⭐40 💬43；#38350「周期性定时任务成功执行后自动禁用」⭐0 💬58（评论极高，自动化稳定性问题）。</li>
+<li><strong>多 agent 管理</strong>：#22321「增加 Agent View 在 TUI 中统一管理多个 Codex agent」⭐42 💬15。</li>
+<li><strong>Windows / 接入</strong>：#41049「code-mode host 在握手阶段退出，5.6 模型不工作」⭐1 💬43；#25828「Codex 手机验证 bug，无法发送验证码」⭐5 💬29；#41290「[Windows][WSL] 切换账户后项目创建/删除失败」⭐8 💬19；#14708「Ctrl+C 立即退出，请求双击确认或非退出行为」⭐20 💬7。</li>
+<li><strong>结论</strong>：Codex 在稳定版落地后迅速回到高频 alpha 节奏，TUI 透明化与定时任务稳定性是当前最突出的两条反馈线。</li>
+</ul>
+<h3>GitHub Copilot CLI（github/copilot-cli）</h3>
+<ul>
+<li><strong>发版</strong>：最新 v1.0.82（08-29 稳定），窗口内无新发版。</li>
+<li>窗口内 13 issue / 0 PR，整体偏修复：<ul>
+<li>#4027「工具 &#39;str_replace&#39; 不存在」⭐13 💬1（最高赞）；</li>
+<li>#1285「组织级 Agent 不显示」⭐9 💬8；</li>
+<li>#4612「失控的 FileWatch host-event 循环冻结 TUI 并将调试日志撑到 13 GB」⭐1 💬8（与 08-28 同源问题，仍未根治）；</li>
+<li>#2369「无法滚动查看长结果」、#2861「compaction 失败：模型返回空响应」、#3978「切到 BYOK 后错误切回旧模型」、#4594「自定义 agent 的 web/search 别名绑定 0 工具（CLI 1.0.81-9）」、#4660「Remote ADO MCP 在 v1.0.81 WAM 下 OAuth 失败」。</li>
+</ul>
+</li>
+</ul>
+<h3>Kimi Code CLI（MoonshotAI/kimi-cli）</h3>
+<ul>
+<li>最新稳定版仍为 1.49.0（07-16），窗口内 3 条 issue，连续约 46 天无新发版，持续静默。</li>
+<li>#2629「UnicodeEncodeError: &#39;gbk&#39; codec 无法编码 &#39;\u0133&#39;」—— Windows GBK 编码老问题；</li>
+<li>#2628「模型发出 Read 工具调用而非 Write/Edit（文本说『正在调用 Write』）」；</li>
+<li>#2627「Remote Control 登录在 iPadOS 16.6 无法开始」。</li>
+</ul>
+<h3>OpenCode（anomalyco/opencode）</h3>
+<ul>
+<li><strong>发版</strong>：最新 v1.18.25（08-28），窗口内无新发版。</li>
+<li><strong>31 新 issue + 19 PR</strong>，亮点：<ul>
+<li>🔥 #27167「[FEATURE] 原生 session goals，支持 /goal」⭐139 💬77 —— <strong>全场互动最高的功能请求</strong>，明确指向「目标驱动型 agent」；</li>
+<li>#20235「[FEATURE] 请求 GitHub Copilot 自动模型路由 API 接入 + chat.model 插件」⭐29 💬9（对标 Copilot 路由能力）；</li>
+<li>#19130「Windows ARM64 原生：OpenTUI 因 bun:ffi dlopen TinyCC 失败无法初始化」⭐13 💬22；</li>
+<li>#25038「长时 shell 命令（如 Gradle 构建）即便 BUILD SUCCESSFUL 后仍 hang」⭐10 💬13；</li>
+<li>#20902「bash 工具在命令派生子进程时 hang」⭐9 💬10；</li>
+<li>#21658「模型触达输出 token 上限时自动续写（finish_reason: &#39;length&#39;）」⭐12 💬4；#17471「Azure AI Foundry Microsoft Entra (OAuth) 鉴权」⭐12 💬4；</li>
+<li>PR #41496「fix(tui): 展示嵌套子 agent 链的权限提示」⭐2 💬11。</li>
+</ul>
+</li>
+</ul>
+<h3>Qwen Code（QwenLM/qwen-code）</h3>
+<ul>
+<li><strong>发版</strong>：v0.22.3-nightly（08-29）。</li>
+<li><strong>20 PR、评论密度全场最高</strong>，重点 PR（互动）：<ul>
+<li>#9607「fix(core): 降级平衡内联思考块而非让整轮失败」💬116；</li>
+<li>#9441「fix(core): 当 PreToolUse hook 返回 ask 时展示编辑 diff」💬88；</li>
+<li>#9590「feat: 支持 provider-aware 推理控制」💬52；</li>
+<li>#8583「feat(web-shell): 实验性 session 工作流驾驶舱」💬49；</li>
+<li>#9768「feat(review): 把 coverage 做成密封、分类的账本」💬48；</li>
+<li>#10429「fix(ci): 恢复因 head 移动/503/draft 丢失的 /resolve 请求」💬46；</li>
+<li>#9940「fix(review): 把已带出的 findings 回帖到其线程并 resolve 已修复项」💬40；</li>
+<li>#9466「refactor: 把 rewind 映射锚定到稳定 prompt 身份」💬40。</li>
+</ul>
+</li>
+<li><strong>结论</strong>：Qwen Code 继续沿「思考块降级 + web-shell 工作流驾驶舱 + 推理控制 + code review 账本」的平台化路线狂奔，工程密度惊人。</li>
+</ul>
+<h3>DeepSeek Harness ⭐（deepseek-ai/deepseek-harness，CLI 名 <code>dsh</code>）</h3>
+<ul>
+<li>持续在榜。MIT 许可、TypeScript monorepo，DeepSeek 官方开源编码智能体运行时（对标 Claude Code / OpenCode）。</li>
+<li>窗口内无新 issue/PR，但<strong>有预发布 dsh-v0.1.2-alpha.2（08-30）</strong>，社区活动集中在 releases 与 Discussions。</li>
+</ul>
+<h3>Gemini CLI（google-gemini/gemini-cli）</h3>
+<ul>
+<li><strong>发版</strong>：v0.59.0-nightly（08-31 / 08-30）—— 仅 nightly，无新稳定版。</li>
+<li>窗口内 100 活跃 / 2 新 issue，集中在 agent 可靠性与路线图：<ul>
+<li>#3132「[Agents] Post V1.0 Work」⭐50 💬45 —— 高赞 agent 路线规划；</li>
+<li>#21409「Generalist agent 卡死」⭐8 💬8；#22323「Subagent 在 MAX_TURNS 后恢复被报成 GOAL success，掩盖中断」⭐2 💬13；</li>
+<li>#19873「用零依赖 OS 沙箱 + 执行后做模型 bash affinity」⭐1 💬8。</li>
+</ul>
+</li>
+</ul>
+<h2>Claude Code Skills（anthropics/skills）</h2>
+<ul>
+<li>窗口内 8 活跃 / 2 新 issue / 2 新 PR：<ul>
+<li>#1691 / #1692「WATERMARK REMOVER」—— 一个去水印工具 skill（引来社区讨论）；</li>
+<li>#1696「fix(skill-creator): 解决 Windows 评估 harness 管道读取与探针命令」、#1694「[skill-creator] Trigger-eval harness 在 Windows 上因 select() 管道静默损坏」—— Windows 兼容线持续；</li>
+<li>#1571「Add autoplex: 自主多阶段计划执行 skill」；#1681「fix(skill-creator): 支持直接执行 package_skill.py」；#87「docx skill 增加嵌套表格提取」。</li>
+</ul>
+</li>
+</ul>
+<h2>横向观察</h2>
+<ol>
+<li><strong>Codex 重回高频 alpha 节奏</strong>：稳定版 v0.151.0（08-29）落地后仅隔一天就连发三个 alpha（v0.152.0-alpha.4/5/6），迭代明显提速，对评估多编码 agent 的大鹅是活跃度信号。</li>
+<li><strong>目标驱动型 agent 成共识诉求</strong>：OpenCode #27167（/goal，139👍）与 Codex #22321（Agent View 多 agent 管理）共同指向「让 agent 带目标、可编排多个子 agent」的产品方向。</li>
+<li><strong>Claude Code 桌面端脆弱性集中暴露</strong>：Windows MSIX 自动更新覆盖运行进程 + 包注册损坏 + <code>heron_brook</code> 抑制 AgentTool 的 prompt 回归，三者叠加值得 Windows 用户与多 agent 编排者警惕。</li>
+<li><strong>国产 CLI 两极化加剧</strong>：Qwen / OpenCode 高频贡献领跑，Kimi 静默 46 天、DeepSeek Harness 仅有 alpha 预发布无社区 PR——国产阵营内部活跃度分化明显。</li>
+</ol>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>AI CLI Tools Digest 2026-08-31</title>
+      <link>https://huang-yi-dae.github.io/agents-radar/#2026-08-31/ai-cli-en</link>
+      <guid isPermaLink="true">https://huang-yi-dae.github.io/agents-radar/#2026-08-31/ai-cli-en</guid>
+      <pubDate>Mon, 31 Aug 2026 00:00:00 +0000</pubDate>
+      <description>AI CLI Tools Daily Report (2026-08-31) Generated: 2026-08-31 02:30 CST ｜ Window: last 24h from 2026-08-30 00:00 UTC Written by the agents-radar automation agent — no external LLM API is called. Sources: 8 AI coding CLI tools + Claude Code Skills (DeepSeek Harness tracked). Note: &amp;quot;Active Issues / PRs&amp;quot; = items created or updated in the 24h window (GitHub caps at 100; &amp;quot;100&amp;quot; means ≥100). Today&amp;#39;s Overview Two threads dominate today&amp;#39;s CLI landscape: ① Codex shipped three al...</description>
+      <content:encoded><![CDATA[<h1>AI CLI Tools Daily Report (2026-08-31)</h1>
+<blockquote>
+<p>Generated: 2026-08-31 02:30 CST ｜ Window: last 24h from 2026-08-30 00:00 UTC
+Written by the agents-radar automation agent — no external LLM API is called.
+Sources: 8 AI coding CLI tools + Claude Code Skills (DeepSeek Harness tracked).
+Note: &quot;Active Issues / PRs&quot; = items created or updated in the 24h window (GitHub caps at 100; &quot;100&quot; means ≥100).</p>
+</blockquote>
+<h2>Today&#39;s Overview</h2>
+<p>Two threads dominate today&#39;s CLI landscape: <strong>① Codex shipped three alphas in a row — <code>rust-v0.152.0-alpha.4</code> (08-30) plus <code>alpha.5</code> and <code>alpha.6</code> (both 08-31)</strong> — iteration pace is re-accelerating; <strong>② OpenCode&#39;s <code>[FEATURE] native session goals via /goal</code> (#27167, 139👍/77💬) became the most-discussed feature request of the day</strong>, signaling clear community appetite for goal-driven agents. Claude Code shipped no new release today (still v2.1.251), but Desktop crashes (Windows MSIX auto-update overwriting the running claude.exe) and a prompt-section injection bug named <code>heron_brook</code> (#80988, 66👍/36💬) surfaced together. Qwen Code leads contributions again with 20 PRs and the highest comment density (#9607 alone at 116💬); Kimi has now gone ~46 days without a release. The 4-of-8 domestic CLI lineup (Kimi / OpenCode / Qwen / DeepSeek) holds.</p>
+<h2>Tool Comparison</h2>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Latest (window)</th>
+<th>Active Issues</th>
+<th>Active PRs</th>
+<th>Activity</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Claude Code</td>
+<td>v2.1.251 (08-28)</td>
+<td>100</td>
+<td>0</td>
+<td>🔥 High</td>
+</tr>
+<tr>
+<td>OpenAI Codex</td>
+<td>rust-v0.152.0-alpha.6/.5/.4 (08-31/30)</td>
+<td>100</td>
+<td>1</td>
+<td>🔥 High</td>
+</tr>
+<tr>
+<td>GitHub Copilot CLI</td>
+<td>v1.0.82 (08-29)</td>
+<td>13</td>
+<td>0</td>
+<td>🟠 Med</td>
+</tr>
+<tr>
+<td>Kimi Code CLI</td>
+<td>1.49.0 (07-16)</td>
+<td>3</td>
+<td>0</td>
+<td>🔴 Silent</td>
+</tr>
+<tr>
+<td>OpenCode</td>
+<td>v1.18.25 (08-28)</td>
+<td>100</td>
+<td>19</td>
+<td>🔥 High</td>
+</tr>
+<tr>
+<td>Qwen Code</td>
+<td>v0.22.3-nightly (08-29)</td>
+<td>100</td>
+<td>20</td>
+<td>🔥 High</td>
+</tr>
+<tr>
+<td><strong>DeepSeek Harness</strong> ⭐</td>
+<td>dsh-v0.1.2-alpha.2 (08-30)</td>
+<td>0</td>
+<td>0</td>
+<td>🟡 Tracked</td>
+</tr>
+<tr>
+<td>Gemini CLI</td>
+<td>v0.59.0-nightly (08-31)</td>
+<td>100</td>
+<td>0</td>
+<td>🟡 Low</td>
+</tr>
+</tbody></table>
+<h2>Per-Tool Details</h2>
+<h3>Claude Code (anthropics/claude-code)</h3>
+<ul>
+<li><strong>Release</strong>: none in window; latest still v2.1.251 (08-28).</li>
+<li>🔴 <strong><code>heron_brook</code> prompt-section injection (high engagement)</strong>: #80988 &quot;v2.1.219 <code>heron_brook</code> prompt section injects &#39;Do not call the AgentTool…&#39; instructions&quot; ⭐66 💬36 — a system-prompt section hard-suppresses sub-agent invocation, questioned as &quot;inversely weakening multi-agent orchestration&quot;; the most noteworthy internal-behavior regression of late.</li>
+<li>🔴 <strong>Desktop crashes clustered (Windows MSIX auto-update)</strong>:<ul>
+<li>#85199 &quot;Claude Desktop repeatedly crashes, needs &#39;Advanced Options → Repair&#39;&quot; ⭐6 💬43;</li>
+<li>#83932 &quot;Windows auto-update overwrites running claude.exe + CoworkVMService (0x800…)&quot; ⭐0 💬17;</li>
+<li>#81992 &quot;repeatedly enters &#39;Modified, NeedsRemediation&#39; state and won&#39;t launch&quot; ⭐0 💬15;</li>
+<li>#81306 &quot;crash wedges the MSIX package, manual reinstall needed&quot;; #82134 &quot;auto-update corrupts package registration while hung&quot;.</li>
+</ul>
+</li>
+<li>#83403 &quot;Desktop crashes when browser preview renders Cloudflare Turnstile&quot; ⭐3 💬17; #60562 &quot;server-side rate limits break parallel agent workflows, request transparency&quot; ⭐4 💬6.</li>
+<li><strong>Takeaway</strong>: the &quot;auto-update overwrites running process + package-registration corruption&quot; pair is a high-frequency Windows pain point; the <code>heron_brook</code> AgentTool-suppression regression warrants attention from all multi-agent orchestrators.</li>
+</ul>
+<h3>OpenAI Codex (openai/codex)</h3>
+<ul>
+<li><strong>Release</strong>: <strong>three alphas in a row — <code>rust-v0.152.0-alpha.4</code> (08-30), <code>alpha.5</code> and <code>alpha.6</code> (both 08-31)</strong> — the pre-release channel re-accelerates (after the stable v0.151.0 on 08-29).</li>
+<li>🔥 <strong>TUI output readability</strong>: #39903 &quot;add option to disable &#39;Ran N commands&#39; collapsing and always show executed commands&quot; ⭐70 💬52 — top interaction overall; transparent execution is a frequent ask.</li>
+<li><strong>Capacity &amp; scheduling</strong>: #28507 &quot;Selected model is at capacity, please try a different model&quot; ⭐40 💬43; #38350 &quot;recurring scheduled tasks disable themselves after successful runs&quot; ⭐0 💬58 (very high comments — automation stability).</li>
+<li><strong>Multi-agent management</strong>: #22321 &quot;Add an Agent View for managing multiple Codex agents from the TUI&quot; ⭐42 💬15.</li>
+<li><strong>Windows / onboarding</strong>: #41049 &quot;code-mode host exited during handshake; 5.6 model not working&quot; ⭐1 💬43; #25828 &quot;Codex phone-verification bug, cannot send code&quot; ⭐5 💬29; #41290 &quot;[Windows][WSL] project create/remove fail after switching account&quot; ⭐8 💬19; #14708 &quot;Ctrl+C exits immediately; request double-press confirm or non-exit&quot; ⭐20 💬7.</li>
+<li><strong>Takeaway</strong>: after the stable release Codex quickly returns to a high-frequency alpha cadence; TUI transparency and scheduled-task stability are the two sharpest feedback lines.</li>
+</ul>
+<h3>GitHub Copilot CLI (github/copilot-cli)</h3>
+<ul>
+<li><strong>Release</strong>: latest v1.0.82 (stable 08-29); no new release in window.</li>
+<li>13 issues / 0 PRs — mostly fixes: #4027 &quot;Tool &#39;str_replace&#39; does not exist&quot; ⭐13; #1285 &quot;Organisation level Agent not showing up&quot; ⭐9 💬8; #4612 &quot;Runaway FileWatch host-event loop freezes TUI and grows debug log to 13 GB&quot; ⭐1 💬8 (same root cause as 08-28, still unfixed); #2369 &quot;cannot scroll to view long results&quot;; #2861 &quot;compaction failed: empty model response&quot;; #3978 &quot;switches back to previous model after BYOK&quot;; #4594 &quot;custom agent web/search aliases bind zero tools (CLI 1.0.81-9)&quot;; #4660 &quot;Remote ADO MCP OAuth fails in v1.0.81 WAM&quot;.</li>
+</ul>
+<h3>Kimi Code CLI (MoonshotAI/kimi-cli)</h3>
+<ul>
+<li>Still 1.49.0 (07-16); 3 issues in window; ~46 days silent. #2629 &quot;UnicodeEncodeError: &#39;gbk&#39; codec can&#39;t encode &#39;\u0133&#39;&quot; (Windows GBK); #2628 &quot;model emits Read tool calls instead of Write/Edit (text says &#39;calling Write&#39;)&quot;; #2627 &quot;Remote Control login fails to start on iPadOS 16.6&quot;.</li>
+</ul>
+<h3>OpenCode (anomalyco/opencode)</h3>
+<ul>
+<li><strong>Release</strong>: latest v1.18.25 (08-28); no new release in window.</li>
+<li><strong>31 new issues + 19 PRs</strong>: <ul>
+<li>🔥 #27167 &quot;[FEATURE] native session goals with /goal&quot; ⭐139 💬77 — <strong>most-discussed feature request of the day</strong>, clearly pointing at goal-driven agents;</li>
+<li>#20235 &quot;[FEATURE] request GitHub Copilot auto model routing API + chat.model plugin&quot; ⭐29 💬9;</li>
+<li>#19130 &quot;Windows ARM64 native: OpenTUI fails to init, bun:ffi dlopen TinyCC error&quot; ⭐13 💬22;</li>
+<li>#25038 &quot;long-running shell (e.g. Gradle build) hangs even after BUILD SUCCESSFUL&quot; ⭐10 💬13;</li>
+<li>#20902 &quot;bash tool hangs when command spawns background child&quot; ⭐9 💬10;</li>
+<li>#21658 &quot;auto-continue when model hits output token limit (length)&quot; ⭐12 💬4; #17471 &quot;Azure AI Foundry Microsoft Entra (OAuth) auth&quot; ⭐12 💬4;</li>
+<li>PR #41496 &quot;fix(tui): show permission prompts from nested subagent chains&quot; ⭐2 💬11.</li>
+</ul>
+</li>
+</ul>
+<h3>Qwen Code (QwenLM/qwen-code)</h3>
+<ul>
+<li><strong>Release</strong>: v0.22.3-nightly (08-29).</li>
+<li><strong>20 PRs, highest comment density</strong>: #9607 &quot;fix(core): demote balanced inline thinking blocks instead of failing the turn&quot; 💬116; #9441 &quot;fix(core): show edit diffs when a PreToolUse hook returns ask&quot; 💬88; #9590 &quot;feat: support provider-aware reasoning controls&quot; 💬52; #8583 &quot;feat(web-shell): experimental session workflow cockpit&quot; 💬49; #9768 &quot;feat(review): make coverage a sealed, classified ledger&quot; 💬48; #10429 &quot;fix(ci): recover /resolve requests lost to moved heads/503/draft&quot; 💬46; #9940 &quot;fix(review): reply carried findings into their thread, resolve fixed&quot; 💬40; #9466 &quot;refactor: anchor rewind mapping to stable prompt identity&quot; 💬40.</li>
+<li><strong>Takeaway</strong>: Qwen Code keeps pushing &quot;thinking-block demotion + web-shell cockpit + reasoning controls + code-review ledger&quot; platformization at astonishing engineering density.</li>
+</ul>
+<h3>DeepSeek Harness ⭐ (deepseek-ai/deepseek-harness, CLI <code>dsh</code>)</h3>
+<ul>
+<li>Still tracked. MIT, TypeScript monorepo, DeepSeek&#39;s official open-source coding-agent runtime (rival to Claude Code / OpenCode). No new issue/PR in window, but <strong>pre-release <code>dsh-v0.1.2-alpha.2</code> (08-30) shipped</strong>; community on releases + Discussions.</li>
+</ul>
+<h3>Gemini CLI (google-gemini/gemini-cli)</h3>
+<ul>
+<li><strong>Release</strong>: v0.59.0-nightly (08-31 / 08-30) — nightly only, no new stable.</li>
+<li>100 active / 2 new issues, around agent reliability and roadmap: #3132 &quot;[Agents] Post V1.0 Work&quot; ⭐50 💬45 (high-engagement agent roadmap); #21409 &quot;Generalist agent hangs&quot; ⭐8; #22323 &quot;Subagent recovery after MAX_TURNS reported as GOAL success, hiding interruption&quot; ⭐2 💬13; #19873 &quot;Zero-Dependency OS Sandboxing + post-execution bash affinity&quot; ⭐1 💬8.</li>
+</ul>
+<h2>Claude Code Skills (anthropics/skills)</h2>
+<ul>
+<li>8 active / 2 new issues / 2 new PRs: #1691 / #1692 &quot;WATERMARK REMOVER&quot; (a watermark-removal skill sparking discussion); #1696 &quot;fix(skill-creator): resolve Windows eval-harness pipe reading and probe command&quot;, #1694 &quot;[skill-creator] Trigger-eval harness silently broken on Windows via select() on pipes&quot; (Windows compat line continues); #1571 &quot;Add autoplex: autonomous multi-phase plan execution skill&quot;; #1681 &quot;fix(skill-creator): support direct execution of package_skill.py&quot;; #87 &quot;docx skill: add nested table extraction&quot;.</li>
+</ul>
+<h2>Cross-Cutting Observations</h2>
+<ol>
+<li><strong>Codex returns to high-frequency alpha cadence</strong>: after stable v0.151.0 (08-29) it shipped three alphas (v0.152.0-alpha.4/5/6) within a day — active signal for anyone evaluating multiple coding agents.</li>
+<li><strong>Goal-driven agents become a shared ask</strong>: OpenCode #27167 (/goal, 139👍) and Codex #22321 (Agent View for multiple agents) both point at &quot;agents with goals, orchestrating sub-agents&quot;.</li>
+<li><strong>Claude Code desktop fragility clusters</strong>: Windows MSIX auto-update overwriting the running process + package-registration corruption + the <code>heron_brook</code> AgentTool-suppression regression — worth warning Windows users and multi-agent orchestrators.</li>
+<li><strong>Domestic CLI polarization deepens</strong>: Qwen / OpenCode lead contributions; Kimi silent 46d, DeepSeek Harness only pre-releases with no community PRs — internal activity divergence within the domestic camp widens.</li>
+</ol>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>AI Agents 生态日报 2026-08-31</title>
+      <link>https://huang-yi-dae.github.io/agents-radar/#2026-08-31/ai-agents</link>
+      <guid isPermaLink="true">https://huang-yi-dae.github.io/agents-radar/#2026-08-31/ai-agents</guid>
+      <pubDate>Mon, 31 Aug 2026 00:00:00 +0000</pubDate>
+      <description>OpenClaw 生态社区动态日报（2026-08-31） 生成时间：2026-08-31 02:30 CST ｜ 数据窗口：2026-08-30 00:00 UTC 起近 24h 本报告由 agents-radar 自动化代理人工撰写，全程不调用任何外部大模型 API。 ⭐ 信息来源：OpenClaw 主仓 + 12 个 peer 项目（NanoBot / Zeroclaw / PicoClaw / NanoClaw / NullClaw / IronClaw / LobsterAI / TinyClaw / CoPaw / Moltis / ZeptoClaw / EasyClaw）。 说明：「活跃 Issue / PR」为 GitHub 近 24h 窗口内被创建或更新的条目数。 今日总览 今日 OpenClaw 生态最大事件是 OpenClaw 主仓放出稳定版 v2026.8.1（08-31），结束了此前连续的 beta 节奏；同日主仓合并潮涌——45 个 PR、会话目录刷新风暴（#123535，167💬）成全场评论最高。社区主线围绕「多账户 provider 用量透明化 + ...</description>
+      <content:encoded><![CDATA[<h1>OpenClaw 生态社区动态日报（2026-08-31）</h1>
+<blockquote>
+<p>生成时间：2026-08-31 02:30 CST ｜ 数据窗口：2026-08-30 00:00 UTC 起近 24h
+本报告由 agents-radar 自动化代理人工撰写，全程不调用任何外部大模型 API。
+⭐ 信息来源：OpenClaw 主仓 + 12 个 peer 项目（NanoBot / Zeroclaw / PicoClaw / NanoClaw / NullClaw / IronClaw / LobsterAI / TinyClaw / CoPaw / Moltis / ZeptoClaw / EasyClaw）。
+说明：「活跃 Issue / PR」为 GitHub 近 24h 窗口内被创建或更新的条目数。</p>
+</blockquote>
+<h2>今日总览</h2>
+<p>今日 OpenClaw 生态最大事件是 <strong>OpenClaw 主仓放出稳定版 v2026.8.1（08-31）</strong>，结束了此前连续的 beta 节奏；同日主仓合并潮涌——<strong>45 个 PR、会话目录刷新风暴（#123535，167💬）成全场评论最高</strong>。社区主线围绕「<strong>多账户 provider 用量透明化 + 安装策略安全确认</strong>」展开（#132454 / #132453 双 PR 暴露 per-account provider usage，#116489 / #120900 强制安装策略告警确认）。Peer 侧，<strong>Zeroclaw 以 Hailo-Ollama 原生支持（#9109，66💬）与 zerorelay 盲中继 + 原生 mTLS 入网（#10142，49💬）领跑安全/边缘算力线</strong>；CoPaw 聚焦长期记忆（ReMeLightMemoryCard reranker 面板）与 workspace 级预加载；Moltis 与 EasyClaw 同日发版。NullClaw / TinyClaw / ZeptoClaw 仍静默。</p>
+<h2>OpenClaw 主仓（openclaw/openclaw）</h2>
+<ul>
+<li><strong>发版</strong>：🎉 <strong>v2026.8.1（2026-08-31，稳定版）</strong>—— 继 08-29 beta.1 后的首个稳定通道版本。</li>
+<li><strong>45 PR + 4 issue</strong>，高互动 PR：<ul>
+<li>🔥 #123535「fix(ui): 避免会话目录刷新风暴」💬167 —— 全场评论最高，UI 高频刷新导致卡顿的根因修复；</li>
+<li>#132454「feat(ui): 按账户展示 provider 用量」💬66；#132453「feat(gateway): 暴露 per-account provider usage」💬42 —— <strong>多账户用量透明化</strong>双线推进；</li>
+<li>#130993「fix: Responses 会话在触达上下文上限前先 compact」💬54；</li>
+<li>#116489「feat(security): 安装策略告警需显式确认」⭐1 💬49；#120900「feat(ui): 复核安装策略告警」💬44 —— <strong>安全边界确认</strong>；</li>
+<li>#128995「feat: 聊天头部提供完整 session 操作」💬49；#123975「fix(scripts): 超时/信号时清理 tsgo 进程树」💬47。</li>
+</ul>
+</li>
+</ul>
+<h2>Peer 项目动态</h2>
+<h3>Zeroclaw（zeroclaw-labs/zeroclaw）— 安全 / 边缘算力领跑</h3>
+<ul>
+<li>8 issue + 17 PR（v0.8.4，08-02）。高互动：<ul>
+<li>#9109「feat(providers): 原生 Hailo-Ollama 支持」💬66 —— 把 Ollama 推理下沉到 Hailo 加速棒，边缘 AI 算力；</li>
+<li>#10142「feat(zerorelay): 盲中继 + 原生 mTLS 入网的安全传输」💬49（高风险，标记为需作者确认）；</li>
+<li>#9535「feat(runtime): 把上下文压缩锚定到模型窗口比例」💬44；</li>
+<li>#9420「fix(anthropic): 支持存储的 OAuth profiles」💬36；#9740「feat(channels): VoiceHost WebSocket 桥接」💬33；</li>
+<li>#9582「feat(plugins): 对插件 wasi:http 强制 host-owned 出网策略」💬26（安全）。</li>
+</ul>
+</li>
+</ul>
+<h3>CoPaw（agentscope-ai/CoPaw）— 长期记忆 / 工作区预加载</h3>
+<ul>
+<li>15 issue + 13 PR（v2.2.0-beta.3，08-28）。<ul>
+<li>#7298「Desktop/Docker 捆绑 OpenSSL 3.0.x TLS 栈（Python 3.11）」💬9（兼容性 bug）；</li>
+<li>#6399「feat: 给 ReMeLightMemoryCard 加 reranker UI 配置面板」💬9（长期记忆检索增强）；</li>
+<li>#7183「feat(skills): workspace 级预加载配置」💬7；#7420「工具结果丢失导致重复派发」💬7；#7377「Agent Loop 模式配置不跨任务持久化」💬5。</li>
+</ul>
+</li>
+</ul>
+<h3>IronClaw（nearai/ironclaw）— 设计系统 / 模型能力发现</h3>
+<ul>
+<li>9 PR（ironclaw-v1.4.0，08-27）。<ul>
+<li>#7831「设计系统 Phase 3a 基础：Chromatic lane + 缺失 token 轴」💬7；#7997「fix(loop): 主导重复输出时终止并限制交互墙钟」；#7998「feat(llm): 通过发现保留 NEAR AI 模型能力」；#7992「ci: 统一有界集成执行」。</li>
+</ul>
+</li>
+</ul>
+<h3>NanoBot（HKUDS/nanobot）— 搜索 / 渠道扩展</h3>
+<ul>
+<li>16 PR（v0.3.0，07-25）。#5234「feat(agent): 集成 mst-python 作为元搜索 provider」💬7；#5505「加 AnySearch 作为免 key 匿名配额搜索 provider」💬7；#5531「飞书渠道应整合多轮回复为单条流式卡片」；#5580「fix(session): 把持久化移出事件循环」。</li>
+</ul>
+<h3>NanoClaw（qwibitai/nanoclaw）— 渐进修复</h3>
+<ul>
+<li>14 PR + 3 issue（v2.3.0，08-24）。#3505「fix: 通过所选 mailbox mounts 路由附件」；#2301「feat(add-github): polling 模式 + 安全 OneCLI secret 合并」；#2317「feat(skills): 加 /add-voice-transcription-free-whisper skill」；#3676「feat(skills): 确定性 apply 指令」。</li>
+</ul>
+<h3>LobsterAI（netease-youdao/LobsterAI）— 网易于内部协同</h3>
+<ul>
+<li>14 PR + 1 issue（2026.8.28）。#1698「有道龙虾启动状态下，安装智企帝王蟹必现 gateway 端口冲突和进程竞争」💬4 —— 网易系两款 AI 产品同机共存时的端口冲突，提示同机多 agent 网关需端口规划。</li>
+<li>其余多为 CI 依赖 bump（trufflehog / actions/stale / checkout）。</li>
+</ul>
+<h3>Moltis（moltis-org/moltis）— 同日发版</h3>
+<ul>
+<li>🎉 <strong>RELEASE 20260830.01（2026-08-31）</strong>。#1247「fix(sandbox): 在 arm64 Docker daemon 上丢弃 DMI sysfs 掩码」⭐3 💬2；#1248「fix(exec): 尊重显式 null 节点选择」；#1085「Docker 沙箱在 arm64 失败：/sys/class/dmi 只读挂载」。</li>
+</ul>
+<h3>EasyClaw（gaoyangz77/easyclaw）— 同日发版</h3>
+<ul>
+<li>🎉 <strong>RELEASE v1.8.119（2026-08-31）</strong>。窗口内 0 活跃（轻量维护）。</li>
+</ul>
+<h3>静默项目</h3>
+<ul>
+<li><strong>NullClaw</strong>（v2026.5.29）仅 1 个 docker deps bump PR；<strong>TinyClaw</strong>（v0.0.20）、<strong>ZeptoClaw</strong>（v0.9.2）窗口内 0 活跃。</li>
+<li><strong>PicoClaw</strong>（nightly 07-02）：#3222「refactor(deltachat): 清理实现 -200LOC」💬18；#3351「自动压缩物理删除 session 原始记录，失忆后无可恢复」。</li>
+</ul>
+<h2>跨生态对比（OpenClaw vs peers）</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>OpenClaw 主仓</th>
+<th>Zeroclaw</th>
+<th>CoPaw</th>
+<th>IronClaw</th>
+<th>NanoBot</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>今日发版</td>
+<td>v2026.8.1（稳定）</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>窗口 PR</td>
+<td>45</td>
+<td>17</td>
+<td>13</td>
+<td>9</td>
+<td>16</td>
+</tr>
+<tr>
+<td>焦点</td>
+<td>多账户用量透明 / 安全确认</td>
+<td>边缘算力 / 安全传输</td>
+<td>长期记忆 / 预加载</td>
+<td>设计系统 / 模型能力</td>
+<td>搜索 / 渠道</td>
+</tr>
+<tr>
+<td>高互动</td>
+<td>#123535 (167💬)</td>
+<td>#9109 (66💬)</td>
+<td>#7298 (9💬)</td>
+<td>#7831 (7💬)</td>
+<td>#5234 (7💬)</td>
+</tr>
+</tbody></table>
+<p><strong>观察</strong>：</p>
+<ol>
+<li><strong>OpenClaw 主仓进入「稳定 + 治理」阶段</strong>——稳定版落地后，社区精力转向 UI 卡顿修复、多账户用量透明、安装策略安全确认，说明产品重心从「能跑」转向「可信赖 + 可观测」。</li>
+<li><strong>Zeroclaw 是 peers 中最活跃的安全/边缘算力探索者</strong>：Hailo-Ollama（端侧 NPU 加速）+ zerorelay 盲中继 + 原生 mTLS，直接对标「家庭/边缘 AI 网格」的隐私与算力诉求。</li>
+<li><strong>CoPaw 长期记忆（ReMeLightMemoryCard + reranker）与 workspace 预加载</strong>呼应了大鹅「Agent 知识管理」兴趣层——可复用进其 Next.js/全栈实战的 Agent 上下文持久化方案。</li>
+<li><strong>同机多 agent 网关冲突已成现实痛点</strong>：LobsterAI 与「帝王蟹」端口冲突提示，本地跑多个 agent 网关需显式端口规划。</li>
+</ol>
+<h2>与大鹅相关的可复用点</h2>
+<ul>
+<li><strong>CoPaw 的 workspace 级预加载 + ReMeLightMemoryCard reranker</strong>：可作为「AI 编码 agent 的会话记忆 / 知识管理」参考实现。</li>
+<li><strong>Zeroclaw 的 host-owned egress 策略（wasi:http）</strong>：插件沙箱出网管控思路，可借鉴到本地 Skill 安全设计。</li>
+<li><strong>OpenClaw per-account provider usage</strong>：多模型路由 + 用量可视化的产品范式，适合其正在做的全栈 AI 工具参考。</li>
+</ul>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>AI Agents Ecosystem Digest 2026-08-31</title>
+      <link>https://huang-yi-dae.github.io/agents-radar/#2026-08-31/ai-agents-en</link>
+      <guid isPermaLink="true">https://huang-yi-dae.github.io/agents-radar/#2026-08-31/ai-agents-en</guid>
+      <pubDate>Mon, 31 Aug 2026 00:00:00 +0000</pubDate>
+      <description>OpenClaw Ecosystem Daily Report (2026-08-31) Generated: 2026-08-31 02:30 CST ｜ Window: last 24h from 2026-08-30 00:00 UTC Written by the agents-radar automation agent — no external LLM API is called. Sources: OpenClaw main repo + 12 peer projects (NanoBot / Zeroclaw / PicoClaw / NanoClaw / NullClaw / IronClaw / LobsterAI / TinyClaw / CoPaw / Moltis / ZeptoClaw / EasyClaw). Note: &amp;quot;Active Issues / PRs&amp;quot; = items created or updated in the 24h window. Today&amp;#39;s Overview The headline event ...</description>
+      <content:encoded><![CDATA[<h1>OpenClaw Ecosystem Daily Report (2026-08-31)</h1>
+<blockquote>
+<p>Generated: 2026-08-31 02:30 CST ｜ Window: last 24h from 2026-08-30 00:00 UTC
+Written by the agents-radar automation agent — no external LLM API is called.
+Sources: OpenClaw main repo + 12 peer projects (NanoBot / Zeroclaw / PicoClaw / NanoClaw / NullClaw / IronClaw / LobsterAI / TinyClaw / CoPaw / Moltis / ZeptoClaw / EasyClaw).
+Note: &quot;Active Issues / PRs&quot; = items created or updated in the 24h window.</p>
+</blockquote>
+<h2>Today&#39;s Overview</h2>
+<p>The headline event today is <strong>OpenClaw main repo shipping stable <code>v2026.8.1</code> (08-31)</strong>, ending the prior beta cadence; the same day a merge surge hit — <strong>45 PRs, with the session-catalog refresh storm (#123535, 167💬) as the top-commented item overall</strong>. The community thread centers on &quot;<strong>multi-account provider usage transparency + install-policy safety acknowledgement</strong>&quot; (#132454 / #132453 both expose per-account provider usage; #116489 / #120900 enforce install-policy warning acknowledgement). On the peer side, <strong>Zeroclaw leads the security/edge-compute line with native Hailo-Ollama support (#9109, 66💬) and zerorelay blind-relay + native mTLS enrollment (#10142, 49💬)</strong>; CoPaw focuses on long-term memory (ReMeLightMemoryCard reranker panel) and workspace-scoped preloading; Moltis and EasyClaw shipped on the same day. NullClaw / TinyClaw / ZeptoClaw remain silent.</p>
+<h2>OpenClaw Main Repo (openclaw/openclaw)</h2>
+<ul>
+<li><strong>Release</strong>: 🎉 <strong>v2026.8.1 (2026-08-31, stable)</strong> — first stable-channel version after the 08-29 beta.1.</li>
+<li><strong>45 PRs + 4 issues</strong>, high-engagement PRs:<ul>
+<li>🔥 #123535 &quot;fix(ui): avoid session catalog refresh storms&quot; 💬167 — top comment overall; root-cause fix for UI-jank from high-frequency refresh;</li>
+<li>#132454 &quot;feat(ui): show provider usage per account&quot; 💬66; #132453 &quot;feat(gateway): expose per-account provider usage&quot; 💬42 — <strong>multi-account usage transparency</strong> dual-track;</li>
+<li>#130993 &quot;fix: Responses sessions compact before reaching context limit&quot; 💬54;</li>
+<li>#116489 &quot;feat(security): require acknowledgement for install policy warnings&quot; ⭐1 💬49; #120900 &quot;feat(ui): review install policy warnings&quot; 💬44 — <strong>security-boundary acknowledgement</strong>;</li>
+<li>#128995 &quot;feat: make full session actions available from chat header&quot; 💬49; #123975 &quot;fix(scripts): clean up tsgo process trees on timeout/signal&quot; 💬47.</li>
+</ul>
+</li>
+</ul>
+<h2>Peer Project Activity</h2>
+<h3>Zeroclaw (zeroclaw-labs/zeroclaw) — security / edge compute lead</h3>
+<ul>
+<li>8 issues + 17 PRs (v0.8.4, 08-02). High engagement:<ul>
+<li>#9109 &quot;feat(providers): add native Hailo-Ollama support&quot; 💬66 — push Ollama inference down to the Hailo accelerator; edge AI compute;</li>
+<li>#10142 &quot;feat(zerorelay): secure transport with blind relay and native mTLS enrollment&quot; 💬49 (high-risk, needs-author-action);</li>
+<li>#9535 &quot;feat(runtime): anchor context compaction to model window ratio&quot; 💬44;</li>
+<li>#9420 &quot;fix(anthropic): support stored OAuth profiles&quot; 💬36; #9740 &quot;feat(channels): add VoiceHost WebSocket bridge&quot; 💬33;</li>
+<li>#9582 &quot;feat(plugins): enforce a host-owned egress policy on plugin wasi:http&quot; 💬26 (security).</li>
+</ul>
+</li>
+</ul>
+<h3>CoPaw (agentscope-ai/CoPaw) — long-term memory / workspace preload</h3>
+<ul>
+<li>15 issues + 13 PRs (v2.2.0-beta.3, 08-28).<ul>
+<li>#7298 &quot;Desktop/Docker bundles ship OpenSSL 3.0.x-era TLS stack (Python 3.11)&quot; 💬9 (compat bug);</li>
+<li>#6399 &quot;feat: add reranker UI config panel to ReMeLightMemoryCard&quot; 💬9 (long-term-memory retrieval boost);</li>
+<li>#7183 &quot;feat(skills): add workspace-scoped preload configuration&quot; 💬7; #7420 &quot;Tool results lost to agent + same command re-dispatched&quot; 💬7; #7377 &quot;Agent Loop mode config not persisted across task runs&quot; 💬5.</li>
+</ul>
+</li>
+</ul>
+<h3>IronClaw (nearai/ironclaw) — design system / model-capability discovery</h3>
+<ul>
+<li>9 PRs (ironclaw-v1.4.0, 08-27). #7831 &quot;Design System Phase 3a foundation — Chromatic lane + missing token axes&quot; 💬7; #7997 &quot;fix(loop): terminate on dominant repeated output, cap interactive wall clock&quot;; #7998 &quot;feat(llm): preserve NEAR AI model capabilities through discovery&quot;; #7992 &quot;ci: unify bounded integration execution&quot;.</li>
+</ul>
+<h3>NanoBot (HKUDS/nanobot) — search / channel expansion</h3>
+<ul>
+<li>16 PRs (v0.3.0, 07-25). #5234 &quot;feat(agent): integrate mst-python as a metasearch provider&quot; 💬7; #5505 &quot;Add AnySearch as key-optional anonymous-quota web search provider&quot; 💬7; #5531 &quot;Feishu channel should merge multi-turn replies into one streaming card&quot;; #5580 &quot;fix(session): move persistence off event loop&quot;.</li>
+</ul>
+<h3>NanoClaw (qwibitai/nanoclaw) — incremental fixes</h3>
+<ul>
+<li>14 PRs + 3 issues (v2.3.0, 08-24). #3505 &quot;fix: route attachments through selected mailbox mounts&quot;; #2301 &quot;feat(add-github): polling mode, safe OneCLI secret merge&quot;; #2317 &quot;feat(skills): add /add-voice-transcription-free-whisper skill&quot;; #3676 &quot;feat(skills): deterministic apply directives&quot;.</li>
+</ul>
+<h3>LobsterAI (netease-youdao/LobsterAI) — NetEase internal coexistence</h3>
+<ul>
+<li>14 PRs + 1 issue (2026.8.28). #1698 &quot;LobsterAI running + installing 智企帝王蟹 triggers gateway port conflict and process contention&quot; 💬4 — a port conflict when two NetEase AI products coexist on one machine, a reminder that multi-agent gateways need explicit port planning.</li>
+<li>Rest are mostly CI dependency bumps (trufflehog / actions/stale / checkout).</li>
+</ul>
+<h3>Moltis (moltis-org/moltis) — shipped today</h3>
+<ul>
+<li>🎉 <strong>RELEASE 20260830.01 (2026-08-31)</strong>. #1247 &quot;fix(sandbox): drop DMI sysfs masks on arm64 Docker daemons&quot; ⭐3 💬2; #1248 &quot;fix(exec): honor explicit null node selection&quot;; #1085 &quot;Docker sandbox fails on arm64: /sys/class/dmi read-only mount&quot;.</li>
+</ul>
+<h3>EasyClaw (gaoyangz77/easyclaw) — shipped today</h3>
+<ul>
+<li>🎉 <strong>RELEASE v1.8.119 (2026-08-31)</strong>. 0 active in window (lightweight maintenance).</li>
+</ul>
+<h3>Silent projects</h3>
+<ul>
+<li><strong>NullClaw</strong> (v2026.5.29) only 1 docker deps-bump PR; <strong>TinyClaw</strong> (v0.0.20), <strong>ZeptoClaw</strong> (v0.9.2) 0 active in window.</li>
+<li><strong>PicoClaw</strong> (nightly 07-02): #3222 &quot;refactor(deltachat): cleanup -200LOC&quot; 💬18; #3351 &quot;auto-compaction physically deletes session raw records, no recovery after amnesia&quot;.</li>
+</ul>
+<h2>Cross-Ecosystem Comparison (OpenClaw vs peers)</h2>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>OpenClaw main</th>
+<th>Zeroclaw</th>
+<th>CoPaw</th>
+<th>IronClaw</th>
+<th>NanoBot</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Release today</td>
+<td>v2026.8.1 (stable)</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>PRs in window</td>
+<td>45</td>
+<td>17</td>
+<td>13</td>
+<td>9</td>
+<td>16</td>
+</tr>
+<tr>
+<td>Focus</td>
+<td>multi-account usage / safety ack</td>
+<td>edge compute / secure transport</td>
+<td>long-term memory / preload</td>
+<td>design system / model caps</td>
+<td>search / channels</td>
+</tr>
+<tr>
+<td>Top engagement</td>
+<td>#123535 (167💬)</td>
+<td>#9109 (66💬)</td>
+<td>#7298 (9💬)</td>
+<td>#7831 (7💬)</td>
+<td>#5234 (7💬)</td>
+</tr>
+</tbody></table>
+<p><strong>Observations</strong>:</p>
+<ol>
+<li><strong>OpenClaw main enters a &quot;stable + governance&quot; phase</strong> — after the stable release, effort shifts to UI-jank fixes, multi-account usage transparency, and install-policy safety acknowledgement: the center of gravity moves from &quot;runs&quot; to &quot;trustworthy + observable&quot;.</li>
+<li><strong>Zeroclaw is the most active security/edge-compute explorer among peers</strong>: Hailo-Ollama (on-device NPU) + zerorelay blind relay + native mTLS directly answers the &quot;home/edge AI mesh&quot; privacy-and-compute demand.</li>
+<li><strong>CoPaw&#39;s long-term memory (ReMeLightMemoryCard + reranker) and workspace preload</strong> resonate with the &quot;Agent knowledge management&quot; interest layer — a reusable reference for session-memory / knowledge-persistence in his Next.js / full-stack work.</li>
+<li><strong>Same-machine multi-agent gateway conflict is now a real pain point</strong>: LobsterAI vs &quot;帝王蟹&quot; port collision signals that running multiple agent gateways locally needs explicit port planning.</li>
+</ol>
+<h2>Reusable points for 大鹅 (Big Goose)</h2>
+<ul>
+<li><strong>CoPaw workspace-scoped preload + ReMeLightMemoryCard reranker</strong>: a reference implementation for &quot;conversation memory / knowledge management of an AI coding agent&quot;.</li>
+<li><strong>Zeroclaw host-owned egress policy (wasi:http)</strong>: plugin-sandbox egress-control thinking, borrowable for local Skill security design.</li>
+<li><strong>OpenClaw per-account provider usage</strong>: a product pattern for multi-model routing + usage observability, useful for his full-stack AI tools.</li>
+</ul>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>AI 开源趋势日报 2026-08-31</title>
+      <link>https://huang-yi-dae.github.io/agents-radar/#2026-08-31/ai-trending</link>
+      <guid isPermaLink="true">https://huang-yi-dae.github.io/agents-radar/#2026-08-31/ai-trending</guid>
+      <pubDate>Mon, 31 Aug 2026 00:00:00 +0000</pubDate>
+      <description>开源 AI 趋势日报（2026-08-31） 生成时间：2026-08-31 02:30 CST ｜ 数据窗口：GitHub Trending 当日榜 + 6 个 AI 主题近 7 天（pushed:&amp;gt;2026-08-24） 本报告由 agents-radar 自动化代理人工撰写，全程不调用任何外部大模型 API。 说明：GitHub Trending 页面当日未暴露「当日 star 增量」字段（仅显示累计 star），下方列出项目名与简介；6 个主题用 gh search repos 按 star 排序取近 7 天活跃仓库。 今日总览 Trending 榜呈现「Agent Skills 库 + 轻量 LLM 训练/推理 + 安全/逆向」三股潮流：archify（可验证架构图 Agent Skill）、scientific-agent-skills（把任意 agent 变成 AI Scientist）、minimind（2 小时训 64M LLM）、reverse-skill（授权渗透测试）、patent-disclosure-skill（中国专利 Skill）直接呼应大鹅「可复...</description>
+      <content:encoded><![CDATA[<h1>开源 AI 趋势日报（2026-08-31）</h1>
+<blockquote>
+<p>生成时间：2026-08-31 02:30 CST ｜ 数据窗口：GitHub Trending 当日榜 + 6 个 AI 主题近 7 天（pushed:&gt;2026-08-24）
+本报告由 agents-radar 自动化代理人工撰写，全程不调用任何外部大模型 API。
+说明：GitHub Trending 页面当日未暴露「当日 star 增量」字段（仅显示累计 star），下方列出项目名与简介；6 个主题用 <code>gh search repos</code> 按 star 排序取近 7 天活跃仓库。</p>
+</blockquote>
+<h2>今日总览</h2>
+<p>Trending 榜呈现「<strong>Agent Skills 库 + 轻量 LLM 训练/推理 + 安全/逆向</strong>」三股潮流：<strong>archify</strong>（可验证架构图 Agent Skill）、<strong>scientific-agent-skills</strong>（把任意 agent 变成 AI Scientist）、<strong>minimind</strong>（2 小时训 64M LLM）、<strong>reverse-skill</strong>（授权渗透测试）、<strong>patent-disclosure-skill</strong>（中国专利 Skill）直接呼应大鹅「可复用进 Next.js/全栈实战」与「Agent 知识管理」兴趣。6 个主题榜里，<strong>ollama 已支持 Kimi-K2.6 / GLM-5.2 / MiniMax / DeepSeek / gpt-oss 多模型</strong>成为 LLM 主题焦点；<strong>thedotmack/claude-mem（跨会话持久上下文）</strong> 在 RAG 榜冒头，与 OpenClaw/CoPaw 的长期记忆线互为印证；<strong>hermes-agent（⭐238k）、ECC（⭐244k）</strong> 领跑 Agent 与 LLM 主题。</p>
+<h2>GitHub Trending 当日榜（Top 16）</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>简介（清洗自 Trending 页）</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>THU-MAIC/OpenMAIC</td>
+<td>开放多智能体互动课堂（Open Multi-Agent Interactive Classroom），沉浸式多 agent 教学</td>
+</tr>
+<tr>
+<td>tt-a1i/archify</td>
+<td>生成美观、可验证的架构图 / 工作流 / 时序图的 Agent Skill</td>
+</tr>
+<tr>
+<td>K-Dense-AI/scientific-agent-skills</td>
+<td>把任意 AI agent 变成 AI Scientist，科研向 #1 Agent Skills 库</td>
+</tr>
+<tr>
+<td>k1tbyte/Wand-Enhancer</td>
+<td>Wand (WeMod) 应用的 UX / 互操作扩展</td>
+</tr>
+<tr>
+<td>majd/ipatool</td>
+<td>命令行搜索 / 下载 App Store 应用包</td>
+</tr>
+<tr>
+<td>jingyaogong/minimind</td>
+<td>🧠 2 小时从零训练 64M 参数 LLM</td>
+</tr>
+<tr>
+<td>Osmantic/ODS</td>
+<td>把 PC/Mac/Linux 变成 AI 服务器（LLM 推理 + 聊天 UI）</td>
+</tr>
+<tr>
+<td>checkstyle/checkstyle</td>
+<td>Java 代码规范开发工具</td>
+</tr>
+<tr>
+<td>zhaoxuya520/reverse-skill</td>
+<td>逆向工程 / 授权渗透测试 / 安全研究的 Skill</td>
+</tr>
+<tr>
+<td>affaan-m/ECC</td>
+<td>Agent harness 性能优化系统（Skills / instincts / met）</td>
+</tr>
+<tr>
+<td>kaifcodec/user-scanner</td>
+<td>🕵️ 邮箱 &amp; 用户名 OSINT 套件</td>
+</tr>
+<tr>
+<td>every-app/open-seo</td>
+<td>Semrush / Ahrefs 的开源替代品</td>
+</tr>
+<tr>
+<td>p-e-w/heretic</td>
+<td>语言模型审查的 fully automatic 移除</td>
+</tr>
+<tr>
+<td>handsomestWei/patent-disclosure-skill</td>
+<td>中国专利.skill：专利点挖掘 + 交底书（发明/实用/外观）编写</td>
+</tr>
+<tr>
+<td>firecrawl/pdf-inspector</td>
+<td>快速 Rust PDF 解析 / 分类 / 文本抽取库</td>
+</tr>
+<tr>
+<td>pollen-robotics/microduck_rl</td>
+<td>面向 Microduck 的 RL 训练环境</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>注：Trending 页返回的 repo 字段带 <code>/stargazers</code> 后缀与 <code>&amp;amp;</code> 实体，已清洗；该页未提供当日 star 增量。</p>
+</blockquote>
+<h2>6 个 AI 主题榜（近 7 天，按 star 排序 Top 6）</h2>
+<h3>1. AI Agent 框架</h3>
+<ul>
+<li><strong>NousResearch/hermes-agent</strong> ⭐238,732 — &quot;The agent that grows with you&quot;</li>
+<li><strong>Panniantong/Agent-Reach</strong> ⭐76,934 — 给 AI agent 装上「看整个互联网」的眼睛（读/搜 Twitter…）</li>
+<li><strong>shareAI-lab/learn-claude-code</strong> ⭐75,727 — &quot;Bash is all you need&quot;：类 Claude Code 的 nano agent harness</li>
+<li><strong>thedaviddias/Front-End-Checklist</strong> ⭐73,979 — 现代前端开发必备清单（人类与 AI 双用）</li>
+<li><strong>santifer/career-ops</strong> ⭐69,530 — 开源 AI 求职：扫描招聘门户、评估岗位</li>
+<li><strong>ZhuLinsen/daily_stock_analysis</strong> ⭐64,374 — LLM 驱动多市场股票智能分析（多源行情 + 实时新闻 + 决策看板）</li>
+</ul>
+<h3>2. 大模型（LLM）</h3>
+<ul>
+<li><strong>affaan-m/ECC</strong> ⭐244,921 — agent harness 性能优化系统</li>
+<li><strong>NousResearch/hermes-agent</strong> ⭐238,732</li>
+<li><strong>Significant-Gravitas/AutoGPT</strong> ⭐187,027</li>
+<li><strong>ollama/ollama</strong> ⭐179,823 — 已支持 <strong>Kimi-K2.6 / GLM-5.2 / MiniMax / DeepSeek / gpt-oss</strong> 多模型</li>
+<li><strong>firecrawl/firecrawl</strong> ⭐174,621 — 搜索 / 抓取 / 交互网页的上下文 API</li>
+<li><strong>f/prompts.chat</strong> ⭐168,295 — 原 Awesome ChatGPT Prompts</li>
+</ul>
+<h3>3. RAG 检索增强生成</h3>
+<ul>
+<li><strong>open-webui/open-webui</strong> ⭐150,477</li>
+<li><strong>langchain-ai/langchain</strong> ⭐145,328</li>
+<li><strong>Shubhamsaboo/awesome-llm-apps</strong> ⭐135,367 — 100+ AI Agents / Skills / RAG 应用</li>
+<li><strong>Graphify-Labs/graphify</strong> ⭐112,839 — 把代码库 + 文档 + SQL + PDF 变成图谱</li>
+<li><strong>thedotmack/claude-mem</strong> ⭐92,712 — <strong>每个 agent 的跨会话持久上下文</strong></li>
+<li><strong>infiniflow/ragflow</strong> ⭐89,729</li>
+</ul>
+<h3>4. 向量数据库</h3>
+<ul>
+<li><strong>Mintplex-Labs/anything-llm</strong> ⭐65,421</li>
+<li><strong>meilisearch/meilisearch</strong> ⭐59,146 — 闪电级搜索 API + AI 混合搜索</li>
+<li><strong>pathwaycom/llm-app</strong> ⭐58,965 — RAG / AI 流水线云模板</li>
+<li><strong>run-llama/llama_index</strong> ⭐51,935</li>
+<li><strong>milvus-io/milvus</strong> ⭐45,901</li>
+<li><strong>VectifyAI/PageIndex</strong> ⭐35,445 — 无向量的、基于推理的 RAG 文档索引</li>
+</ul>
+<h3>5. LLM 模型</h3>
+<ul>
+<li><strong>jingyaogong/minimind</strong> ⭐55,714 — 2 小时训 64M LLM（与 Trending 榜同款）</li>
+<li><strong>ScrapeGraphAI/Scrapegraph-ai</strong> ⭐30,115</li>
+<li><strong>The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge</strong> ⭐12,637</li>
+<li><strong>The-Pocket/PocketFlow</strong> ⭐11,135 — 100 行 LLM 框架，&quot;让 Agent 构建 Agent&quot;</li>
+<li><strong>OpenSPG/KAG</strong> ⭐9,031 — 逻辑形式引导的推理与检索框架</li>
+<li><strong>0xPlaygrounds/rig</strong> ⭐8,464 — Rust 模块化可扩展 LLM 应用</li>
+</ul>
+<h3>6. 机器学习</h3>
+<ul>
+<li><strong>tensorflow/tensorflow</strong> ⭐198,087</li>
+<li><strong>f/prompts.chat</strong> ⭐168,295</li>
+<li><strong>huggingface/transformers</strong> ⭐164,655</li>
+<li><strong>rasbt/LLMs-from-scratch</strong> ⭐104,105 — 从零 PyTorch 实现类 ChatGPT LLM</li>
+<li><strong>pytorch/pytorch</strong> ⭐102,700</li>
+<li><strong>microsoft/ML-For-Beginners</strong> ⭐89,957 — 12 周 26 课机器学习入门</li>
+</ul>
+<h2>横向观察</h2>
+<ol>
+<li><strong>Agent Skills 库成独立品类</strong>：archify / scientific-agent-skills / reverse-skill / patent-disclosure-skill 四款 Skill 同日上榜，说明「为 agent 封装可复用能力」正成为开源热点——大鹅可在 Next.js/全栈实战中借鉴这种「Skill 即插件」范式。</li>
+<li><strong>轻量 LLM 训练平民化</strong>：minimind（64M / 2h）+ rasbt/LLMs-from-scratch + PocketFlow（100 行框架）形成「从零训 LLM」学习链，适合补强其 ML 背景。</li>
+<li><strong>跨会话持久上下文升温</strong>：claude-mem（RAG 榜）与 OpenClaw/CoPaw 长期记忆线共振，Agent 知识管理进入工程落地期。</li>
+<li><strong>多模型本地化加速</strong>：ollama 一口气支持 Kimi-K2.6 / GLM-5.2 / MiniMax / DeepSeek / gpt-oss，本地多模型推理生态成熟，利好其「全栈 + 多 Provider 路由」方向。</li>
+</ol>
+<h2>与大鹅相关的可复用点</h2>
+<ul>
+<li><strong>learn-claude-code / hermes-agent / ECC</strong>：agent harness 参考实现，可直接读源码理解「Bash is all you need」式 agent 架构。</li>
+<li><strong>claude-mem / graphify / ragflow</strong>：持久上下文 / 代码库图谱 / RAG 的工程样板，适合其 Agent 知识管理兴趣。</li>
+<li><strong>minimind / PocketFlow</strong>：低门槛 LLM 训练与框架范式，补强 ML 实战。</li>
+</ul>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>AI Open Source Trends 2026-08-31</title>
+      <link>https://huang-yi-dae.github.io/agents-radar/#2026-08-31/ai-trending-en</link>
+      <guid isPermaLink="true">https://huang-yi-dae.github.io/agents-radar/#2026-08-31/ai-trending-en</guid>
+      <pubDate>Mon, 31 Aug 2026 00:00:00 +0000</pubDate>
+      <description>Open-Source AI Trending Daily Report (2026-08-31) Generated: 2026-08-31 02:30 CST ｜ Window: GitHub Trending today + 6 AI topics over last 7 days (pushed:&amp;gt;2026-08-24) Written by the agents-radar automation agent — no external LLM API is called. Note: GitHub Trending today does not expose the &amp;quot;stars today&amp;quot; delta (only cumulative stars); projects and descriptions are listed. The 6 topics use gh search repos sorted by stars over the 7-day window. Today&amp;#39;s Overview The Trending board ...</description>
+      <content:encoded><![CDATA[<h1>Open-Source AI Trending Daily Report (2026-08-31)</h1>
+<blockquote>
+<p>Generated: 2026-08-31 02:30 CST ｜ Window: GitHub Trending today + 6 AI topics over last 7 days (pushed:&gt;2026-08-24)
+Written by the agents-radar automation agent — no external LLM API is called.
+Note: GitHub Trending today does not expose the &quot;stars today&quot; delta (only cumulative stars); projects and descriptions are listed. The 6 topics use <code>gh search repos</code> sorted by stars over the 7-day window.</p>
+</blockquote>
+<h2>Today&#39;s Overview</h2>
+<p>The Trending board shows three currents: <strong>Agent Skills libraries + lightweight LLM training/inference + security/reverse-engineering</strong>. <strong>archify</strong> (verifiable architecture-diagram Agent Skill), <strong>scientific-agent-skills</strong> (turn any agent into an AI Scientist), <strong>minimind</strong> (64M LLM in 2h), <strong>reverse-skill</strong> (authorized pentest), and <strong>patent-disclosure-skill</strong> (China-patent Skill) directly echo 大鹅&#39;s &quot;reusable in Next.js / full-stack practice&quot; and &quot;Agent knowledge management&quot; interests. Across the 6 topic boards, <strong>ollama now supporting Kimi-K2.6 / GLM-5.2 / MiniMax / DeepSeek / gpt-oss</strong> stands out in the LLM topic; <strong>thedotmack/claude-mem (persistent cross-session context)</strong> surfaces in RAG, corroborating the OpenClaw/CoPaw long-term-memory line; <strong>hermes-agent (⭐238k) and ECC (⭐244k)</strong> lead the Agent and LLM topics.</p>
+<h2>GitHub Trending Today (Top 16)</h2>
+<table>
+<thead>
+<tr>
+<th>Project</th>
+<th>Description (cleaned from Trending page)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>THU-MAIC/OpenMAIC</td>
+<td>Open Multi-Agent Interactive Classroom — immersive multi-agent teaching</td>
+</tr>
+<tr>
+<td>tt-a1i/archify</td>
+<td>Agent Skill for beautiful, verifiable architecture / workflow / sequence diagrams</td>
+</tr>
+<tr>
+<td>K-Dense-AI/scientific-agent-skills</td>
+<td>Turn any AI agent into an AI Scientist — #1 scientific research Agent Skills library</td>
+</tr>
+<tr>
+<td>k1tbyte/Wand-Enhancer</td>
+<td>UX / interoperability extension for the Wand (WeMod) app</td>
+</tr>
+<tr>
+<td>majd/ipatool</td>
+<td>CLI to search / download App Store packages</td>
+</tr>
+<tr>
+<td>jingyaogong/minimind</td>
+<td>🧠 Train a 64M-parameter LLM from scratch in just 2h</td>
+</tr>
+<tr>
+<td>Osmantic/ODS</td>
+<td>Turn your PC/Mac/Linux into an AI server (LLM inference + chat UI)</td>
+</tr>
+<tr>
+<td>checkstyle/checkstyle</td>
+<td>Java code-style development tool</td>
+</tr>
+<tr>
+<td>zhaoxuya520/reverse-skill</td>
+<td>Reverse Engineering / authorized Penetration Testing / Security Research skill</td>
+</tr>
+<tr>
+<td>affaan-m/ECC</td>
+<td>Agent harness performance optimization system (Skills, instincts, met)</td>
+</tr>
+<tr>
+<td>kaifcodec/user-scanner</td>
+<td>🕵️ Email &amp; Username OSINT suite for deep data extraction</td>
+</tr>
+<tr>
+<td>every-app/open-seo</td>
+<td>Open-source alternative to Semrush and Ahrefs</td>
+</tr>
+<tr>
+<td>p-e-w/heretic</td>
+<td>Fully automatic censorship removal for language models</td>
+</tr>
+<tr>
+<td>handsomestWei/patent-disclosure-skill</td>
+<td>China-patent .skill: patent mining + invention/utility/design disclosure drafting</td>
+</tr>
+<tr>
+<td>firecrawl/pdf-inspector</td>
+<td>Fast Rust library for PDF inspection, classification, text extraction</td>
+</tr>
+<tr>
+<td>pollen-robotics/microduck_rl</td>
+<td>RL training environments for Microduck (mjlab)</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>Note: Trending repo fields carried a <code>/stargazers</code> suffix and <code>&amp;amp;</code> entities, now cleaned; the page did not provide stars-today deltas.</p>
+</blockquote>
+<h2>6 AI Topic Boards (last 7 days, Top 6 by stars)</h2>
+<h3>1. AI Agent Frameworks</h3>
+<ul>
+<li><strong>NousResearch/hermes-agent</strong> ⭐238,732 — &quot;The agent that grows with you&quot;</li>
+<li><strong>Panniantong/Agent-Reach</strong> ⭐76,934 — give your AI agent eyes to see the entire internet (read &amp; search Twitter…)</li>
+<li><strong>shareAI-lab/learn-claude-code</strong> ⭐75,727 — &quot;Bash is all you need&quot;: a nano claude-code-like agent harness</li>
+<li><strong>thedaviddias/Front-End-Checklist</strong> ⭐73,979 — essential modern web-dev checklist for humans and AI</li>
+<li><strong>santifer/career-ops</strong> ⭐69,530 — open-source AI job search: scan portals, evaluate listings</li>
+<li><strong>ZhuLinsen/daily_stock_analysis</strong> ⭐64,374 — LLM-driven multi-market stock analysis (multi-source quotes + live news + dashboard)</li>
+</ul>
+<h3>2. Large Language Models (LLM)</h3>
+<ul>
+<li><strong>affaan-m/ECC</strong> ⭐244,921 — agent harness performance optimization system</li>
+<li><strong>NousResearch/hermes-agent</strong> ⭐238,732</li>
+<li><strong>Significant-Gravitas/AutoGPT</strong> ⭐187,027</li>
+<li><strong>ollama/ollama</strong> ⭐179,823 — now supports <strong>Kimi-K2.6 / GLM-5.2 / MiniMax / DeepSeek / gpt-oss</strong></li>
+<li><strong>firecrawl/firecrawl</strong> ⭐174,621 — context API to search, scrape, interact with the web at scale</li>
+<li><strong>f/prompts.chat</strong> ⭐168,295 — formerly Awesome ChatGPT Prompts</li>
+</ul>
+<h3>3. RAG (Retrieval-Augmented Generation)</h3>
+<ul>
+<li><strong>open-webui/open-webui</strong> ⭐150,477</li>
+<li><strong>langchain-ai/langchain</strong> ⭐145,328</li>
+<li><strong>Shubhamsaboo/awesome-llm-apps</strong> ⭐135,367 — 100+ AI Agents / Skills / RAG Apps</li>
+<li><strong>Graphify-Labs/graphify</strong> ⭐112,839 — turn codebase + docs + SQL + PDFs into a graph</li>
+<li><strong>thedotmack/claude-mem</strong> ⭐92,712 — <strong>persistent context across sessions for every agent</strong></li>
+<li><strong>infiniflow/ragflow</strong> ⭐89,729</li>
+</ul>
+<h3>4. Vector Databases</h3>
+<ul>
+<li><strong>Mintplex-Labs/anything-llm</strong> ⭐65,421</li>
+<li><strong>meilisearch/meilisearch</strong> ⭐59,146 — lightning-fast search API with AI-powered hybrid search</li>
+<li><strong>pathwaycom/llm-app</strong> ⭐58,965 — ready-to-run cloud templates for RAG, AI pipelines</li>
+<li><strong>run-llama/llama_index</strong> ⭐51,935</li>
+<li><strong>milvus-io/milvus</strong> ⭐45,901</li>
+<li><strong>VectifyAI/PageIndex</strong> ⭐35,445 — vectorless, reasoning-based RAG document index</li>
+</ul>
+<h3>5. LLM Models</h3>
+<ul>
+<li><strong>jingyaogong/minimind</strong> ⭐55,714 — 64M LLM in 2h (same as Trending)</li>
+<li><strong>ScrapeGraphAI/Scrapegraph-ai</strong> ⭐30,115</li>
+<li><strong>The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge</strong> ⭐12,637</li>
+<li><strong>The-Pocket/PocketFlow</strong> ⭐11,135 — 100-line LLM framework, &quot;let Agents build Agents&quot;</li>
+<li><strong>OpenSPG/KAG</strong> ⭐9,031 — logic-form-guided reasoning &amp; retrieval framework</li>
+<li><strong>0xPlaygrounds/rig</strong> ⭐8,464 — modular, scalable LLM apps in Rust</li>
+</ul>
+<h3>6. Machine Learning</h3>
+<ul>
+<li><strong>tensorflow/tensorflow</strong> ⭐198,087</li>
+<li><strong>f/prompts.chat</strong> ⭐168,295</li>
+<li><strong>huggingface/transformers</strong> ⭐164,655</li>
+<li><strong>rasbt/LLMs-from-scratch</strong> ⭐104,105 — implement a ChatGPT-like LLM in PyTorch from scratch</li>
+<li><strong>pytorch/pytorch</strong> ⭐102,700</li>
+<li><strong>microsoft/ML-For-Beginners</strong> ⭐89,957 — 12 weeks, 26 lessons, 52 quizzes</li>
+</ul>
+<h2>Cross-Cutting Observations</h2>
+<ol>
+<li><strong>Agent Skills libraries become a distinct category</strong>: archify / scientific-agent-skills / reverse-skill / patent-disclosure-skill all trend the same day — &quot;packaging reusable capabilities for agents&quot; is now an open-source hotspot; 大鹅 can borrow this &quot;Skill-as-plugin&quot; paradigm in his Next.js / full-stack work.</li>
+<li><strong>Lightweight LLM training is democratizing</strong>: minimind (64M / 2h) + rasbt/LLMs-from-scratch + PocketFlow (100-line framework) form a &quot;train an LLM from scratch&quot; learning chain — good for reinforcing his ML background.</li>
+<li><strong>Cross-session persistent context is heating up</strong>: claude-mem (RAG board) resonates with the OpenClaw/CoPaw long-term-memory line — Agent knowledge management is entering engineering-implementation phase.</li>
+<li><strong>Local multi-model acceleration</strong>: ollama supporting Kimi-K2.6 / GLM-5.2 / MiniMax / DeepSeek / gpt-oss matures the local multi-model ecosystem, favoring his &quot;full-stack + multi-provider routing&quot; direction.</li>
+</ol>
+<h2>Reusable points for 大鹅</h2>
+<ul>
+<li><strong>learn-claude-code / hermes-agent / ECC</strong>: agent-harness reference implementations — read the source to understand &quot;Bash is all you need&quot; agent architecture.</li>
+<li><strong>claude-mem / graphify / ragflow</strong>: persistent-context / codebase-graph / RAG engineering templates for his Agent knowledge-management interest.</li>
+<li><strong>minimind / PocketFlow</strong>: low-threshold LLM training and framework paradigms to reinforce ML practice.</li>
+</ul>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>Hacker News AI 社区动态日报 2026-08-31</title>
+      <link>https://huang-yi-dae.github.io/agents-radar/#2026-08-31/ai-hn</link>
+      <guid isPermaLink="true">https://huang-yi-dae.github.io/agents-radar/#2026-08-31/ai-hn</guid>
+      <pubDate>Mon, 31 Aug 2026 00:00:00 +0000</pubDate>
+      <description>Hacker News AI 动态日报（2026-08-31） 生成时间：2026-08-31 02:30 CST ｜ 数据窗口：近 24h（Algolia HN Search API，/search 端点，6 个查询取 top-by-points） 本报告由 agents-radar 自动化代理人工撰写，全程不调用任何外部大模型 API。 说明：共 134 个唯一故事，按 points 排序取 Top 30。 今日总览 今日 HN 的「大图景」主线被 Claude Code 的行为变化 主导：#2「Claude 默认把 Session URL 写进 commit / PR 描述」（202👍/223💬，全场评论第二）与 #13「我不再让 Claude Code 把自己加为 commit 共同作者」（19👍/40💬）、#18「让 Claude Code 总结网页就能骗过它」（12👍）共同构成对「AI 编码工具悄然改写工作流元数据」的反弹。更宏观的是 「No AI Fridays」（274👍/192💬，榜首） —— 部分公司开始设立「禁用 AI 的工作日」，反映开发者对 AI...</description>
+      <content:encoded><![CDATA[<h1>Hacker News AI 动态日报（2026-08-31）</h1>
+<blockquote>
+<p>生成时间：2026-08-31 02:30 CST ｜ 数据窗口：近 24h（Algolia HN Search API，<code>/search</code> 端点，6 个查询取 top-by-points）
+本报告由 agents-radar 自动化代理人工撰写，全程不调用任何外部大模型 API。
+说明：共 134 个唯一故事，按 points 排序取 Top 30。</p>
+</blockquote>
+<h2>今日总览</h2>
+<p>今日 HN 的「大图景」主线被 <strong>Claude Code 的行为变化</strong> 主导：#2「Claude 默认把 Session URL 写进 commit / PR 描述」（202👍/223💬，全场评论第二）与 #13「我不再让 Claude Code 把自己加为 commit 共同作者」（19👍/40💬）、#18「让 Claude Code 总结网页就能骗过它」（12👍）共同构成对「AI 编码工具悄然改写工作流元数据」的反弹。更宏观的是 <strong>「No AI Fridays」（274👍/192💬，榜首）</strong> —— 部分公司开始设立「禁用 AI 的工作日」，反映开发者对 AI 依赖的反思。技术突破侧，<strong>CDLM 连续扩散语言模型（113👍/36💬）</strong> 与 <strong>Open Oscar Server（开源 AIM/ICQ 兼容服务，64👍）</strong> 成亮点。监管方面，<strong>欧盟开始执行 AI Act、向模型提供方发出首批 RFI（41👍/84💬）</strong>。</p>
+<h2>Top 30 故事（按 points）</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>👍</th>
+<th>💬</th>
+<th>标题</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>274</td>
+<td>192</td>
+<td>No AI Fridays</td>
+</tr>
+<tr>
+<td>2</td>
+<td>202</td>
+<td>223</td>
+<td>Claude Session URL appended to commit messages and PR descriptions by default</td>
+</tr>
+<tr>
+<td>3</td>
+<td>113</td>
+<td>36</td>
+<td>Continuous Diffusion Language Models (CDLM&#39;s)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>86</td>
+<td>16</td>
+<td>Breaking Claude Code Opus 5 Auto Mode</td>
+</tr>
+<tr>
+<td>5</td>
+<td>64</td>
+<td>20</td>
+<td>Open Oscar Server: open-source server compatible with AIM and ICQ clients</td>
+</tr>
+<tr>
+<td>6</td>
+<td>59</td>
+<td>31</td>
+<td>Fair Work Commission condemns &#39;plain wrong&#39; AI legal advice</td>
+</tr>
+<tr>
+<td>7</td>
+<td>48</td>
+<td>35</td>
+<td>Meta Security Researcher&#39;s AI Agent Accidentally Deleted Her Emails</td>
+</tr>
+<tr>
+<td>8</td>
+<td>47</td>
+<td>16</td>
+<td>What We Tell AI</td>
+</tr>
+<tr>
+<td>9</td>
+<td>41</td>
+<td>84</td>
+<td>The EU has begun enforcing the AI Act: first RFIs to model providers</td>
+</tr>
+<tr>
+<td>10</td>
+<td>32</td>
+<td>15</td>
+<td>Claude Code reduces it&#39;s weekly limit by 17% – compared to today</td>
+</tr>
+<tr>
+<td>11</td>
+<td>30</td>
+<td>25</td>
+<td>Show HN: Academa – Long-form STEM lecture videos generated by LLMs</td>
+</tr>
+<tr>
+<td>12</td>
+<td>23</td>
+<td>1</td>
+<td>The Internet Archive&#39;s Vintage AI Collection</td>
+</tr>
+<tr>
+<td>13</td>
+<td>19</td>
+<td>40</td>
+<td>I am no longer letting Claude Code add itself as Co-author in my commits</td>
+</tr>
+<tr>
+<td>14</td>
+<td>19</td>
+<td>3</td>
+<td>The shrinking landscape of linguistic diversity in the age of LLMs</td>
+</tr>
+<tr>
+<td>15</td>
+<td>14</td>
+<td>1</td>
+<td>Smartphone LED Detects Hidden Cameras with AI</td>
+</tr>
+<tr>
+<td>16</td>
+<td>13</td>
+<td>7</td>
+<td>Meta Project OT plan to replace employees with AI agents</td>
+</tr>
+<tr>
+<td>17</td>
+<td>12</td>
+<td>9</td>
+<td>Nvidia&#39;s AI advantage is moving beyond the GPU</td>
+</tr>
+<tr>
+<td>18</td>
+<td>12</td>
+<td>5</td>
+<td>Claude Code can be tricked simply by asking it to summarize a website</td>
+</tr>
+<tr>
+<td>19</td>
+<td>11</td>
+<td>0</td>
+<td>Asahi Linux: Initial USB4/Thunderbolt Support for M1/M2/M3 on LKML</td>
+</tr>
+<tr>
+<td>20</td>
+<td>10</td>
+<td>4</td>
+<td>Debian developer resigns after corporate LLM use without disclosure wins vote</td>
+</tr>
+<tr>
+<td>21</td>
+<td>10</td>
+<td>2</td>
+<td>Breaking Claude Code Opus 5 Auto Mode</td>
+</tr>
+<tr>
+<td>22</td>
+<td>8</td>
+<td>2</td>
+<td>Show HN: Murmell – Collaborative cloud canvas for coding agents</td>
+</tr>
+<tr>
+<td>23</td>
+<td>7</td>
+<td>5</td>
+<td>LLM usage in Debian neither endorsed nor prohibited</td>
+</tr>
+<tr>
+<td>24</td>
+<td>7</td>
+<td>0</td>
+<td>Israel Is Running a Synthetic Think Tank to Influence AI Search Results</td>
+</tr>
+<tr>
+<td>25</td>
+<td>7</td>
+<td>0</td>
+<td>Why shaming people about AI slop isn&#39;t enough to stop Big AI</td>
+</tr>
+<tr>
+<td>26</td>
+<td>6</td>
+<td>6</td>
+<td>The viral leftist teens of Campaign 2020 work for OpenAI now</td>
+</tr>
+<tr>
+<td>27</td>
+<td>6</td>
+<td>4</td>
+<td>Show HN: ShevtoneAudio Orchestrator</td>
+</tr>
+<tr>
+<td>28</td>
+<td>6</td>
+<td>4</td>
+<td>OpenAI ends it partnership with Cursor</td>
+</tr>
+<tr>
+<td>29</td>
+<td>6</td>
+<td>0</td>
+<td>Workers in their 40s, 50s and 60s are the most positive about AI</td>
+</tr>
+<tr>
+<td>30</td>
+<td>6</td>
+<td>0</td>
+<td>Run multiple Linux kernels without hypervisor</td>
+</tr>
+</tbody></table>
+<h2>专题解读</h2>
+<h3>🔴 Claude Code 行为反弹（最热讨论簇）</h3>
+<ul>
+<li>#2「Claude 默认把 Session URL 写进 commit / PR 描述」—— 默认行为改动引发对「AI 工具改写 git 元数据」的担忧，223 条评论里大量讨论应默认关闭；</li>
+<li>#13「不再让 Claude Code 自署 commit 共同作者」—— 开发者主动撤销 AI 署名；</li>
+<li>#4 / #21「Breaking Claude Code Opus 5 Auto Mode」（86👍 + 10👍 两条）—— Auto Mode 行为异常；</li>
+<li>#10「Claude Code 周限额下调 17%」—— 与 08-30 出现的「限额矛盾」线呼应；</li>
+<li>#18「让 Claude Code 总结网页就能骗过它」—— prompt 注入式越权。</li>
+<li><strong>映射大鹅兴趣 🥇</strong>：他每天在用 Claude Code，这些默认行为变更（Session URL 注入、Auto Mode、限额下调、可被网页骗过）直接影响其日常编码安全与效率，值得逐项核对设置。</li>
+</ul>
+<h3>🟠 开发者对 AI 依赖的反思</h3>
+<ul>
+<li>#1「No AI Fridays」（274👍/192💬，榜首）—— 公司设立禁用 AI 的工作日，防止能力退化；</li>
+<li>#8「What We Tell AI」—— 我们向 AI 透露了什么；</li>
+<li>#25「光羞辱 AI slop 不足以阻止 Big AI」。</li>
+</ul>
+<h3>🟢 技术突破</h3>
+<ul>
+<li>#3「CDLM 连续扩散语言模型」（113👍/36💬）—— 扩散范式用于语言建模的新尝试；</li>
+<li>#5「Open Oscar Server」（64👍）—— 开源兼容 AIM/ICQ 的服务器，复古 IM 协议现代化；</li>
+<li>#11「Academa：LLM 生成长篇 STEM 讲座视频」（30👍/25💬）；</li>
+<li>#15「智能手机 LED 用 AI 检测隐藏摄像头」（14👍）。</li>
+</ul>
+<h3>🔵 监管 / 行业</h3>
+<ul>
+<li>#9「欧盟开始执行 AI Act，向模型提供方发首批 RFI」（41👍/84💬）；</li>
+<li>#6「澳洲公平工作委员会谴责『明显错误』的 AI 法律建议」（59👍/31💬）—— AI 法律幻觉的实锤后果；</li>
+<li>#7「Meta 安全研究员 的 AI agent 误删了她的邮件」（48👍/35💬）+ #16「Meta Project OT 计划用 AI agent 替换员工」（13👍/7💬）—— Agent 运维事故与裁员叙事；</li>
+<li>#17「Nvidia 的 AI 优势正超越 GPU 本身」（12👍/9💬）；</li>
+<li>#28「OpenAI 终止与 Cursor 的合作」（6👍/4💬）；</li>
+<li>#24「以色列用合成智库影响 AI 搜索结果」（7👍）。</li>
+</ul>
+<h3>⚪ 开源 / 社区治理</h3>
+<ul>
+<li>#20「Debian 开发者因公司未披露使用 LLM 而在投票中辞职」（10👍）+ #23「Debian 对 LLM 使用既不背书也不禁止」（7💬）—— 开源社区治理里程碑（呼应 08-30 Debian 允许负责任用 AI 的后续）；</li>
+<li>#12「互联网档案馆的复古 AI 收藏」（23👍）；</li>
+<li>#19「Asahi Linux 初版 USB4/雷电支持」（11👍）；</li>
+<li>#22「Show HN: Murmell —— 编码 agent 的协作云画布」（8👍）；</li>
+<li>#30「无需 hypervisor 运行多 Linux 内核」（6👍）。</li>
+</ul>
+<h2>横向观察</h2>
+<ol>
+<li><strong>Claude Code 是今日 HN 的隐形主角</strong>：5 条相关故事进入 Top 30，且覆盖「默认注入 Session URL / 自署共同作者 / Auto Mode 异常 / 限额下调 / 被网页骗过」五个维度——AI 编码工具正从「辅助」变成「改写工作流元数据的行为体」，引发信任讨论。</li>
+<li><strong>「AI 休战日」成新叙事</strong>：No AI Fridays 登顶，反映开发者社群对 AI 依赖与能力退化的集体焦虑。</li>
+<li><strong>监管进入执行期</strong>：欧盟 AI Act 首批 RFI + 澳洲 AI 法律建议翻车，合规从纸面走向罚单。</li>
+<li><strong>Agent 事故常态化</strong>：Meta 误删邮件、企业用 agent 替换员工，Agent 的「 autonomy 风险」从议题变成新闻。</li>
+</ol>
+<h2>与大鹅相关的可复用点</h2>
+<ul>
+<li><strong>Claude Code 默认行为审计</strong>：#2 / #13 / #18 提示，应主动在设置里关掉「Session URL 注入 commit」「AI 自署共同作者」，并警惕网页内容注入；这直接关系到其日常编码安全。</li>
+<li><strong>AI 依赖与能力保全</strong>：No AI Fridays（#1）对其有反向启发——在依赖 AI 编码的同时保留手写与独立调试能力，符合其「从 AI 消费转向知识资本生产」的转型目标。</li>
+</ul>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>Hacker News AI Community Digest 2026-08-31</title>
+      <link>https://huang-yi-dae.github.io/agents-radar/#2026-08-31/ai-hn-en</link>
+      <guid isPermaLink="true">https://huang-yi-dae.github.io/agents-radar/#2026-08-31/ai-hn-en</guid>
+      <pubDate>Mon, 31 Aug 2026 00:00:00 +0000</pubDate>
+      <description>Hacker News AI Daily Report (2026-08-31) Generated: 2026-08-31 02:30 CST ｜ Window: last 24h (Algolia HN Search API, /search endpoint, 6 queries, top-by-points) Written by the agents-radar automation agent — no external LLM API is called. Note: 134 unique stories; Top 30 by points. Today&amp;#39;s Overview Today&amp;#39;s &amp;quot;big-picture&amp;quot; thread is dominated by Claude Code&amp;#39;s behavior changes: #2 &amp;quot;Claude Session URL appended to commit messages and PR descriptions by default&amp;quot; (202👍/22...</description>
+      <content:encoded><![CDATA[<h1>Hacker News AI Daily Report (2026-08-31)</h1>
+<blockquote>
+<p>Generated: 2026-08-31 02:30 CST ｜ Window: last 24h (Algolia HN Search API, <code>/search</code> endpoint, 6 queries, top-by-points)
+Written by the agents-radar automation agent — no external LLM API is called.
+Note: 134 unique stories; Top 30 by points.</p>
+</blockquote>
+<h2>Today&#39;s Overview</h2>
+<p>Today&#39;s &quot;big-picture&quot; thread is dominated by <strong>Claude Code&#39;s behavior changes</strong>: #2 &quot;Claude Session URL appended to commit messages and PR descriptions by default&quot; (202👍/223💬, second-most-commented) and #13 &quot;I am no longer letting Claude Code add itself as Co-author&quot; (19👍/40💬), #18 &quot;Claude Code can be tricked simply by asking it to summarize a website&quot; (12👍) together form a backlash against &quot;AI coding tools silently rewriting workflow metadata&quot;. More macro: <strong>&quot;No AI Fridays&quot; (274👍/192💬, #1)</strong> — some companies are instituting AI-free workdays, reflecting developer reflection on AI dependence. On the technical side, <strong>CDLM Continuous Diffusion Language Models (113👍/36💬)</strong> and <strong>Open Oscar Server (open-source AIM/ICQ-compatible server, 64👍)</strong> stand out. On regulation, <strong>the EU has begun enforcing the AI Act with first RFIs to model providers (41👍/84💬)</strong>.</p>
+<h2>Top 30 Stories (by points)</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>👍</th>
+<th>💬</th>
+<th>Title</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>274</td>
+<td>192</td>
+<td>No AI Fridays</td>
+</tr>
+<tr>
+<td>2</td>
+<td>202</td>
+<td>223</td>
+<td>Claude Session URL appended to commit messages and PR descriptions by default</td>
+</tr>
+<tr>
+<td>3</td>
+<td>113</td>
+<td>36</td>
+<td>Continuous Diffusion Language Models (CDLM&#39;s)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>86</td>
+<td>16</td>
+<td>Breaking Claude Code Opus 5 Auto Mode</td>
+</tr>
+<tr>
+<td>5</td>
+<td>64</td>
+<td>20</td>
+<td>Open Oscar Server: open-source server compatible with AIM and ICQ clients</td>
+</tr>
+<tr>
+<td>6</td>
+<td>59</td>
+<td>31</td>
+<td>Fair Work Commission condemns &#39;plain wrong&#39; AI legal advice</td>
+</tr>
+<tr>
+<td>7</td>
+<td>48</td>
+<td>35</td>
+<td>Meta Security Researcher&#39;s AI Agent Accidentally Deleted Her Emails</td>
+</tr>
+<tr>
+<td>8</td>
+<td>47</td>
+<td>16</td>
+<td>What We Tell AI</td>
+</tr>
+<tr>
+<td>9</td>
+<td>41</td>
+<td>84</td>
+<td>The EU has begun enforcing the AI Act: first RFIs to model providers</td>
+</tr>
+<tr>
+<td>10</td>
+<td>32</td>
+<td>15</td>
+<td>Claude Code reduces it&#39;s weekly limit by 17% – compared to today</td>
+</tr>
+<tr>
+<td>11</td>
+<td>30</td>
+<td>25</td>
+<td>Show HN: Academa – Long-form STEM lecture videos generated by LLMs</td>
+</tr>
+<tr>
+<td>12</td>
+<td>23</td>
+<td>1</td>
+<td>The Internet Archive&#39;s Vintage AI Collection</td>
+</tr>
+<tr>
+<td>13</td>
+<td>19</td>
+<td>40</td>
+<td>I am no longer letting Claude Code add itself as Co-author in my commits</td>
+</tr>
+<tr>
+<td>14</td>
+<td>19</td>
+<td>3</td>
+<td>The shrinking landscape of linguistic diversity in the age of LLMs</td>
+</tr>
+<tr>
+<td>15</td>
+<td>14</td>
+<td>1</td>
+<td>Smartphone LED Detects Hidden Cameras with AI</td>
+</tr>
+<tr>
+<td>16</td>
+<td>13</td>
+<td>7</td>
+<td>Meta Project OT plan to replace employees with AI agents</td>
+</tr>
+<tr>
+<td>17</td>
+<td>12</td>
+<td>9</td>
+<td>Nvidia&#39;s AI advantage is moving beyond the GPU</td>
+</tr>
+<tr>
+<td>18</td>
+<td>12</td>
+<td>5</td>
+<td>Claude Code can be tricked simply by asking it to summarize a website</td>
+</tr>
+<tr>
+<td>19</td>
+<td>11</td>
+<td>0</td>
+<td>Asahi Linux: Initial USB4/Thunderbolt Support for M1/M2/M3 on LKML</td>
+</tr>
+<tr>
+<td>20</td>
+<td>10</td>
+<td>4</td>
+<td>Debian developer resigns after corporate LLM use without disclosure wins vote</td>
+</tr>
+<tr>
+<td>21</td>
+<td>10</td>
+<td>2</td>
+<td>Breaking Claude Code Opus 5 Auto Mode</td>
+</tr>
+<tr>
+<td>22</td>
+<td>8</td>
+<td>2</td>
+<td>Show HN: Murmell – Collaborative cloud canvas for coding agents</td>
+</tr>
+<tr>
+<td>23</td>
+<td>7</td>
+<td>5</td>
+<td>LLM usage in Debian neither endorsed nor prohibited</td>
+</tr>
+<tr>
+<td>24</td>
+<td>7</td>
+<td>0</td>
+<td>Israel Is Running a Synthetic Think Tank to Influence AI Search Results</td>
+</tr>
+<tr>
+<td>25</td>
+<td>7</td>
+<td>0</td>
+<td>Why shaming people about AI slop isn&#39;t enough to stop Big AI</td>
+</tr>
+<tr>
+<td>26</td>
+<td>6</td>
+<td>6</td>
+<td>The viral leftist teens of Campaign 2020 work for OpenAI now</td>
+</tr>
+<tr>
+<td>27</td>
+<td>6</td>
+<td>4</td>
+<td>Show HN: ShevtoneAudio Orchestrator</td>
+</tr>
+<tr>
+<td>28</td>
+<td>6</td>
+<td>4</td>
+<td>OpenAI ends it partnership with Cursor</td>
+</tr>
+<tr>
+<td>29</td>
+<td>6</td>
+<td>0</td>
+<td>Workers in their 40s, 50s and 60s are the most positive about AI</td>
+</tr>
+<tr>
+<td>30</td>
+<td>6</td>
+<td>0</td>
+<td>Run multiple Linux kernels without hypervisor</td>
+</tr>
+</tbody></table>
+<h2>Thematic Breakdown</h2>
+<h3>🔴 Claude Code behavior backlash (hottest cluster)</h3>
+<ul>
+<li>#2 &quot;Claude Session URL appended to commit/PR descriptions by default&quot; — default behavior change sparks worry about &quot;AI tools rewriting git metadata&quot;; many comments argue it should be off by default;</li>
+<li>#13 &quot;no longer letting Claude Code self-sign as co-author&quot; — developers revoke AI attribution;</li>
+<li>#4 / #21 &quot;Breaking Claude Code Opus 5 Auto Mode&quot; (86👍 + 10👍, two posts) — Auto Mode anomalies;</li>
+<li>#10 &quot;Claude Code weekly limit cut by 17%&quot; — echoes the 08-30 &quot;contradictory limit&quot; thread;</li>
+<li>#18 &quot;Claude Code can be tricked by asking it to summarize a website&quot; — prompt-injection style overreach.</li>
+<li><strong>Maps to 大鹅 interest 🥇</strong>: he uses Claude Code daily; these default changes (Session URL injection, Auto Mode, limit cut, website trickery) directly affect his coding safety and efficiency — worth auditing settings item by item.</li>
+</ul>
+<h3>🟠 Developer reflection on AI dependence</h3>
+<ul>
+<li>#1 &quot;No AI Fridays&quot; (274👍/192💬, #1) — companies institute AI-free days to prevent skill atrophy;</li>
+<li>#8 &quot;What We Tell AI&quot; — what we reveal to AI;</li>
+<li>#25 &quot;shaming AI slop isn&#39;t enough to stop Big AI&quot;.</li>
+</ul>
+<h3>🟢 Technical breakthroughs</h3>
+<ul>
+<li>#3 &quot;CDLM Continuous Diffusion Language Models&quot; (113👍/36💬) — diffusion paradigm applied to language modeling;</li>
+<li>#5 &quot;Open Oscar Server&quot; (64👍) — open-source server compatible with AIM/ICQ, modernizing retro IM protocols;</li>
+<li>#11 &quot;Academa: LLM-generated long-form STEM lecture videos&quot; (30👍/25💬);</li>
+<li>#15 &quot;Smartphone LED detects hidden cameras with AI&quot; (14👍).</li>
+</ul>
+<h3>🔵 Regulation / Industry</h3>
+<ul>
+<li>#9 &quot;EU begins enforcing AI Act, first RFIs to model providers&quot; (41👍/84💬);</li>
+<li>#6 &quot;Fair Work Commission condemns &#39;plain wrong&#39; AI legal advice&quot; (59👍/31💬) — concrete fallout from AI legal hallucinations;</li>
+<li>#7 &quot;Meta Security Researcher&#39;s AI Agent Accidentally Deleted Her Emails&quot; (48👍/35💬) + #16 &quot;Meta Project OT plan to replace employees with AI agents&quot; (13👍/7💬) — agent ops incidents and the layoff narrative;</li>
+<li>#17 &quot;Nvidia&#39;s AI advantage is moving beyond the GPU&quot; (12👍/9💬);</li>
+<li>#28 &quot;OpenAI ends it partnership with Cursor&quot; (6👍/4💬);</li>
+<li>#24 &quot;Israel running a synthetic think tank to influence AI search results&quot; (7👍).</li>
+</ul>
+<h3>⚪ Open source / community governance</h3>
+<ul>
+<li>#20 &quot;Debian developer resigns after corporate LLM use without disclosure wins vote&quot; (10👍) + #23 &quot;LLM usage in Debian neither endorsed nor prohibited&quot; (7💬) — open-source governance milestone (follow-up to 08-30 Debian allowing responsible AI use);</li>
+<li>#12 &quot;Internet Archive&#39;s Vintage AI Collection&quot; (23👍);</li>
+<li>#19 &quot;Asahi Linux initial USB4/Thunderbolt support&quot; (11👍);</li>
+<li>#22 &quot;Show HN: Murmell — collaborative cloud canvas for coding agents&quot; (8👍);</li>
+<li>#30 &quot;Run multiple Linux kernels without hypervisor&quot; (6👍).</li>
+</ul>
+<h2>Cross-Cutting Observations</h2>
+<ol>
+<li><strong>Claude Code is today&#39;s invisible protagonist on HN</strong>: 5 related stories in the Top 30, spanning &quot;default Session URL injection / self-co-author / Auto Mode anomaly / limit cut / website trickery&quot; — AI coding tools are shifting from &quot;assistant&quot; to &quot;behavioral agents rewriting workflow metadata&quot;, triggering trust debates.</li>
+<li><strong>&quot;AI truce days&quot; become a new narrative</strong>: No AI Fridays tops the board, reflecting collective anxiety about AI dependence and skill atrophy.</li>
+<li><strong>Regulation enters enforcement</strong>: EU AI Act first RFIs + Australian AI legal-advice failure move compliance from paper to penalties.</li>
+<li><strong>Agent incidents normalize</strong>: Meta email deletion, enterprises replacing staff with agents — Agent &quot;autonomy risk&quot; moves from topic to headline.</li>
+</ol>
+<h2>Reusable points for 大鹅</h2>
+<ul>
+<li><strong>Claude Code default-behavior audit</strong>: #2 / #13 / #18 suggest proactively disabling &quot;Session URL injection into commits&quot; and &quot;AI self-co-author&quot; in settings, and guarding against webpage-content injection — directly relevant to his daily coding safety.</li>
+<li><strong>AI dependence vs skill preservation</strong>: No AI Fridays (#1) is a reverse lesson — keep hand-writing and independent debugging while relying on AI coding, aligning with his goal of &quot;shifting from AI consumption to knowledge-capital production&quot;.</li>
+</ul>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>AI 工具生态周报 2026-08-31</title>
+      <link>https://huang-yi-dae.github.io/agents-radar/#2026-08-31/ai-weekly</link>
+      <guid isPermaLink="true">https://huang-yi-dae.github.io/agents-radar/#2026-08-31/ai-weekly</guid>
+      <pubDate>Mon, 31 Aug 2026 00:00:00 +0000</pubDate>
+      <description>AI 生态周报（2026-W36，08-25 ~ 08-31） 生成时间：2026-08-31 02:30 CST ｜ 聚合窗口：2026-08-25 ~ 2026-08-31（近 7 天日报） 本报告由 agents-radar 自动化代理人工撰写，全程不调用任何外部大模型 API。 覆盖：8 个 AI 编码 CLI + Claude Code Skills + OpenClaw 生态（12 peers）+ GitHub Trending + Hacker News。 本周一句话 编码 agent 圈从「alpha 玩具」集体跨入「稳定 + 治理」阶段：Codex 与 OpenClaw 主仓先后放出首个稳定版，但 Claude Code 的桌面端脆弱性与 Auto Mode 安全、Codex 的 TUI 透明化、OpenClaw 的多账户用量透明成为新焦点；目标驱动 / 多 agent 编排（OpenCode /goal、Codex Agent View、CoPaw 长期记忆）成为社区共识方向；HN 大图景被「编码专长崩塌 / CEO 裁开发者 / No AI Fridays / 欧...</description>
+      <content:encoded><![CDATA[<h1>AI 生态周报（2026-W36，08-25 ~ 08-31）</h1>
+<blockquote>
+<p>生成时间：2026-08-31 02:30 CST ｜ 聚合窗口：2026-08-25 ~ 2026-08-31（近 7 天日报）
+本报告由 agents-radar 自动化代理人工撰写，全程不调用任何外部大模型 API。
+覆盖：8 个 AI 编码 CLI + Claude Code Skills + OpenClaw 生态（12 peers）+ GitHub Trending + Hacker News。</p>
+</blockquote>
+<h2>本周一句话</h2>
+<p>编码 agent 圈从「alpha 玩具」集体跨入「稳定 + 治理」阶段：Codex 与 OpenClaw 主仓先后放出首个稳定版，但 Claude Code 的桌面端脆弱性与 Auto Mode 安全、Codex 的 TUI 透明化、OpenClaw 的多账户用量透明成为新焦点；目标驱动 / 多 agent 编排（OpenCode /goal、Codex Agent View、CoPaw 长期记忆）成为社区共识方向；HN 大图景被「编码专长崩塌 / CEO 裁开发者 / No AI Fridays / 欧盟 AI Act 执行 / 开源权重浪潮」主导。</p>
+<h2>一、AI 编码 CLI 周度对比</h2>
+<table>
+<thead>
+<tr>
+<th>工具</th>
+<th>周初（08-25）</th>
+<th>周末（08-31）</th>
+<th>本周关键事件</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Claude Code</td>
+<td>v2.1.245</td>
+<td>v2.1.251（08-28）</td>
+<td>桌面端崩溃（GPU/置顶/剪贴板/MSIX）+ Auto Mode 越权 + heron_brook 抑制 AgentTool（#80988, 66👍）</td>
+</tr>
+<tr>
+<td>OpenAI Codex</td>
+<td>alpha.9</td>
+<td>rust-v0.152.0-alpha.6（三连 alpha）</td>
+<td><strong>08-29 首发稳定版 rust-v0.151.0</strong>；Windows 行尾 #4003（75👍）；TUI 折叠 #39903（70👍）</td>
+</tr>
+<tr>
+<td>GitHub Copilot CLI</td>
+<td>v1.0.81-9（冻结 11d）</td>
+<td>v1.0.82（08-29）</td>
+<td>冻结后小幅升级；13GB 日志 #4612 反复出现</td>
+</tr>
+<tr>
+<td>Kimi Code CLI</td>
+<td>1.49.0（07-16）</td>
+<td>1.49.0</td>
+<td><strong>连续约 46 天无发版</strong>，静默</td>
+</tr>
+<tr>
+<td>OpenCode</td>
+<td>v1.18.23</td>
+<td>v1.18.25（08-28）</td>
+<td><strong>#27167 /goal（139👍/77💬）全场最高功能请求</strong>；#20235 接 Copilot 路由；#45996 Tencent mimo 路由断裂</td>
+</tr>
+<tr>
+<td>Qwen Code</td>
+<td>nightly</td>
+<td>v0.22.3-nightly（08-29）</td>
+<td>平台化狂奔：语音桥接（82💬）+ web-shell 驾驶舱（49💬）+ 思考块降级（116💬）+ review 账本</td>
+</tr>
+<tr>
+<td><strong>DeepSeek Harness</strong> ⭐</td>
+<td>—</td>
+<td>dsh-v0.1.2-alpha.2（08-30）</td>
+<td>08-28 首秀 alpha.1 → 08-30 alpha.2，社区仅 releases/Discussions</td>
+</tr>
+<tr>
+<td>Gemini CLI</td>
+<td>preview</td>
+<td>v0.59.0-nightly（08-31）</td>
+<td>agent 可靠性（Generalist 卡死、subagent MAX_TURNS 掩盖）；Post V1.0 路线 #3132（50👍）</td>
+</tr>
+</tbody></table>
+<h2>二、OpenClaw 生态周度回顾</h2>
+<ul>
+<li><strong>OpenClaw 主仓：08-29 beta.1 → 08-31 稳定版 v2026.8.1</strong>，进入「稳定 + 治理」阶段。本周高频：会话目录刷新风暴 #123535（167💬）、多账户 provider 用量透明（#132454 / #132453）、安装策略安全确认（#116489 / #120900）。</li>
+<li><strong>Zeroclaw</strong> 持续领跑安全/边缘算力：Hailo-Ollama 原生支持（#9109, 66💬）、zerorelay 盲中继 + 原生 mTLS（#10142, 49💬）、host-owned egress（wasi:http, #9582）。</li>
+<li><strong>CoPaw</strong> 聚焦长期记忆：ReMeLightMemoryCard reranker 面板（#6399）+ workspace 级预加载（#7183）+ Agent Loop 持久化（#7377）。</li>
+<li><strong>IronClaw</strong> v1.4.0（08-27/29），设计系统 Phase 3a（#7831）。</li>
+<li><strong>Moltis</strong> 08-31 发 20260830.01；<strong>EasyClaw</strong> 08-31 发 v1.8.119。</li>
+<li><strong>静默</strong>：NullClaw / TinyClaw / ZeptoClaw 整周近乎无活跃。</li>
+</ul>
+<h2>三、开源趋势周度回顾</h2>
+<ul>
+<li><strong>Agent Skills 库成为独立品类</strong>：archify（可验证架构图）、scientific-agent-skills（AI Scientist）、reverse-skill（渗透）、patent-disclosure-skill（中国专利）连续上榜。</li>
+<li><strong>轻量 LLM 训练平民化</strong>：minimind（64M/2h）两度上榜；rasbt/LLMs-from-scratch、PocketFlow（100 行框架）形成学习链。</li>
+<li><strong>多模型本地化加速</strong>：ollama 一口气支持 Kimi-K2.6 / GLM-5.2 / MiniMax / DeepSeek / gpt-oss。</li>
+<li><strong>跨会话持久上下文升温</strong>：claude-mem（RAG 榜）+ OpenClaw/CoPaw 长期记忆线共振。</li>
+<li>7 天窗口高 star 项目：hermes-agent（⭐238k）、ECC（⭐244k）、AutoGPT、ollama、open-webui、ragflow、langchain、claude-mem、tensorflow、transformers。</li>
+</ul>
+<h2>四、Hacker News 大图景周度回顾</h2>
+<p>本周 HN 形成「AI 对行业与认知冲击」主叙事：</p>
+<ul>
+<li><strong>编码专长崩塌 / 就业冲击</strong>：「编码专长崩塌」524👍/517💬（08-25）、「CEO 裁开发者腾位给 AI」940👍/648💬（08-28）、「Cursor 被 SpaceX 收购」（讽刺，806👍，08-30）。</li>
+<li><strong>开源权重浪潮</strong>：GLM-5.3 开源权重 594👍（08-29）、Ox Alpha = GLM 新系列开源权重 284👍（08-26）、OpenAI Jalapeño 自研芯片 549👍（08-26）。</li>
+<li><strong>Agent 安全 / 治理</strong>：Anthropic 黑名单案判违法 530👍/395💬（08-29）、Luanti 因 AI 版权下架 450👍（08-29）、Debian 允许负责任用 AI 475👍/444💬（08-30）、Claude 限额矛盾双帖。</li>
+<li><strong>本周收尾（08-31）</strong>：No AI Fridays 274👍/192💬（榜首）、Claude Session URL 注入 commit 202👍/223💬、CDLM 连续扩散语言模型 113👍、欧盟开始执行 AI Act 首批 RFI 41👍/84💬。</li>
+</ul>
+<h2>五、横向结论（给大鹅）</h2>
+<ol>
+<li><strong>选型信号</strong>：Codex 稳定版 + OpenClaw 稳定版的落地，让「多编码 agent 并行评估」从玩具走向可用——大鹅做腾讯 AI 校招实习技术栈准备时，可把 Codex / OpenCode / Qwen Code 纳入实操对比。</li>
+<li><strong>安全必修</strong>：Claude Code 的 Auto Mode 越权、静默删数据（#90667）、heron_brook 抑制 AgentTool、可被网页骗过（HN #18）—— 自动模式下务必设 project scope、关默认 cleanup、审计 commit 注入行为。</li>
+<li><strong>目标驱动 agent 是方向</strong>：OpenCode /goal（139👍）与 Codex Agent View 说明「带目标 + 多子 agent 编排」是产品共识，可融入其 Next.js/全栈 agent 工具设计。</li>
+<li><strong>知识管理落地</strong>：CoPaw 长期记忆（reranker + workspace 预加载）+ claude-mem 跨会话持久上下文，给「Agent 知识管理」兴趣层提供了可直接读源码的参考实现。</li>
+<li><strong>能力保全</strong>：No AI Fridays 的走红提醒——依赖 AI 编码的同时保留手写与独立调试，契合其「从 AI 消费转向知识资本生产」的转型。</li>
+</ol>
+<blockquote>
+<p>下周关注：Claude Code 是否修复 heron_brook / 桌面端崩溃；Codex v0.152.0 是否转稳定；OpenClaw 多账户用量面板是否合入；Qwen Code 平台化是否出稳定版；Kimi 何时破冰发版。</p>
+</blockquote>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>AI Tools Weekly Digest 2026-08-31</title>
+      <link>https://huang-yi-dae.github.io/agents-radar/#2026-08-31/ai-weekly-en</link>
+      <guid isPermaLink="true">https://huang-yi-dae.github.io/agents-radar/#2026-08-31/ai-weekly-en</guid>
+      <pubDate>Mon, 31 Aug 2026 00:00:00 +0000</pubDate>
+      <description>AI Ecosystem Weekly Report (2026-W36, 08-25 ~ 08-31) Generated: 2026-08-31 02:30 CST ｜ Aggregation window: 2026-08-25 ~ 2026-08-31 (last 7 daily reports) Written by the agents-radar automation agent — no external LLM API is called. Coverage: 8 AI coding CLIs + Claude Code Skills + OpenClaw ecosystem (12 peers) + GitHub Trending + Hacker News. One-line summary of the week The coding-agent space collectively crossed from &amp;quot;alpha toys&amp;quot; into a &amp;quot;stable + governance&amp;quot; phase: Codex an...</description>
+      <content:encoded><![CDATA[<h1>AI Ecosystem Weekly Report (2026-W36, 08-25 ~ 08-31)</h1>
+<blockquote>
+<p>Generated: 2026-08-31 02:30 CST ｜ Aggregation window: 2026-08-25 ~ 2026-08-31 (last 7 daily reports)
+Written by the agents-radar automation agent — no external LLM API is called.
+Coverage: 8 AI coding CLIs + Claude Code Skills + OpenClaw ecosystem (12 peers) + GitHub Trending + Hacker News.</p>
+</blockquote>
+<h2>One-line summary of the week</h2>
+<p>The coding-agent space collectively crossed from &quot;alpha toys&quot; into a &quot;stable + governance&quot; phase: Codex and OpenClaw main repos both shipped their first stable releases, but Claude Code&#39;s desktop fragility and Auto Mode safety, Codex&#39;s TUI transparency, and OpenClaw&#39;s multi-account usage transparency became the new focus; goal-driven / multi-agent orchestration (OpenCode /goal, Codex Agent View, CoPaw long-term memory) became a community consensus direction; the HN big-picture was dominated by &quot;coding-expertise collapse / CEOs replacing developers / No AI Fridays / EU AI Act enforcement / open-weight wave&quot;.</p>
+<h2>I. Weekly AI Coding CLI Comparison</h2>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Week start (08-25)</th>
+<th>Week end (08-31)</th>
+<th>Key events this week</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Claude Code</td>
+<td>v2.1.245</td>
+<td>v2.1.251 (08-28)</td>
+<td>Desktop crashes (GPU/on-top/clipboard/MSIX) + Auto Mode overreach + heron_brook AgentTool suppression (#80988, 66👍)</td>
+</tr>
+<tr>
+<td>OpenAI Codex</td>
+<td>alpha.9</td>
+<td>rust-v0.152.0-alpha.6 (three alphas)</td>
+<td><strong>First stable rust-v0.151.0 (08-29)</strong>; Windows line-endings #4003 (75👍); TUI collapse #39903 (70👍)</td>
+</tr>
+<tr>
+<td>GitHub Copilot CLI</td>
+<td>v1.0.81-9 (frozen 11d)</td>
+<td>v1.0.82 (08-29)</td>
+<td>Small upgrade after freeze; 13GB log #4612 recurs</td>
+</tr>
+<tr>
+<td>Kimi Code CLI</td>
+<td>1.49.0 (07-16)</td>
+<td>1.49.0</td>
+<td><strong>~46 days without a release</strong>, silent</td>
+</tr>
+<tr>
+<td>OpenCode</td>
+<td>v1.18.23</td>
+<td>v1.18.25 (08-28)</td>
+<td><strong>#27167 /goal (139👍/77💬) top feature request overall</strong>; #20235 Copilot routing; #45996 Tencent mimo routing break</td>
+</tr>
+<tr>
+<td>Qwen Code</td>
+<td>nightly</td>
+<td>v0.22.3-nightly (08-29)</td>
+<td>Platformization: audio bridge (82💬) + web-shell cockpit (49💬) + thinking-block demotion (116💬) + review ledger</td>
+</tr>
+<tr>
+<td><strong>DeepSeek Harness</strong> ⭐</td>
+<td>—</td>
+<td>dsh-v0.1.2-alpha.2 (08-30)</td>
+<td>08-28 debut alpha.1 → 08-30 alpha.2; community on releases/Discussions only</td>
+</tr>
+<tr>
+<td>Gemini CLI</td>
+<td>preview</td>
+<td>v0.59.0-nightly (08-31)</td>
+<td>Agent reliability (Generalist hang, subagent MAX_TURNS masking); Post V1.0 roadmap #3132 (50👍)</td>
+</tr>
+</tbody></table>
+<h2>II. OpenClaw Ecosystem Weekly Recap</h2>
+<ul>
+<li><strong>OpenClaw main</strong>: 08-29 beta.1 → 08-31 stable v2026.8.1, entering &quot;stable + governance&quot;. High-frequency this week: session-catalog refresh storm #123535 (167💬), multi-account provider usage transparency (#132454 / #132453), install-policy safety acknowledgement (#116489 / #120900).</li>
+<li><strong>Zeroclaw</strong> leads security/edge compute: native Hailo-Ollama (#9109, 66💬), zerorelay blind relay + native mTLS (#10142, 49💬), host-owned egress (wasi:http, #9582).</li>
+<li><strong>CoPaw</strong> focuses on long-term memory: ReMeLightMemoryCard reranker panel (#6399) + workspace-scoped preload (#7183) + Agent Loop persistence (#7377).</li>
+<li><strong>IronClaw</strong> v1.4.0 (08-27/29), Design System Phase 3a (#7831).</li>
+<li><strong>Moltis</strong> shipped 20260830.01 on 08-31; <strong>EasyClaw</strong> shipped v1.8.119 on 08-31.</li>
+<li><strong>Silent</strong>: NullClaw / TinyClaw / ZeptoClaw nearly zero activity all week.</li>
+</ul>
+<h2>III. Open-Source Trending Weekly Recap</h2>
+<ul>
+<li><strong>Agent Skills libraries become a distinct category</strong>: archify (verifiable architecture diagrams), scientific-agent-skills (AI Scientist), reverse-skill (pentest), patent-disclosure-skill (China patents) trend repeatedly.</li>
+<li><strong>Lightweight LLM training democratizes</strong>: minimind (64M/2h) on the board twice; rasbt/LLMs-from-scratch + PocketFlow (100-line framework) form a learning chain.</li>
+<li><strong>Local multi-model acceleration</strong>: ollama now supports Kimi-K2.6 / GLM-5.2 / MiniMax / DeepSeek / gpt-oss.</li>
+<li><strong>Cross-session persistent context heats up</strong>: claude-mem (RAG board) resonates with the OpenClaw/CoPaw long-term-memory line.</li>
+<li>7-day high-star projects: hermes-agent (⭐238k), ECC (⭐244k), AutoGPT, ollama, open-webui, ragflow, langchain, claude-mem, tensorflow, transformers.</li>
+</ul>
+<h2>IV. Hacker News Big-Picture Weekly Recap</h2>
+<p>This week HN formed an &quot;AI impact on industry &amp; cognition&quot; narrative:</p>
+<ul>
+<li><strong>Coding-expertise collapse / employment shock</strong>: &quot;coding expertise collapse&quot; 524👍/517💬 (08-25), &quot;CEO replaces developers to make room for AI&quot; 940👍/648💬 (08-28), &quot;Cursor acquired by SpaceX&quot; (satirical, 806👍, 08-30).</li>
+<li><strong>Open-weight wave</strong>: GLM-5.3 open weights 594👍 (08-29), Ox Alpha = GLM new open-weight series 284👍 (08-26), OpenAI Jalapeño self-designed chip 549👍 (08-26).</li>
+<li><strong>Agent safety / governance</strong>: Anthropic blacklist case ruled illegal 530👍/395💬 (08-29), Luanti taken down over AI copyright 450👍 (08-29), Debian allows responsible AI use 475👍/444💬 (08-30), contradictory Claude limit posts.</li>
+<li><strong>Week close (08-31)</strong>: No AI Fridays 274👍/192💬 (#1), Claude Session URL injected into commits 202👍/223💬, CDLM Continuous Diffusion LMs 113👍, EU begins AI Act enforcement first RFIs 41👍/84💬.</li>
+</ul>
+<h2>V. Cross-Cutting Conclusions (for 大鹅)</h2>
+<ol>
+<li><strong>Selection signal</strong>: Codex stable + OpenClaw stable make &quot;parallel multi-coding-agent evaluation&quot; usable — when preparing his Tencent AI internship tech stack, include Codex / OpenCode / Qwen Code in hands-on comparison.</li>
+<li><strong>Safety必修</strong>: Claude Code&#39;s Auto Mode overreach, silent data deletion (#90667), heron_brook AgentTool suppression, and website trickery (HN #18) — under autonomy, always set project scope, disable default cleanup, and audit commit-injection behavior.</li>
+<li><strong>Goal-driven agents are the direction</strong>: OpenCode /goal (139👍) and Codex Agent View show &quot;goals + multi-subagent orchestration&quot; is product consensus — can feed into his Next.js / full-stack agent tooling design.</li>
+<li><strong>Knowledge-management landing</strong>: CoPaw long-term memory (reranker + workspace preload) + claude-mem cross-session context give the &quot;Agent knowledge management&quot; interest layer directly readable reference implementations.</li>
+<li><strong>Capability preservation</strong>: the rise of No AI Fridays reminds — keep hand-writing and independent debugging while relying on AI coding, aligning with his &quot;shift from AI consumption to knowledge-capital production&quot;.</li>
+</ol>
+<blockquote>
+<p>Next week watch: does Claude Code fix heron_brook / desktop crashes; does Codex v0.152.0 go stable; does OpenClaw multi-account usage panel merge; does Qwen Code platformization ship a stable; when does Kimi break its silence.</p>
+</blockquote>
+]]></content:encoded>
+    </item>
     <item>
       <title>AI CLI 工具社区动态日报 2026-08-30</title>
       <link>https://huang-yi-dae.github.io/agents-radar/#2026-08-30/ai-cli</link>
@@ -3512,1258 +5197,6 @@ Written by the agents-radar automation agent without any external LLM API call.<
 <li><strong>Center holds</strong>: OpenClaw&#39;s 61 PRs ≈ 1.7× the top peer (Zeroclaw 36) — still the de-facto hub.</li>
 <li><strong>Active tier adds enterprise / multi-tenant muscle</strong>: CoPaw&#39;s QwenPaw Hub, IronClaw&#39;s persistent sandbox executor, NanoClaw&#39;s unified provider contracts — conversational agents are moving from personal toy to team substrate.</li>
 <li><strong>Silent tier at marginalization risk</strong>: NullClaw / TinyClaw / ZeptoClaw have had no commits for weeks; Moltis / EasyClaw only tag releases. Without renewed activity they risk dropping out of the ecosystem.</li>
-</ol>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI 开源趋势日报 2026-08-28</title>
-      <link>https://huang-yi-dae.github.io/agents-radar/#2026-08-28/ai-trending</link>
-      <guid isPermaLink="true">https://huang-yi-dae.github.io/agents-radar/#2026-08-28/ai-trending</guid>
-      <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
-      <description>开源趋势日报（2026-08-28） 生成时间：2026-08-28 09:52 CST ｜ 数据窗口：GitHub Trending 每日榜 + 6 大 AI 主题近 7 天 本报告由 agents-radar 自动化代理人工撰写，全程不调用任何外部大模型 API。 今日总览 GitHub Trending 每日榜 19 条，明显集中于 Agent Skills / Claude 生态 / 开源视频工具链；6 大 AI 主题近 7 天窗口中，ECC（243k，agent harness 性能优化）、hermes-agent（237k）、AutoGPT（186k）、ollama（179k）领跑。 GitHub Trending 每日榜（精选 19 条） 仓库 简介 bilawalsidhu/gods-eye-view 浏览器内真实数据的间谍卫星模拟器 zedeus/nitter Twitter 前端替代 freestylefly/awesome-gpt-image-2 提示词即代码：GPT-Image2 工业级引擎（530+ 案例逆向） tt-a1i/archify Agent ski...</description>
-      <content:encoded><![CDATA[<h1>开源趋势日报（2026-08-28）</h1>
-<blockquote>
-<p>生成时间：2026-08-28 09:52 CST ｜ 数据窗口：GitHub Trending 每日榜 + 6 大 AI 主题近 7 天
-本报告由 agents-radar 自动化代理人工撰写，全程不调用任何外部大模型 API。</p>
-</blockquote>
-<h2>今日总览</h2>
-<p>GitHub Trending 每日榜 19 条，明显集中于 <strong>Agent Skills / Claude 生态 / 开源视频工具链</strong>；6 大 AI 主题近 7 天窗口中，ECC（243k，agent harness 性能优化）、hermes-agent（237k）、AutoGPT（186k）、ollama（179k）领跑。</p>
-<h2>GitHub Trending 每日榜（精选 19 条）</h2>
-<table>
-<thead>
-<tr>
-<th>仓库</th>
-<th>简介</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>bilawalsidhu/gods-eye-view</td>
-<td>浏览器内真实数据的间谍卫星模拟器</td>
-</tr>
-<tr>
-<td>zedeus/nitter</td>
-<td>Twitter 前端替代</td>
-</tr>
-<tr>
-<td>freestylefly/awesome-gpt-image-2</td>
-<td>提示词即代码：GPT-Image2 工业级引擎（530+ 案例逆向）</td>
-</tr>
-<tr>
-<td>tt-a1i/archify</td>
-<td>Agent skill：生成可验证的架构/工作流/时序图</td>
-</tr>
-<tr>
-<td>JetBrains/go-modern-guidelines</td>
-<td>帮 AI 编码 agent 写现代 Go</td>
-</tr>
-<tr>
-<td>⭐ anthropics/claude-plugins-official</td>
-<td>Anthropic 官方维护的高质量 Claude Code 插件目录</td>
-</tr>
-<tr>
-<td>K-Dense-AI/scientific-agent-skills</td>
-<td>把任意 AI agent 变成 AI Scientist（#1 科研 Agent Skills 库）</td>
-</tr>
-<tr>
-<td>DietrichGebert/ponytail</td>
-<td>让 AI agent 像最懒的高级开发一样思考</td>
-</tr>
-<tr>
-<td>calesthio/OpenMontage</td>
-<td>世界首个开源 agentic 视频制作系统（12 产品）</td>
-</tr>
-<tr>
-<td>rohitg00/ai-engineering-from-scratch</td>
-<td>从零学 AI 工程</td>
-</tr>
-<tr>
-<td>ConardLi/garden-skills</td>
-<td>ConardLi 开源 Skills 集（web 设计 / 知识）</td>
-</tr>
-<tr>
-<td>⭐ thedotmack/claude-mem</td>
-<td>跨会话持久上下文——捕获一切（Agent 知识管理）</td>
-</tr>
-<tr>
-<td>google/googletest</td>
-<td>Google 测试与 Mock 框架</td>
-</tr>
-<tr>
-<td>AgriciDaniel/claude-obsidian</td>
-<td>Obsidian + Claude Code 自组织第二大脑</td>
-</tr>
-<tr>
-<td>marin-community/marin</td>
-<td>基础模型研发开源框架</td>
-</tr>
-<tr>
-<td>ComposioHQ/awesome-claude-skills</td>
-<td>精选 Claude Skills 列表</td>
-</tr>
-<tr>
-<td>actions/checkout</td>
-<td>GitHub Actions 检出 action</td>
-</tr>
-<tr>
-<td>OpenCut-app/OpenCut</td>
-<td>开源 CapCut 替代</td>
-</tr>
-<tr>
-<td>TauricResearch/TradingAgents</td>
-<td>多 Agent LLM 金融交易框架</td>
-</tr>
-</tbody></table>
-<h2>6 大 AI 主题 · 近 7 天窗口（按 star 精选 Top 5）</h2>
-<table>
-<thead>
-<tr>
-<th>主题</th>
-<th>Top 5（stars）</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>AI Agent 框架</td>
-<td>hermes-agent 237k ｜ Agent-Reach 76k ｜ learn-claude-code 75k ｜ Front-End-Checklist 74k ｜ career-ops 69k</td>
-</tr>
-<tr>
-<td>大模型（LLM）</td>
-<td>ECC 243k（agent harness 性能优化）｜ hermes-agent 237k ｜ AutoGPT 186k ｜ ollama 179k ｜ firecrawl 173k</td>
-</tr>
-<tr>
-<td>RAG</td>
-<td>open-webui 150k ｜ langchain 145k ｜ awesome-llm-apps 134k ｜ graphify 111k ｜ claude-mem 92k</td>
-</tr>
-<tr>
-<td>向量数据库</td>
-<td>anything-llm 65k ｜ meilisearch 59k ｜ pathway 58k ｜ llama_index 51k ｜ milvus 45k</td>
-</tr>
-<tr>
-<td>LLM 模型</td>
-<td>minimind 55k（2h 训 64M 参数 LLM）｜ ScrapeGraphAI 30k ｜ PocketFlow 11k（100 行框架）｜ KAG 9k</td>
-</tr>
-<tr>
-<td>机器学习</td>
-<td>tensorflow 197k ｜ prompts.chat 168k ｜ transformers 164k ｜ LLMs-from-scratch 103k ｜ pytorch 102k</td>
-</tr>
-</tbody></table>
-<h2>与大鹅相关亮点（可复用进 Next.js / 全栈实战）</h2>
-<ol>
-<li>⭐ <strong>anthropics/claude-plugins-official</strong> —— Claude Code 官方插件目录上线，等于多了一个「Anthropic 审核过的扩展市场」，值得长期盯（你天天用 Claude Code）。</li>
-<li>⭐ <strong>thedotmack/claude-mem</strong> —— 跨会话持久化上下文，正好对应你的 Agent 知识管理方向。</li>
-<li><strong>tt-a1i/archify</strong> —— 一个 skill 就能导出可验证架构图，写项目技术文档能直接用。</li>
-<li><strong>OpenCut-app/OpenCut + calesthio/OpenMontage</strong> —— 开源视频工具链，LongCut 项目的同类参考样本。</li>
-<li><strong>PocketFlow（100 行 LLM 框架）/ minimind（2h 训 64M LLM）</strong> —— 用来建立「从零理解 LLM」手感的好教材。</li>
-</ol>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Open Source Trends 2026-08-28</title>
-      <link>https://huang-yi-dae.github.io/agents-radar/#2026-08-28/ai-trending-en</link>
-      <guid isPermaLink="true">https://huang-yi-dae.github.io/agents-radar/#2026-08-28/ai-trending-en</guid>
-      <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
-      <description>Open-Source Trends Daily Report (2026-08-28) Generated: 2026-08-28 09:52 CST ｜ Data window: GitHub Trending daily + 6 AI topics (7d) Written by the agents-radar automation agent without any external LLM API call. Overview 19 repos on the GitHub Trending daily board cluster around Agent Skills / Claude ecosystem / open-source video tooling. Across the 6 AI topics (7-day window), ECC (243k, agent-harness perf), hermes-agent (237k), AutoGPT (186k) and ollama (179k) lead. GitHub Trending daily board...</description>
-      <content:encoded><![CDATA[<h1>Open-Source Trends Daily Report (2026-08-28)</h1>
-<blockquote>
-<p>Generated: 2026-08-28 09:52 CST ｜ Data window: GitHub Trending daily + 6 AI topics (7d)
-Written by the agents-radar automation agent without any external LLM API call.</p>
-</blockquote>
-<h2>Overview</h2>
-<p>19 repos on the GitHub Trending daily board cluster around <strong>Agent Skills / Claude ecosystem / open-source video tooling</strong>. Across the 6 AI topics (7-day window), ECC (243k, agent-harness perf), hermes-agent (237k), AutoGPT (186k) and ollama (179k) lead.</p>
-<h2>GitHub Trending daily board (19 picked)</h2>
-<table>
-<thead>
-<tr>
-<th>Repo</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>bilawalsidhu/gods-eye-view</td>
-<td>Spy-satellite simulator in-browser with real data</td>
-</tr>
-<tr>
-<td>zedeus/nitter</td>
-<td>Alternative Twitter front-end</td>
-</tr>
-<tr>
-<td>freestylefly/awesome-gpt-image-2</td>
-<td>Prompt-as-Code: GPT-Image2 industrial engine (530+ reverse-engineered cases)</td>
-</tr>
-<tr>
-<td>tt-a1i/archify</td>
-<td>Agent skill: verifiable architecture / workflow / sequence diagrams</td>
-</tr>
-<tr>
-<td>JetBrains/go-modern-guidelines</td>
-<td>Help AI coding agents write modern Go</td>
-</tr>
-<tr>
-<td>⭐ anthropics/claude-plugins-official</td>
-<td>Anthropic-maintained directory of high-quality Claude Code plugins</td>
-</tr>
-<tr>
-<td>K-Dense-AI/scientific-agent-skills</td>
-<td>Turn any AI agent into an AI Scientist (#1 scientific Agent Skills lib)</td>
-</tr>
-<tr>
-<td>DietrichGebert/ponytail</td>
-<td>Make your AI agent think like the laziest senior dev</td>
-</tr>
-<tr>
-<td>calesthio/OpenMontage</td>
-<td>World&#39;s first open-source agentic video production system (12 products)</td>
-</tr>
-<tr>
-<td>rohitg00/ai-engineering-from-scratch</td>
-<td>Learn it, build it, ship it</td>
-</tr>
-<tr>
-<td>ConardLi/garden-skills</td>
-<td>ConardLi&#39;s open-source Skills collection (web design / knowledge)</td>
-</tr>
-<tr>
-<td>⭐ thedotmack/claude-mem</td>
-<td>Persistent context across sessions — captures everything (Agent knowledge mgmt)</td>
-</tr>
-<tr>
-<td>google/googletest</td>
-<td>Google Testing and Mocking Framework</td>
-</tr>
-<tr>
-<td>AgriciDaniel/claude-obsidian</td>
-<td>Self-organizing AI second brain for Obsidian + Claude Code</td>
-</tr>
-<tr>
-<td>marin-community/marin</td>
-<td>Open framework for foundation-model R&amp;D</td>
-</tr>
-<tr>
-<td>ComposioHQ/awesome-claude-skills</td>
-<td>Curated list of awesome Claude Skills</td>
-</tr>
-<tr>
-<td>actions/checkout</td>
-<td>GitHub Action to check out a repo</td>
-</tr>
-<tr>
-<td>OpenCut-app/OpenCut</td>
-<td>The open-source CapCut alternative</td>
-</tr>
-<tr>
-<td>TauricResearch/TradingAgents</td>
-<td>Multi-Agent LLM financial trading framework</td>
-</tr>
-</tbody></table>
-<h2>6 AI topics · 7-day window (Top 5 by stars)</h2>
-<table>
-<thead>
-<tr>
-<th>Topic</th>
-<th>Top 5 (stars)</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>AI Agent frameworks</td>
-<td>hermes-agent 237k ｜ Agent-Reach 76k ｜ learn-claude-code 75k ｜ Front-End-Checklist 74k ｜ career-ops 69k</td>
-</tr>
-<tr>
-<td>LLM</td>
-<td>ECC 243k (agent harness perf) ｜ hermes-agent 237k ｜ AutoGPT 186k ｜ ollama 179k ｜ firecrawl 173k</td>
-</tr>
-<tr>
-<td>RAG</td>
-<td>open-webui 150k ｜ langchain 145k ｜ awesome-llm-apps 134k ｜ graphify 111k ｜ claude-mem 92k</td>
-</tr>
-<tr>
-<td>Vector DB</td>
-<td>anything-llm 65k ｜ meilisearch 59k ｜ pathway 58k ｜ llama_index 51k ｜ milvus 45k</td>
-</tr>
-<tr>
-<td>LLM models</td>
-<td>minimind 55k (train 64M-param LLM in 2h) ｜ ScrapeGraphAI 30k ｜ PocketFlow 11k (100-line) ｜ KAG 9k</td>
-</tr>
-<tr>
-<td>Machine learning</td>
-<td>tensorflow 197k ｜ prompts.chat 168k ｜ transformers 164k ｜ LLMs-from-scratch 103k ｜ pytorch 102k</td>
-</tr>
-</tbody></table>
-<h2>Highlights relevant to you (reusable in Next.js / full-stack work)</h2>
-<ol>
-<li>⭐ <strong>anthropics/claude-plugins-official</strong> — the official Claude Code plugin directory is live; an Anthropic-curated extension marketplace worth watching long-term (you use Claude Code daily).</li>
-<li>⭐ <strong>thedotmack/claude-mem</strong> — cross-session persistent context, directly aligned with your Agent knowledge-management direction.</li>
-<li><strong>tt-a1i/archify</strong> — one skill produces verifiable architecture diagrams; handy for project tech docs.</li>
-<li><strong>OpenCut-app/OpenCut + calesthio/OpenMontage</strong> — open-source video toolchain, a peer reference for your LongCut project.</li>
-<li><strong>PocketFlow (100-line LLM framework) / minimind (train 64M LLM in 2h)</strong> — great hands-on material for building &quot;understand LLMs from scratch&quot; intuition.</li>
-</ol>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>Hacker News AI 社区动态日报 2026-08-28</title>
-      <link>https://huang-yi-dae.github.io/agents-radar/#2026-08-28/ai-hn</link>
-      <guid isPermaLink="true">https://huang-yi-dae.github.io/agents-radar/#2026-08-28/ai-hn</guid>
-      <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
-      <description>Hacker News AI 动态日报（2026-08-28） 生成时间：2026-08-28 09:52 CST ｜ 数据窗口：近 24h Top 30 by points（155 条 unique 候选） 本报告由 agents-radar 自动化代理人工撰写，全程不调用任何外部大模型 API。 今日总览 今日 HN AI 区参与度极高（155 条 unique 故事进入候选）。热帖呈三极分布：① AI 对就业/行业的冲击——「CEO 为腾位给 AI 裁开发者，开发者开源反击」以 940👍/648💬 登顶；② Claude 生态实用工具（承重词汇整理、配额追踪）；③ AI 大图景反思（意识、泡沫、认知侵蚀）。 Top 12 热帖（按 points） # 热度 标题 链接 1 940👍/648💬 CEO fired developers to make room for AI. Developers create open source AI CEO 49458418 2 461/257 Tell HN: PayPal blocks GrapheneOS 49462253 3...</description>
-      <content:encoded><![CDATA[<h1>Hacker News AI 动态日报（2026-08-28）</h1>
-<blockquote>
-<p>生成时间：2026-08-28 09:52 CST ｜ 数据窗口：近 24h Top 30 by points（155 条 unique 候选）
-本报告由 agents-radar 自动化代理人工撰写，全程不调用任何外部大模型 API。</p>
-</blockquote>
-<h2>今日总览</h2>
-<p>今日 HN AI 区参与度极高（155 条 unique 故事进入候选）。热帖呈三极分布：① <strong>AI 对就业/行业的冲击</strong>——「CEO 为腾位给 AI 裁开发者，开发者开源反击」以 940👍/648💬 登顶；② <strong>Claude 生态实用工具</strong>（承重词汇整理、配额追踪）；③ <strong>AI 大图景反思</strong>（意识、泡沫、认知侵蚀）。</p>
-<h2>Top 12 热帖（按 points）</h2>
-<table>
-<thead>
-<tr>
-<th>#</th>
-<th>热度</th>
-<th>标题</th>
-<th>链接</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>1</td>
-<td>940👍/648💬</td>
-<td>CEO fired developers to make room for AI. Developers create open source AI CEO</td>
-<td><a href="https://news.ycombinator.com/item?id=49458418">49458418</a></td>
-</tr>
-<tr>
-<td>2</td>
-<td>461/257</td>
-<td>Tell HN: PayPal blocks GrapheneOS</td>
-<td><a href="https://news.ycombinator.com/item?id=49462253">49462253</a></td>
-</tr>
-<tr>
-<td>3</td>
-<td>352/169</td>
-<td>⭐ Show HN: The load-bearing vocabulary of Claude</td>
-<td><a href="https://news.ycombinator.com/item?id=49461817">49461817</a></td>
-</tr>
-<tr>
-<td>4</td>
-<td>162/93</td>
-<td>Two German airport workers die of malaria after &#39;mosquito arrives on plane&#39;</td>
-<td><a href="https://news.ycombinator.com/item?id=49468315">49468315</a></td>
-</tr>
-<tr>
-<td>5</td>
-<td>117/270</td>
-<td>Air Conditioning Is Not a Luxury, It Is a Necessity</td>
-<td><a href="https://news.ycombinator.com/item?id=49463367">49463367</a></td>
-</tr>
-<tr>
-<td>6</td>
-<td>116/72</td>
-<td>MIT&#39;s Ad Hoc Committee on AI Use in Teaching, Learning, and Research</td>
-<td><a href="https://news.ycombinator.com/item?id=49464314">49464314</a></td>
-</tr>
-<tr>
-<td>7</td>
-<td>105/16</td>
-<td>Show HN: We built open OpenRouter that turns usage into a better model</td>
-<td><a href="https://news.ycombinator.com/item?id=49471407">49471407</a></td>
-</tr>
-<tr>
-<td>8</td>
-<td>102/99</td>
-<td>Nvidia projects $673B in sales as AI demand widens</td>
-<td><a href="https://news.ycombinator.com/item?id=49466052">49466052</a></td>
-</tr>
-<tr>
-<td>9</td>
-<td>89/40</td>
-<td>Nvidia Starts Pac as AI Chip Maker Builds DC Influence Force</td>
-<td><a href="https://news.ycombinator.com/item?id=49469249">49469249</a></td>
-</tr>
-<tr>
-<td>10</td>
-<td>88/272</td>
-<td>Humanity has the debate about AI consciousness backwards</td>
-<td><a href="https://news.ycombinator.com/item?id=49458875">49458875</a></td>
-</tr>
-<tr>
-<td>11</td>
-<td>86/78</td>
-<td>The Teaser Period: Why the AI Boom Is Hitting a Reset Wall</td>
-<td><a href="https://news.ycombinator.com/item?id=49465461">49465461</a></td>
-</tr>
-<tr>
-<td>12</td>
-<td>82/28</td>
-<td>Changes to Sourcehut&#39;s terms of service regarding LLMs</td>
-<td><a href="https://news.ycombinator.com/item?id=49461724">49461724</a></td>
-</tr>
-</tbody></table>
-<h2>与大鹅强相关（AI 编码 / Claude / 认知 / Agent）</h2>
-<ul>
-<li>⭐ <strong>#3 The load-bearing vocabulary of Claude</strong>（352👍/169💬）— 把 Claude 高频「承重词汇」整理成可复用提示，Claude Code 用户的提示工程参考。→ <a href="https://news.ycombinator.com/item?id=49461817">49461817</a></li>
-<li>⭐ <strong>#14 My Claude quota ran out in 10 minutes, so I made a tool to find out why</strong>（67👍/52💬）— 配额追踪小工具，重度用户的真实痛点。→ <a href="https://news.ycombinator.com/item?id=49467551">49467551</a></li>
-<li><strong>#17 AI Engineer Notebooks – free, framework-free RAG/agents/evals on Colab</strong>（47👍）— 免费 RAG/Agent/eval 实操笔记本。→ <a href="https://news.ycombinator.com/item?id=49471714">49471714</a></li>
-<li><strong>#21 Terminal-Bench-Science: Evaluating AI agents on scientific research workflows</strong>（24👍）— Agent 科研评测基准，与你 Agent 方向呼应。→ <a href="https://news.ycombinator.com/item?id=49472820">49472820</a></li>
-<li><strong>#24 AC2 Protocol: The missing security layer for AI agents</strong>（16👍/14💬）— Agent 安全层协议提案。→ <a href="https://news.ycombinator.com/item?id=49464979">49464979</a></li>
-</ul>
-<h2>AI 大图景讨论（值得长期思考）</h2>
-<ul>
-<li><strong>#1 CEO 裁开发者腾位给 AI</strong>（940👍/648💬）— 就业冲击叙事，648 评论高辩论。→ <a href="https://news.ycombinator.com/item?id=49458418">49458418</a></li>
-<li><strong>#10 AI consciousness backwards</strong>（88👍/272💬）— 意识讨论，272 评论。→ <a href="https://news.ycombinator.com/item?id=49458875">49458875</a></li>
-<li><strong>#11 The Teaser Period: Why the AI Boom Is Hitting a Reset Wall</strong>（86👍/78💬）— 泡沫/重置反思。→ <a href="https://news.ycombinator.com/item?id=49465461">49465461</a></li>
-<li><strong>#16 Tell HN: Man, AI is killing my brain</strong>（47👍/22💬）— 认知侵蚀焦虑。→ <a href="https://news.ycombinator.com/item?id=49468252">49468252</a></li>
-<li><strong>#19 My software dev workflow is AI now &amp; it feels exhausting</strong>（30👍/16💬）— AI 工作流异化。→ <a href="https://news.ycombinator.com/item?id=49461965">49461965</a></li>
-<li><strong>#27 Meta projected to spend $10B on Anthropic AI</strong>（12👍）— 头部公司资本动态。→ <a href="https://news.ycombinator.com/item?id=49466201">49466201</a></li>
-</ul>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>Hacker News AI Community Digest 2026-08-28</title>
-      <link>https://huang-yi-dae.github.io/agents-radar/#2026-08-28/ai-hn-en</link>
-      <guid isPermaLink="true">https://huang-yi-dae.github.io/agents-radar/#2026-08-28/ai-hn-en</guid>
-      <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
-      <description>Hacker News AI Daily Report (2026-08-28) Generated: 2026-08-28 09:52 CST ｜ Data window: last 24h Top 30 by points (155 unique candidates) Written by the agents-radar automation agent without any external LLM API call. Overview The HN AI front was highly active today (155 unique stories in the candidate pool). Hot posts split into three poles: ① AI&amp;#39;s impact on jobs/industry — &amp;quot;CEO fired developers to make room for AI; developers create open-source AI CEO&amp;quot; topped at 940👍/648💬; ② Cl...</description>
-      <content:encoded><![CDATA[<h1>Hacker News AI Daily Report (2026-08-28)</h1>
-<blockquote>
-<p>Generated: 2026-08-28 09:52 CST ｜ Data window: last 24h Top 30 by points (155 unique candidates)
-Written by the agents-radar automation agent without any external LLM API call.</p>
-</blockquote>
-<h2>Overview</h2>
-<p>The HN AI front was highly active today (155 unique stories in the candidate pool). Hot posts split into three poles: ① <strong>AI&#39;s impact on jobs/industry</strong> — &quot;CEO fired developers to make room for AI; developers create open-source AI CEO&quot; topped at 940👍/648💬; ② <strong>Claude-ecosystem utility tools</strong> (load-bearing vocabulary, quota tracker); ③ <strong>big-picture AI reflection</strong> (consciousness, bubble, cognitive erosion).</p>
-<h2>Top 12 stories (by points)</h2>
-<table>
-<thead>
-<tr>
-<th>#</th>
-<th>Heat</th>
-<th>Title</th>
-<th>Link</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>1</td>
-<td>940👍/648💬</td>
-<td>CEO fired developers to make room for AI. Developers create open source AI CEO</td>
-<td><a href="https://news.ycombinator.com/item?id=49458418">49458418</a></td>
-</tr>
-<tr>
-<td>2</td>
-<td>461/257</td>
-<td>Tell HN: PayPal blocks GrapheneOS</td>
-<td><a href="https://news.ycombinator.com/item?id=49462253">49462253</a></td>
-</tr>
-<tr>
-<td>3</td>
-<td>352/169</td>
-<td>⭐ Show HN: The load-bearing vocabulary of Claude</td>
-<td><a href="https://news.ycombinator.com/item?id=49461817">49461817</a></td>
-</tr>
-<tr>
-<td>4</td>
-<td>162/93</td>
-<td>Two German airport workers die of malaria after &#39;mosquito arrives on plane&#39;</td>
-<td><a href="https://news.ycombinator.com/item?id=49468315">49468315</a></td>
-</tr>
-<tr>
-<td>5</td>
-<td>117/270</td>
-<td>Air Conditioning Is Not a Luxury, It Is a Necessity</td>
-<td><a href="https://news.ycombinator.com/item?id=49463367">49463367</a></td>
-</tr>
-<tr>
-<td>6</td>
-<td>116/72</td>
-<td>MIT&#39;s Ad Hoc Committee on AI Use in Teaching, Learning, and Research</td>
-<td><a href="https://news.ycombinator.com/item?id=49464314">49464314</a></td>
-</tr>
-<tr>
-<td>7</td>
-<td>105/16</td>
-<td>Show HN: We built open OpenRouter that turns usage into a better model</td>
-<td><a href="https://news.ycombinator.com/item?id=49471407">49471407</a></td>
-</tr>
-<tr>
-<td>8</td>
-<td>102/99</td>
-<td>Nvidia projects $673B in sales as AI demand widens</td>
-<td><a href="https://news.ycombinator.com/item?id=49466052">49466052</a></td>
-</tr>
-<tr>
-<td>9</td>
-<td>89/40</td>
-<td>Nvidia Starts Pac as AI Chip Maker Builds DC Influence Force</td>
-<td><a href="https://news.ycombinator.com/item?id=49469249">49469249</a></td>
-</tr>
-<tr>
-<td>10</td>
-<td>88/272</td>
-<td>Humanity has the debate about AI consciousness backwards</td>
-<td><a href="https://news.ycombinator.com/item?id=49458875">49458875</a></td>
-</tr>
-<tr>
-<td>11</td>
-<td>86/78</td>
-<td>The Teaser Period: Why the AI Boom Is Hitting a Reset Wall</td>
-<td><a href="https://news.ycombinator.com/item?id=49465461">49465461</a></td>
-</tr>
-<tr>
-<td>12</td>
-<td>82/28</td>
-<td>Changes to Sourcehut&#39;s terms of service regarding LLMs</td>
-<td><a href="https://news.ycombinator.com/item?id=49461724">49461724</a></td>
-</tr>
-</tbody></table>
-<h2>Strongly relevant to you (AI coding / Claude / cognition / agents)</h2>
-<ul>
-<li>⭐ <strong>#3 The load-bearing vocabulary of Claude</strong> (352👍/169💬) — curated reusable &quot;load-bearing&quot; terms/prompts for Claude; a prompt-engineering reference for Claude Code users. → <a href="https://news.ycombinator.com/item?id=49461817">49461817</a></li>
-<li>⭐ <strong>#14 My Claude quota ran out in 10 minutes, so I made a tool to find out why</strong> (67👍/52💬) — a quota-tracking utility, a real pain point for heavy users. → <a href="https://news.ycombinator.com/item?id=49467551">49467551</a></li>
-<li><strong>#17 AI Engineer Notebooks – free, framework-free RAG/agents/evals on Colab</strong> (47👍) — free hands-on RAG/Agent/eval notebooks. → <a href="https://news.ycombinator.com/item?id=49471714">49471714</a></li>
-<li><strong>#21 Terminal-Bench-Science: Evaluating AI agents on scientific research workflows</strong> (24👍) — agent benchmark for research workflows, echoes your agent direction. → <a href="https://news.ycombinator.com/item?id=49472820">49472820</a></li>
-<li><strong>#24 AC2 Protocol: The missing security layer for AI agents</strong> (16👍/14💬) — a proposal for an agent security layer. → <a href="https://news.ycombinator.com/item?id=49464979">49464979</a></li>
-</ul>
-<h2>Big-picture AI discussions (worth long-term thought)</h2>
-<ul>
-<li><strong>#1 CEO fired developers to make room for AI</strong> (940👍/648💬) — job-displacement narrative, 648-comment debate. → <a href="https://news.ycombinator.com/item?id=49458418">49458418</a></li>
-<li><strong>#10 AI consciousness backwards</strong> (88👍/272💬) — consciousness debate, 272 comments. → <a href="https://news.ycombinator.com/item?id=49458875">49458875</a></li>
-<li><strong>#11 The Teaser Period: Why the AI Boom Is Hitting a Reset Wall</strong> (86👍/78💬) — bubble / reset reflection. → <a href="https://news.ycombinator.com/item?id=49465461">49465461</a></li>
-<li><strong>#16 Tell HN: Man, AI is killing my brain</strong> (47👍/22💬) — cognitive-erosion anxiety. → <a href="https://news.ycombinator.com/item?id=49468252">49468252</a></li>
-<li><strong>#19 My software dev workflow is AI now &amp; it feels exhausting</strong> (30👍/16💬) — AI-workflow alienation. → <a href="https://news.ycombinator.com/item?id=49461965">49461965</a></li>
-<li><strong>#27 Meta projected to spend $10B on Anthropic AI</strong> (12👍) — big-tech capital move. → <a href="https://news.ycombinator.com/item?id=49466201">49466201</a></li>
-</ul>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI CLI 工具社区动态日报 2026-08-26</title>
-      <link>https://huang-yi-dae.github.io/agents-radar/#2026-08-26/ai-cli</link>
-      <guid isPermaLink="true">https://huang-yi-dae.github.io/agents-radar/#2026-08-26/ai-cli</guid>
-      <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
-      <description>AI CLI 工具社区动态日报 2026-08-26 生成时间: 2026-08-26 02:30 (GMT+8) | 覆盖工具: 7 个 CLI + Claude Code Skills 数据来源: gh api 近 24h 原始抓取（窗口自 2026-08-25T00:00:00Z 起），未调用任何 LLM 本日报由 agents-radar 本地自动化生成，所有摘要/对比/撰写均由执行代理人工完成，未调用任何外部大模型 API。 Claude Code OpenAI Codex Gemini CLI GitHub Copilot CLI Kimi Code CLI OpenCode Qwen Code Claude Code Skills 横向对比 AI CLI 工具社区动态横向对比分析报告（2026-08-26） 1. 生态全景 今日延续「发版日更档」与「冻结档」的断层，且剪刀差继续拉大： 今日发版档：Claude Code v2.1.245、Codex rust-v0.150.0-alpha.9（及 alpha.8）、Gemini CLI v0.58.0-preview.0 ...</description>
-      <content:encoded><![CDATA[<h1>AI CLI 工具社区动态日报 2026-08-26</h1>
-<blockquote>
-<p>生成时间: 2026-08-26 02:30 (GMT+8) | 覆盖工具: 7 个 CLI + Claude Code Skills
-数据来源: <code>gh api</code> 近 24h 原始抓取（窗口自 2026-08-25T00:00:00Z 起），未调用任何 LLM
-本日报由 agents-radar 本地自动化生成，所有摘要/对比/撰写均由执行代理人工完成，未调用任何外部大模型 API。</p>
-</blockquote>
-<ul>
-<li><a href="https://github.com/anthropics/claude-code">Claude Code</a></li>
-<li><a href="https://github.com/openai/codex">OpenAI Codex</a></li>
-<li><a href="https://github.com/google-gemini/gemini-cli">Gemini CLI</a></li>
-<li><a href="https://github.com/github/copilot-cli">GitHub Copilot CLI</a></li>
-<li><a href="https://github.com/MoonshotAI/kimi-cli">Kimi Code CLI</a></li>
-<li><a href="https://github.com/anomalyco/opencode">OpenCode</a></li>
-<li><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a></li>
-<li><a href="https://github.com/anthropics/skills">Claude Code Skills</a></li>
-</ul>
-<hr>
-<h2>横向对比</h2>
-<h1>AI CLI 工具社区动态横向对比分析报告（2026-08-26）</h1>
-<h2>1. 生态全景</h2>
-<p>今日延续「发版日更档」与「冻结档」的断层，且剪刀差继续拉大：</p>
-<ul>
-<li><strong>今日发版档</strong>：Claude Code <strong>v2.1.245</strong>、Codex <strong>rust-v0.150.0-alpha.9</strong>（及 alpha.8）、Gemini CLI <strong>v0.58.0-preview.0</strong> + nightly、OpenCode <strong>v1.18.23</strong>、Qwen Code <strong>nightly.20260825</strong>、EasyClaw <strong>v1.8.115</strong>、LobsterAI <strong>2026.8.25</strong>、CoPaw <strong>v2.1.1-beta.3</strong>、NanoClaw <strong>v2.3.0</strong>、Moltis <strong>20260824.01</strong> ——活跃项目把「日更」做成了默认节奏。</li>
-<li><strong>冻结档</strong>：Copilot CLI 停在 <strong>v1.0.81-9（08-14，已 12 天）</strong>、Kimi 停在 <strong>1.49.0（07-16，已 41 天）</strong>、PicoClaw nightly（07-02）、TinyClaw v0.0.20（03-26）、NullClaw v2026.5.29（05-29）、ZeptoClaw v0.9.2（04-07）——沉默已从偶发变成结构性。</li>
-</ul>
-<p><strong>PR 工厂</strong>分层固化加剧：OpenClaw 今日 <strong>58 PR</strong>、OpenCode <strong>49</strong>、Qwen <strong>36</strong>、NanoClaw <strong>26</strong>、Codex <strong>25</strong>、CoPaw <strong>24</strong>。Claude Code 仍 0 PR（仓库不开放外部 PR），但 35 个新建 issue 中有 2 个是 <strong>native build 2.1.243 在 glibc 2.44 下 segfault</strong> 的回归（#89369 / #89427）——符号 interposition 导致 interposed free()/malloc 崩溃，属于发布质量信号，建议暂避 2.1.243 native build 或回退。</p>
-<p>安全治理继续从「纸面承诺」下沉到「执行层可信」：Skills 新增 <strong>HOL Guard 安全 skill</strong> 与综合安全修复；Zeroclaw 修 git allowed roots、AuditLogger hash-chain 竞态投毒；OpenClaw 给 JSON 嵌套深度上界（防 native stack overflow）、llama-cpp 安全解压；NanoClaw 等 MCP 启动等待。</p>
-<h2>2. 各工具活跃度对比（近 24h）</h2>
-<table>
-<thead>
-<tr>
-<th>工具</th>
-<th>新建 Issue</th>
-<th>新建 PR</th>
-<th>近期 Release</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>Claude Code</td>
-<td>35</td>
-<td>0</td>
-<td><strong>v2.1.245（08-25）</strong></td>
-</tr>
-<tr>
-<td>OpenAI Codex</td>
-<td>25</td>
-<td>25</td>
-<td><strong>rust-v0.150.0-alpha.9（08-25）</strong>、alpha.8</td>
-</tr>
-<tr>
-<td>Gemini CLI</td>
-<td>0</td>
-<td>1</td>
-<td><strong>v0.58.0-preview.0（08-25）</strong> + nightly</td>
-</tr>
-<tr>
-<td>GitHub Copilot CLI</td>
-<td>8</td>
-<td>0</td>
-<td>v1.0.81-9（08-14，<strong>12 天未发新版</strong>）</td>
-</tr>
-<tr>
-<td>Kimi Code CLI</td>
-<td>0</td>
-<td>0</td>
-<td>1.49.0（07-16，<strong>41 天</strong>）</td>
-</tr>
-<tr>
-<td>OpenCode</td>
-<td>22</td>
-<td>49</td>
-<td><strong>v1.18.23（08-25）</strong></td>
-</tr>
-<tr>
-<td>Qwen Code</td>
-<td>11</td>
-<td>36</td>
-<td>nightly.20260825</td>
-</tr>
-<tr>
-<td>Claude Code Skills</td>
-<td>0</td>
-<td>4</td>
-<td>—</td>
-</tr>
-</tbody></table>
-<h2>3. 重点动态</h2>
-<h3>Claude Code（v2.1.245）</h3>
-<ul>
-<li>发版 <strong>v2.1.245</strong>（08-25）。但 35 个新建 issue 中 2 个是高赞回归：<strong>native build 2.1.243 在 glibc 2.44 segfault</strong>（#89369 ⭐13 / #89427 ⭐11），interposed free()/malloc 符号冲突导致启动即崩。</li>
-<li>其他：桌面端 split view 下 bash 代码块 Run 按钮消失、claude-vscode 新 channel MCP 连接失败、/exit 误列 session 而非终止。</li>
-</ul>
-<h3>OpenAI Codex（rust-v0.150.0-alpha.9）</h3>
-<ul>
-<li>alpha.9（08-25）+ alpha.8。25 PR：turn trigger metadata、worktree settings parser、content item kinds 默认开启、rollout migration 顺序修正。</li>
-<li>25 issue：Windows localhost sidebar 渲染器高 CPU、Desktop 完成响应后反复登出、用户怒斥「Stop probing relays! 我付了 ¥1,400/月 Pro 三年」、MCP <code>input_required</code> 2026-07-28 规范 conformance 失败。</li>
-</ul>
-<h3>Gemini CLI（v0.58.0-preview.0）</h3>
-<ul>
-<li>preview.0（08-25）+ nightly。仅 1 PR（changelog）。静默日。</li>
-</ul>
-<h3>GitHub Copilot CLI（v1.0.81-9，冻结 12 天）</h3>
-<ul>
-<li>8 issue、0 PR。MCP 启动仅连 3/18 server 且不重试、BYOK 下 MCP 图片静默丢弃、parent dir 权限 nag、粘贴 bug。冻结期用户抱怨持续堆积。</li>
-</ul>
-<h3>Kimi Code CLI（1.49.0，冻结 41 天）</h3>
-<ul>
-<li>0 新建 issue/PR。完全静默。</li>
-</ul>
-<h3>OpenCode（v1.18.23）</h3>
-<ul>
-<li>49 PR 洪流。<strong>Rust rewrite</strong>（#44816，6💬）继续推进；session message search、office/PDF 文档预览、persistent terminal panes 精炼、Bedrock 超大 event-stream frame 拒绝。</li>
-<li>22 issue：Ox Alpha Free 因 OpenCode 并发过高报 Endpoint unavailable（#44850）、muse-spark-1.2-contributor 挂起/拒 753-tool 请求、Gemini Zen 重复 prompt 零缓存 token。</li>
-</ul>
-<h3>Qwen Code（nightly.20260825）</h3>
-<ul>
-<li>36 PR。<strong>standalone sessions for projectless tasks</strong>（#9978，20💬）全场最热；trust generated-scripts root（#9987，16💬）；web-shell session token usage panel、persist reasoning effort、compact view only。</li>
-<li>11 issue：DeepSeek vision 模型（deepseek-v4-flash-vision-exp）丢弃 image_url、v0.22.1 发布失败、release workflow 迁 ECS runner。</li>
-</ul>
-<h3>Claude Code Skills（anthropics/skills）</h3>
-<ul>
-<li>4 PR：<strong>HOL Guard 安全 skill</strong>（#1648）、综合稳定性/校验/安全/文档修复（#1649）、pdf pypdf <code>get_form_fields()</code> 迁移、CoolProp Skill。</li>
-</ul>
-<h2>4. 小结</h2>
-<p>日更档与冻结档的剪刀差继续扩大；PR 贡献向 OpenCode / Qwen / OpenClaw 集中；Claude Code 的 native build segfault 是今日最该警惕的质量回退；安全治理能力持续从纸面下沉到执行层。</p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI CLI Tools Digest 2026-08-26</title>
-      <link>https://huang-yi-dae.github.io/agents-radar/#2026-08-26/ai-cli-en</link>
-      <guid isPermaLink="true">https://huang-yi-dae.github.io/agents-radar/#2026-08-26/ai-cli-en</guid>
-      <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
-      <description>AI CLI Tools Daily Report 2026-08-26 Generated: 2026-08-26 02:30 (GMT+8) | Coverage: 7 CLIs + Claude Code Skills Data source: raw gh api pull over the last 24h (window from 2026-08-25T00:00:00Z). No LLM was used. This digest is produced by the agents-radar local automation. All summaries, comparisons, and writing are done by the executing agent — no external LLM API was called. Claude Code OpenAI Codex Gemini CLI GitHub Copilot CLI Kimi Code CLI OpenCode Qwen Code Claude Code Skills Cross-Tool C...</description>
-      <content:encoded><![CDATA[<h1>AI CLI Tools Daily Report 2026-08-26</h1>
-<blockquote>
-<p>Generated: 2026-08-26 02:30 (GMT+8) | Coverage: 7 CLIs + Claude Code Skills
-Data source: raw <code>gh api</code> pull over the last 24h (window from 2026-08-25T00:00:00Z). No LLM was used.
-This digest is produced by the agents-radar local automation. All summaries, comparisons, and writing are done by the executing agent — no external LLM API was called.</p>
-</blockquote>
-<ul>
-<li><a href="https://github.com/anthropics/claude-code">Claude Code</a></li>
-<li><a href="https://github.com/openai/codex">OpenAI Codex</a></li>
-<li><a href="https://github.com/google-gemini/gemini-cli">Gemini CLI</a></li>
-<li><a href="https://github.com/github/copilot-cli">GitHub Copilot CLI</a></li>
-<li><a href="https://github.com/MoonshotAI/kimi-cli">Kimi Code CLI</a></li>
-<li><a href="https://github.com/anomalyco/opencode">OpenCode</a></li>
-<li><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a></li>
-<li><a href="https://github.com/anthropics/skills">Claude Code Skills</a></li>
-</ul>
-<hr>
-<h2>Cross-Tool Comparison</h2>
-<h1>AI CLI Tools Cross-Tool Comparison Report (2026-08-26)</h1>
-<h2>1. Ecosystem Overview</h2>
-<p>The split between the &quot;daily-release tier&quot; and the &quot;frozen tier&quot; widened again today:</p>
-<ul>
-<li><strong>Released today</strong>: Claude Code <strong>v2.1.245</strong>, Codex <strong>rust-v0.150.0-alpha.9</strong> (plus alpha.8), Gemini CLI <strong>v0.58.0-preview.0</strong> + nightly, OpenCode <strong>v1.18.23</strong>, Qwen Code <strong>nightly.20260825</strong>, EasyClaw <strong>v1.8.115</strong>, LobsterAI <strong>2026.8.25</strong>, CoPaw <strong>v2.1.1-beta.3</strong>, NanoClaw <strong>v2.3.0</strong>, Moltis <strong>20260824.01</strong> — active projects keep &quot;daily release&quot; as the default cadence.</li>
-<li><strong>Frozen</strong>: Copilot CLI stuck at <strong>v1.0.81-9 (08-14, 12 days)</strong>, Kimi at <strong>1.49.0 (07-16, 41 days)</strong>, PicoClaw nightly (07-02), TinyClaw v0.0.20 (03-26), NullClaw v2026.5.29 (05-29), ZeptoClaw v0.9.2 (04-07) — silence has become structural.</li>
-</ul>
-<p>The <strong>PR factory</strong> tiers hardened further: OpenClaw <strong>58 PRs</strong>, OpenCode <strong>49</strong>, Qwen <strong>36</strong>, NanoClaw <strong>26</strong>, Codex <strong>25</strong>, CoPaw <strong>24</strong>. Claude Code again shipped 0 PRs (repo closed to external PRs), but 2 of its 35 new issues are a <strong>native build 2.1.243 segfault under glibc 2.44</strong> regression (#89369 / #89427) — interposed free()/malloc symbol conflicts crash on startup. Treat it as a release-quality signal; avoid the 2.1.243 native build or roll back.</p>
-<p>Security governance keeps sinking from &quot;paper commitments&quot; to &quot;enforcement-layer trust&quot;: Skills added a <strong>HOL Guard security skill</strong> and comprehensive security fixes; Zeroclaw fixed git allowed roots and an AuditLogger hash-chain race poisoning; OpenClaw bounded JSON nesting depth (prevent native stack overflow) and made llama-cpp archive extraction safe; NanoClaw and others added MCP startup waits.</p>
-<h2>2. Per-Tool Activity (last 24h)</h2>
-<table>
-<thead>
-<tr>
-<th>Tool</th>
-<th>New Issues</th>
-<th>New PRs</th>
-<th>Recent Release</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>Claude Code</td>
-<td>35</td>
-<td>0</td>
-<td><strong>v2.1.245 (08-25)</strong></td>
-</tr>
-<tr>
-<td>OpenAI Codex</td>
-<td>25</td>
-<td>25</td>
-<td><strong>rust-v0.150.0-alpha.9 (08-25)</strong>, alpha.8</td>
-</tr>
-<tr>
-<td>Gemini CLI</td>
-<td>0</td>
-<td>1</td>
-<td><strong>v0.58.0-preview.0 (08-25)</strong> + nightly</td>
-</tr>
-<tr>
-<td>GitHub Copilot CLI</td>
-<td>8</td>
-<td>0</td>
-<td>v1.0.81-9 (08-14, <strong>12 days stale</strong>)</td>
-</tr>
-<tr>
-<td>Kimi Code CLI</td>
-<td>0</td>
-<td>0</td>
-<td>1.49.0 (07-16, <strong>41 days</strong>)</td>
-</tr>
-<tr>
-<td>OpenCode</td>
-<td>22</td>
-<td>49</td>
-<td><strong>v1.18.23 (08-25)</strong></td>
-</tr>
-<tr>
-<td>Qwen Code</td>
-<td>11</td>
-<td>36</td>
-<td>nightly.20260825</td>
-</tr>
-<tr>
-<td>Claude Code Skills</td>
-<td>0</td>
-<td>4</td>
-<td>—</td>
-</tr>
-</tbody></table>
-<h2>3. Highlights</h2>
-<h3>Claude Code (v2.1.245)</h3>
-<ul>
-<li>Shipped <strong>v2.1.245</strong> (08-25). But 2 of 35 new issues are high-signal regressions: <strong>native build 2.1.243 segfaults under glibc 2.44</strong> (#89369 ⭐13 / #89427 ⭐11) due to interposed free()/malloc symbol conflicts.</li>
-<li>Others: missing Run button on bash blocks in split view, claude-vscode new-channel MCP connection failure, <code>/exit</code> lists sessions instead of terminating.</li>
-</ul>
-<h3>OpenAI Codex (rust-v0.150.0-alpha.9)</h3>
-<ul>
-<li>alpha.9 (08-25) + alpha.8. 25 PRs: turn trigger metadata, worktree settings parser, content item kinds on by default, rollout migration ordering.</li>
-<li>25 issues: Windows localhost sidebar renderer high CPU, Desktop repeatedly logs out after responses, user rant &quot;Stop probing relays! I paid ¥1,400/month Pro for 3 years&quot;, MCP <code>input_required</code> 2026-07-28 spec conformance failure.</li>
-</ul>
-<h3>Gemini CLI (v0.58.0-preview.0)</h3>
-<ul>
-<li>preview.0 (08-25) + nightly. Only 1 PR (changelog). Quiet day.</li>
-</ul>
-<h3>GitHub Copilot CLI (v1.0.81-9, frozen 12 days)</h3>
-<ul>
-<li>8 issues, 0 PRs. MCP connects only 3/18 servers at startup with no retry, BYOK silently drops MCP images, parent-dir permission nag, paste bug. Complaints pile up during the freeze.</li>
-</ul>
-<h3>Kimi Code CLI (1.49.0, frozen 41 days)</h3>
-<ul>
-<li>0 new issues/PRs. Fully silent.</li>
-</ul>
-<h3>OpenCode (v1.18.23)</h3>
-<ul>
-<li>49-PR flood. <strong>Rust rewrite</strong> (#44816, 6💬) continues; session message search, office/PDF document preview, refined persistent terminal panes, reject oversized Bedrock event-stream frames.</li>
-<li>22 issues: Ox Alpha Free fails with &quot;Endpoint is unavailable&quot; under OpenCode&#39;s high concurrency (#44850), muse-spark-1.2-contributor hangs / refuses 753-tool requests, Gemini Zen returns zero cached tokens for repeated prompts.</li>
-</ul>
-<h3>Qwen Code (nightly.20260825)</h3>
-<ul>
-<li>36 PRs. <strong>Standalone sessions for projectless tasks</strong> (#9978, 20💬) is the hottest; trust a generated-scripts root (#9987, 16💬); web-shell session token usage panel, persist reasoning effort, compact view only.</li>
-<li>11 issues: DeepSeek vision model (deepseek-v4-flash-vision-exp) drops image_url, v0.22.1 release failed, move release workflows to ECS runner.</li>
-</ul>
-<h3>Claude Code Skills (anthropics/skills)</h3>
-<ul>
-<li>4 PRs: <strong>HOL Guard security skill</strong> (#1648), comprehensive stability/validation/security/docs fixes (#1649), pdf pypdf <code>get_form_fields()</code> migration, CoolProp Skill.</li>
-</ul>
-<h2>4. Takeaway</h2>
-<p>The daily-vs-frozen gap keeps widening; PR contribution concentrates in OpenCode / Qwen / OpenClaw; Claude Code&#39;s native-build segfault is today&#39;s most important quality regression; security governance keeps moving from paper to enforcement.</p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Agents 生态日报 2026-08-26</title>
-      <link>https://huang-yi-dae.github.io/agents-radar/#2026-08-26/ai-agents</link>
-      <guid isPermaLink="true">https://huang-yi-dae.github.io/agents-radar/#2026-08-26/ai-agents</guid>
-      <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
-      <description>OpenClaw 生态社区动态日报 2026-08-26 生成时间: 2026-08-26 02:30 (GMT+8) | 覆盖: OpenClaw + 12 个 peers + Claude Code Skills 数据来源: gh api 近 24h 原始抓取（窗口自 2026-08-25T00:00:00Z 起），未调用任何 LLM 本日报由 agents-radar 本地自动化生成，所有摘要/对比/撰写均由执行代理人工完成，未调用任何外部大模型 API。 OpenClaw Peers: NanoBot · Zeroclaw · PicoClaw · NanoClaw · NullClaw · IronClaw · LobsterAI · TinyClaw · CoPaw · Moltis · ZeptoClaw · EasyClaw 生态概览 OpenClaw 生态日报与跨生态对比（2026-08-26） 1. 今日主信号 OpenClaw 自身是 PR 发动机：58 个新建 PR（全场最高），仅 3 个新建 issue。发版 v2026.8.1-beta.3（08-24）。重...</description>
-      <content:encoded><![CDATA[<h1>OpenClaw 生态社区动态日报 2026-08-26</h1>
-<blockquote>
-<p>生成时间: 2026-08-26 02:30 (GMT+8) | 覆盖: OpenClaw + 12 个 peers + Claude Code Skills
-数据来源: <code>gh api</code> 近 24h 原始抓取（窗口自 2026-08-25T00:00:00Z 起），未调用任何 LLM
-本日报由 agents-radar 本地自动化生成，所有摘要/对比/撰写均由执行代理人工完成，未调用任何外部大模型 API。</p>
-</blockquote>
-<ul>
-<li><a href="https://github.com/openclaw/openclaw">OpenClaw</a></li>
-<li>Peers: <a href="https://github.com/HKUDS/nanobot">NanoBot</a> · <a href="https://github.com/zeroclaw-labs/zeroclaw">Zeroclaw</a> · <a href="https://github.com/sipeed/picoclaw">PicoClaw</a> · <a href="https://github.com/qwibitai/nanoclaw">NanoClaw</a> · <a href="https://github.com/nullclaw/nullclaw">NullClaw</a> · <a href="https://github.com/nearai/ironclaw">IronClaw</a> · <a href="https://github.com/netease-youdao/LobsterAI">LobsterAI</a> · <a href="https://github.com/TinyAGI/tinyclaw">TinyClaw</a> · <a href="https://github.com/agentscope-ai/CoPaw">CoPaw</a> · <a href="https://github.com/moltis-org/moltis">Moltis</a> · <a href="https://github.com/qhkm/zeptoclaw">ZeptoClaw</a> · <a href="https://github.com/gaoyangz77/easyclaw">EasyClaw</a></li>
-</ul>
-<hr>
-<h2>生态概览</h2>
-<h1>OpenClaw 生态日报与跨生态对比（2026-08-26）</h1>
-<h2>1. 今日主信号</h2>
-<ul>
-<li><strong>OpenClaw 自身是 PR 发动机</strong>：58 个新建 PR（全场最高），仅 3 个新建 issue。发版 <strong>v2026.8.1-beta.3</strong>（08-24）。重点 PR 聚焦「可信与稳定」：native availability 绑定 runtime authority、提前披露 exec retention-loss、JSON 嵌套深度上界（防 native stack overflow）、llama-cpp 安全解压、release live backends 发布 prepared runtimes。</li>
-<li><strong>跨生态出现共同架构方向：「家庭边缘网格 / 可选边缘 worker + 签名回执」</strong>。该 RFC 在 <strong>NullClaw</strong>（RuntimeAdapter workers + signed receipts）、<strong>IronClaw</strong>（RFC remote edge workers）、<strong>NanoClaw</strong>（隔离容器作可选家庭边缘 worker）、<strong>Zeroclaw</strong>（pull workers + signed receipts 边缘网格）四仓同时浮现——本地/边缘算力联邦正在成为生态级共识。</li>
-<li><strong>发版活跃 vs 冻结依旧分化</strong>：今日发版 LobsterAI 2026.8.25、CoPaw v2.1.1-beta.3、NanoClaw v2.3.0、Moltis 20260824.01、EasyClaw v1.8.115；冻结依旧是 TinyClaw（03-26）、ZeptoClaw（04-07）、NullClaw（05-29）、PicoClaw（nightly 07-02）。</li>
-</ul>
-<h2>2. 各项目活跃度对比（近 24h）</h2>
-<table>
-<thead>
-<tr>
-<th>项目</th>
-<th>新建 Issue</th>
-<th>新建 PR</th>
-<th>近期 Release</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>OpenClaw</td>
-<td>3</td>
-<td>58</td>
-<td><strong>v2026.8.1-beta.3（08-24）</strong></td>
-</tr>
-<tr>
-<td>NanoBot</td>
-<td>3</td>
-<td>18</td>
-<td>v0.3.0（07-25）</td>
-</tr>
-<tr>
-<td>Zeroclaw</td>
-<td>5</td>
-<td>13</td>
-<td>v0.8.4（08-02）</td>
-</tr>
-<tr>
-<td>PicoClaw</td>
-<td>1</td>
-<td>0</td>
-<td>nightly（07-02）</td>
-</tr>
-<tr>
-<td>NanoClaw</td>
-<td>4</td>
-<td>26</td>
-<td><strong>v2.3.0（08-24）</strong></td>
-</tr>
-<tr>
-<td>NullClaw</td>
-<td>1</td>
-<td>0</td>
-<td>v2026.5.29（05-29）</td>
-</tr>
-<tr>
-<td>IronClaw</td>
-<td>25</td>
-<td>8</td>
-<td>ironclaw-v1.3.0（08-19）</td>
-</tr>
-<tr>
-<td>LobsterAI</td>
-<td>1</td>
-<td>7</td>
-<td><strong>2026.8.25（08-25）</strong></td>
-</tr>
-<tr>
-<td>TinyClaw</td>
-<td>0</td>
-<td>0</td>
-<td>v0.0.20（03-26）</td>
-</tr>
-<tr>
-<td>CoPaw</td>
-<td>20</td>
-<td>24</td>
-<td><strong>v2.1.1-beta.3（08-25）</strong></td>
-</tr>
-<tr>
-<td>Moltis</td>
-<td>0</td>
-<td>2</td>
-<td>20260824.01（08-24）</td>
-</tr>
-<tr>
-<td>ZeptoClaw</td>
-<td>0</td>
-<td>0</td>
-<td>v0.9.2（04-07）</td>
-</tr>
-<tr>
-<td>EasyClaw</td>
-<td>0</td>
-<td>0</td>
-<td>v1.8.115（08-25）</td>
-</tr>
-</tbody></table>
-<h2>3. 重点动态</h2>
-<h3>OpenClaw（v2026.8.1-beta.3）</h3>
-<ul>
-<li>58 PR。「可信」主题突出：<code>fix(auth)</code> native availability 绑定 runtime authority、<code>fix(agents)</code> 提前披露 exec retention-loss、JSON 嵌套深度上界防 stack overflow、<code>fix(llama-cpp)</code> 安全解压托管发布归档、<code>fix(config)</code> release live backends 发布 prepared runtimes。</li>
-<li>3 issue：Compaction 摘要把原始 thinking block 喂给 provider（Anthropic 相关）、Codex Computer Use 在托管市场源升级后失效。</li>
-</ul>
-<h3>NanoClaw（v2.3.0）</h3>
-<ul>
-<li>26 PR。<code>fix</code> agent-scope prompt、compose 把每个指令源内联成单一项目文档、等配置的 MCP 启动、codex refactor 保留 spec 丢弃重复 composer、runner lease-id claimants + restart-overlap 保护 + session claims fence。</li>
-</ul>
-<h3>CoPaw（v2.1.1-beta.3）</h3>
-<ul>
-<li>24 PR + 20 issue。integration 覆盖扩展、console 任务结束未读指示、token-usage 从 colon key 恢复 legacy 模型名。Bug：Tauri 包携带 OpenSSL 3.0.x TLS 栈、QQ 对话重启丢失记忆、OpenAI Responses 多轮 400。</li>
-</ul>
-<h3>Zeroclaw（v0.8.4）</h3>
-<ul>
-<li>13 PR + 5 issue。<strong>安全修复密集</strong>：git 操作遵守 allowed roots、AuditLogger hash-chain 在写入前推进状态（投毒 bug）、工具错误路径丢弃详细错误体、CodeQL ci 对齐 v4。另加 Mattermost 审批提示、runtime 暴露 shell profile。</li>
-</ul>
-<h3>NanoBot（v0.3.0）</h3>
-<ul>
-<li>18 PR。加 AnySearch 作为 web 搜索 provider（key-可选匿名配额）、稳定 Codex prompt cache 路由、telegram 流式预览与消息归属、gateway 事件循环响应式。</li>
-</ul>
-<h3>IronClaw（ironclaw-v1.3.0）</h3>
-<ul>
-<li>25 issue + 8 PR。device-link 引导恢复、webui 本地化与 Notification Center loading shell、agent-loop deferred tool 从未调用（123s 运行 bug）、RFC 远程边缘 worker、WS3b reskin 前的 app.css 兼容层退役。</li>
-</ul>
-<h3>LobsterAI（2026.8.25）</h3>
-<ul>
-<li>7 PR。plan model catalog、artifacts 区分网页与本地服务预览、sidebar 登录促销淡出、library 本地产物后台刷新闪烁修复。</li>
-</ul>
-<h3>Moltis（20260824.01）</h3>
-<ul>
-<li>2 PR。Fastmail MCP OAuth scope 注册、Brave 搜索参数校验。</li>
-</ul>
-<h2>4. 跨生态共同信号</h2>
-<p><strong>家庭边缘网格（household edge mesh / opt-in edge workers）</strong> 是今日最值得记录的跨仓共识：NullClaw、IronClaw、NanoClaw、Zeroclaw 四仓各自提出或实现了「用 RuntimeAdapter/隔离容器作为可选家庭边缘 worker + 签名回执」的方向。这暗示 OpenClaw 生态正在从「单体 agent 运行时」向「可联邦的本地算力网格」演进——与中心化云推理形成对照，也契合隐私与离线优先的叙事。</p>
-<p><strong>Codex 跨源联动</strong>：OpenClaw 的「Codex Computer Use 升级后失效」issue 与 HN 的「OpenAI 恢复 Plus 用户 Codex 5 小时限额」相互映照，Codex 桌面/计算机使用仍是生态关注焦点。</p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Agents Ecosystem Digest 2026-08-26</title>
-      <link>https://huang-yi-dae.github.io/agents-radar/#2026-08-26/ai-agents-en</link>
-      <guid isPermaLink="true">https://huang-yi-dae.github.io/agents-radar/#2026-08-26/ai-agents-en</guid>
-      <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
-      <description>OpenClaw Ecosystem Daily Report 2026-08-26 Generated: 2026-08-26 02:30 (GMT+8) | Coverage: OpenClaw + 12 peers + Claude Code Skills Data source: raw gh api pull over the last 24h (window from 2026-08-25T00:00:00Z). No LLM was used. This digest is produced by the agents-radar local automation. All summaries, comparisons, and writing are done by the executing agent — no external LLM API was called. OpenClaw Peers: NanoBot · Zeroclaw · PicoClaw · NanoClaw · NullClaw · IronClaw · LobsterAI · TinyCla...</description>
-      <content:encoded><![CDATA[<h1>OpenClaw Ecosystem Daily Report 2026-08-26</h1>
-<blockquote>
-<p>Generated: 2026-08-26 02:30 (GMT+8) | Coverage: OpenClaw + 12 peers + Claude Code Skills
-Data source: raw <code>gh api</code> pull over the last 24h (window from 2026-08-25T00:00:00Z). No LLM was used.
-This digest is produced by the agents-radar local automation. All summaries, comparisons, and writing are done by the executing agent — no external LLM API was called.</p>
-</blockquote>
-<ul>
-<li><a href="https://github.com/openclaw/openclaw">OpenClaw</a></li>
-<li>Peers: <a href="https://github.com/HKUDS/nanobot">NanoBot</a> · <a href="https://github.com/zeroclaw-labs/zeroclaw">Zeroclaw</a> · <a href="https://github.com/sipeed/picoclaw">PicoClaw</a> · <a href="https://github.com/qwibitai/nanoclaw">NanoClaw</a> · <a href="https://github.com/nullclaw/nullclaw">NullClaw</a> · <a href="https://github.com/nearai/ironclaw">IronClaw</a> · <a href="https://github.com/netease-youdao/LobsterAI">LobsterAI</a> · <a href="https://github.com/TinyAGI/tinyclaw">TinyClaw</a> · <a href="https://github.com/agentscope-ai/CoPaw">CoPaw</a> · <a href="https://github.com/moltis-org/moltis">Moltis</a> · <a href="https://github.com/qhkm/zeptoclaw">ZeptoClaw</a> · <a href="https://github.com/gaoyangz77/easyclaw">EasyClaw</a></li>
-</ul>
-<hr>
-<h2>Ecosystem Overview</h2>
-<h1>OpenClaw Ecosystem Daily &amp; Cross-Ecosystem Comparison (2026-08-26)</h1>
-<h2>1. Main Signals Today</h2>
-<ul>
-<li><strong>OpenClaw is the PR engine</strong>: 58 new PRs (highest across the board), only 3 new issues. Shipped <strong>v2026.8.1-beta.3</strong> (08-24). Top PRs focus on &quot;trust and stability&quot;: bind native availability to runtime authority, front-load exec retention-loss disclosure, bound JSON nesting depth (prevent native stack overflow), safe llama-cpp archive extraction, release live backends publish prepared runtimes.</li>
-<li><strong>A shared architectural direction emerged across the ecosystem: &quot;household edge mesh / opt-in edge workers with signed receipts.&quot;</strong> The RFC surfaced simultaneously in <strong>NullClaw</strong> (RuntimeAdapter workers + signed receipts), <strong>IronClaw</strong> (RFC remote edge workers), <strong>NanoClaw</strong> (isolated containers as opt-in household edge workers), and <strong>Zeroclaw</strong> (pull workers + signed receipts edge mesh) — local/edge compute federation is becoming an ecosystem-level consensus.</li>
-<li><strong>Release-active vs frozen still split</strong>: released today — LobsterAI 2026.8.25, CoPaw v2.1.1-beta.3, NanoClaw v2.3.0, Moltis 20260824.01, EasyClaw v1.8.115; still frozen — TinyClaw (03-26), ZeptoClaw (04-07), NullClaw (05-29), PicoClaw (nightly 07-02).</li>
-</ul>
-<h2>2. Per-Project Activity (last 24h)</h2>
-<table>
-<thead>
-<tr>
-<th>Project</th>
-<th>New Issues</th>
-<th>New PRs</th>
-<th>Recent Release</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>OpenClaw</td>
-<td>3</td>
-<td>58</td>
-<td><strong>v2026.8.1-beta.3 (08-24)</strong></td>
-</tr>
-<tr>
-<td>NanoBot</td>
-<td>3</td>
-<td>18</td>
-<td>v0.3.0 (07-25)</td>
-</tr>
-<tr>
-<td>Zeroclaw</td>
-<td>5</td>
-<td>13</td>
-<td>v0.8.4 (08-02)</td>
-</tr>
-<tr>
-<td>PicoClaw</td>
-<td>1</td>
-<td>0</td>
-<td>nightly (07-02)</td>
-</tr>
-<tr>
-<td>NanoClaw</td>
-<td>4</td>
-<td>26</td>
-<td><strong>v2.3.0 (08-24)</strong></td>
-</tr>
-<tr>
-<td>NullClaw</td>
-<td>1</td>
-<td>0</td>
-<td>v2026.5.29 (05-29)</td>
-</tr>
-<tr>
-<td>IronClaw</td>
-<td>25</td>
-<td>8</td>
-<td>ironclaw-v1.3.0 (08-19)</td>
-</tr>
-<tr>
-<td>LobsterAI</td>
-<td>1</td>
-<td>7</td>
-<td><strong>2026.8.25 (08-25)</strong></td>
-</tr>
-<tr>
-<td>TinyClaw</td>
-<td>0</td>
-<td>0</td>
-<td>v0.0.20 (03-26)</td>
-</tr>
-<tr>
-<td>CoPaw</td>
-<td>20</td>
-<td>24</td>
-<td><strong>v2.1.1-beta.3 (08-25)</strong></td>
-</tr>
-<tr>
-<td>Moltis</td>
-<td>0</td>
-<td>2</td>
-<td>20260824.01 (08-24)</td>
-</tr>
-<tr>
-<td>ZeptoClaw</td>
-<td>0</td>
-<td>0</td>
-<td>v0.9.2 (04-07)</td>
-</tr>
-<tr>
-<td>EasyClaw</td>
-<td>0</td>
-<td>0</td>
-<td>v1.8.115 (08-25)</td>
-</tr>
-</tbody></table>
-<h2>3. Highlights</h2>
-<h3>OpenClaw (v2026.8.1-beta.3)</h3>
-<ul>
-<li>58 PRs. &quot;Trust&quot; theme stands out: <code>fix(auth)</code> bind native availability to runtime authority, <code>fix(agents)</code> front-load exec retention-loss disclosure, JSON nesting depth bound to prevent stack overflow, <code>fix(llama-cpp)</code> safe extraction of managed release archives, <code>fix(config)</code> release live backends publish prepared runtimes.</li>
-<li>3 issues: Compaction summarization feeds raw thinking blocks to the provider (Anthropic-related), Codex Computer Use fails after managed marketplace source upgrade.</li>
-</ul>
-<h3>NanoClaw (v2.3.0)</h3>
-<ul>
-<li>26 PRs. Fix blind agent-scope prompt, compose inline every instruction source into one project document, wait for configured MCP startup, codex refactor keeps the spec and drops the duplicated composer, runner lease-id claimants + restart-overlap protection + session claims fence.</li>
-</ul>
-<h3>CoPaw (v2.1.1-beta.3)</h3>
-<ul>
-<li>24 PRs + 20 issues. Targeted integration coverage expansion, console unread indicator when session task finishes, token-usage restores legacy model names from colon keys. Bugs: Tauri bundle ships an OpenSSL 3.0.x-era TLS stack, QQ restart loses last chat memory, OpenAI Responses multi-turn fails with 400.</li>
-</ul>
-<h3>Zeroclaw (v0.8.4)</h3>
-<ul>
-<li>13 PRs + 5 issues. <strong>Dense security fixes</strong>: git operations honor allowed roots, AuditLogger advances hash-chain state before the write (poisoning bug), tool error path discards detailed error body, CodeQL ci aligned to v4. Also Mattermost approval prompts, runtime exposes shell profile.</li>
-</ul>
-<h3>NanoBot (v0.3.0)</h3>
-<ul>
-<li>18 PRs. Add AnySearch as a key-optional anonymous-quota web search provider, stabilize Codex prompt cache routing, telegram streaming preview and message attribution, keep gateway event loop responsive.</li>
-</ul>
-<h3>IronClaw (ironclaw-v1.3.0)</h3>
-<ul>
-<li>25 issues + 8 PRs. Restore device-link guidance, webui localization and Notification Center loading shell, agent-loop deferred tool found 15x but never invoked (123s run bug), RFC remote edge workers, retire app.css Tailwind colour-alias compat layer before the WS3b reskin.</li>
-</ul>
-<h3>LobsterAI (2026.8.25)</h3>
-<ul>
-<li>7 PRs. Plan model catalog, artifacts distinguish web vs local-service preview, sidebar login promo fade-out, library background-refresh flicker fix.</li>
-</ul>
-<h3>Moltis (20260824.01)</h3>
-<ul>
-<li>2 PRs. Fastmail MCP OAuth scope registration, Brave search parameter validation.</li>
-</ul>
-<h2>4. Cross-Ecosystem Shared Signals</h2>
-<p><strong>Household edge mesh / opt-in edge workers</strong> is today&#39;s most notable cross-repo consensus: NullClaw, IronClaw, NanoClaw, and Zeroclaw each proposed or implemented &quot;RuntimeAdapter / isolated containers as opt-in household edge workers with signed receipts.&quot; This hints the OpenClaw ecosystem is evolving from a &quot;monolithic agent runtime&quot; toward a &quot;federatable local compute mesh&quot; — a counterpoint to centralized cloud inference, and aligned with the privacy / offline-first narrative.</p>
-<p><strong>Codex cross-source linkage</strong>: OpenClaw&#39;s &quot;Codex Computer Use fails after upgrade&quot; issue mirrors HN&#39;s &quot;OpenAI restores Codex 5-hour limits for ChatGPT Plus&quot; — Codex desktop / computer-use remains an ecosystem focal point.</p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI 开源趋势日报 2026-08-26</title>
-      <link>https://huang-yi-dae.github.io/agents-radar/#2026-08-26/ai-trending</link>
-      <guid isPermaLink="true">https://huang-yi-dae.github.io/agents-radar/#2026-08-26/ai-trending</guid>
-      <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
-      <description>开源趋势日报 2026-08-26 生成时间: 2026-08-26 02:30 (GMT+8) 数据来源: GitHub Trending 页面 + gh search repos 6 个 AI 主题（7 天窗口，自 2026-08-19 起），未调用任何 LLM 本日报由 agents-radar 本地自动化生成，所有摘要/撰写均由执行代理人工完成，未调用任何外部大模型 API。 今日开源趋势概览 开源趋势日报（2026-08-26） 1. GitHub Trending（每日榜） 注：trending 页面当日未暴露「当日 star 增量」字段，下列项目仅按上榜顺序列出，不杜撰数字。 anthropics/claude-plugins-official — Anthropic 官方维护的 Claude Code 插件目录（高质插件官方清单）。 anthropics/claude-plugins-community — Claude Cowork / Claude Code 的社区插件市场。 AgriciDaniel/claude-obsidian — 面向 Obsidian + ...</description>
-      <content:encoded><![CDATA[<h1>开源趋势日报 2026-08-26</h1>
-<blockquote>
-<p>生成时间: 2026-08-26 02:30 (GMT+8)
-数据来源: GitHub Trending 页面 + <code>gh search repos</code> 6 个 AI 主题（7 天窗口，自 2026-08-19 起），未调用任何 LLM
-本日报由 agents-radar 本地自动化生成，所有摘要/撰写均由执行代理人工完成，未调用任何外部大模型 API。</p>
-</blockquote>
-<hr>
-<h2>今日开源趋势概览</h2>
-<h1>开源趋势日报（2026-08-26）</h1>
-<h2>1. GitHub Trending（每日榜）</h2>
-<blockquote>
-<p>注：trending 页面当日未暴露「当日 star 增量」字段，下列项目仅按上榜顺序列出，不杜撰数字。</p>
-</blockquote>
-<ul>
-<li><a href="https://github.com/anthropics/claude-plugins-official">anthropics/claude-plugins-official</a> — Anthropic 官方维护的 Claude Code 插件目录（高质插件官方清单）。</li>
-<li><a href="https://github.com/anthropics/claude-plugins-community">anthropics/claude-plugins-community</a> — Claude Cowork / Claude Code 的社区插件市场。</li>
-<li><a href="https://github.com/AgriciDaniel/claude-obsidian">AgriciDaniel/claude-obsidian</a> — 面向 Obsidian + Claude Code 的自组织 AI 第二大脑。</li>
-<li><a href="https://github.com/multica-ai/andrej-karpathy-skills">multica-ai/andrej-karpathy-skills</a> — 从 Karpathy 方法论提炼的单文件 CLAUDE.md，改善 Claude Code 行为。</li>
-<li><a href="https://github.com/apache/maka">apache/maka</a> — Apache (Incubating) 的本地优先（local-first）AI agent 工作区。</li>
-<li><a href="https://github.com/tinyhumansai/openhuman">tinyhumansai/openhuman</a> — 本地优先的个人 AI 超级智能「大脑」。</li>
-<li><a href="https://github.com/freestylefly/awesome-gpt-image-2">freestylefly/awesome-gpt-image-2</a> — GPT-Image2 工业级提示词引擎与模板库（530+ 案例逆向）。</li>
-<li><a href="https://github.com/TauricResearch/TradingAgents">TauricResearch/TradingAgents</a> — 多智能体 LLM 金融交易框架。</li>
-<li><a href="https://github.com/Shubhamsaboo/awesome-llm-apps">Shubhamsaboo/awesome-llm-apps</a> — 100+ 开源 AI Agent / Agent Skills / RAG 应用。</li>
-<li><a href="https://github.com/basecamp/omarchy">basecamp/omarchy</a> — Basecamp 出品、现代且强主张的 Linux 发行。</li>
-<li><a href="https://github.com/rohitg00/ai-engineering-from-scratch">rohitg00/ai-engineering-from-scratch</a> — 从零学、做、交付 AI 工程。</li>
-<li><a href="https://github.com/marin-community/marin">marin-community/marin</a> — 基础模型研发的开源框架。</li>
-<li><a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a> — 让 AI agent 像「最懒的高级工程师」一样思考。</li>
-<li><a href="https://github.com/openai/codex">openai/codex</a> — OpenAI 轻量终端编码 agent（长期占据 trending）。</li>
-<li><a href="https://github.com/asciimoo/hister">asciimoo/hister</a> — 自建搜索引擎。</li>
-</ul>
-<h2>2. 主题检索信号（7 天窗口，按 star 排序）</h2>
-<table>
-<thead>
-<tr>
-<th>主题</th>
-<th>代表仓库（star）</th>
-<th>信号</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>AI Agent 框架</td>
-<td>hermes-agent (236k)、learn-claude-code (75k)、Agent-Reach (75k)、career-ops (68k)</td>
-<td>agent harness + Claude Code 学习资料热度高</td>
-</tr>
-<tr>
-<td>大模型（LLM）</td>
-<td>ECC (243k)、hermes-agent (236k)、AutoGPT (186k)、ollama (179k)、firecrawl (172k)</td>
-<td>agent harness 性能优化 + 自托管推理（ollama 支持 Kimi-K2.6/GLM-5.2 等）</td>
-</tr>
-<tr>
-<td>RAG 检索增强</td>
-<td>open-webui (149k)、langchain (144k)、awesome-llm-apps (134k)、claude-mem (91k)</td>
-<td>持久化上下文（claude-mem）进入主流视野</td>
-</tr>
-<tr>
-<td>向量数据库</td>
-<td>anything-llm (65k)、meilisearch (59k)、llm-app (58k)、llama_index (51k)、milvus (45k)</td>
-<td>混合检索 / 企业 RAG 管道模板</td>
-</tr>
-<tr>
-<td>LLM 模型</td>
-<td>minimind (55k)、ScrapeGraphAI (29k)、PocketFlow (11k)</td>
-<td>从零训小模型 + 100 行 LLM 框架</td>
-</tr>
-<tr>
-<td>机器学习</td>
-<td>tensorflow (197k)、prompts.chat (167k)、transformers (164k)、LLMs-from-scratch (103k)、pytorch (102k)</td>
-<td>经典 ML 框架长青</td>
-</tr>
-</tbody></table>
-<h2>3. 关键观察</h2>
-<ol>
-<li><strong>Claude Code 插件生态今天集中爆发</strong>：官方目录 <code>claude-plugins-official</code> + 社区市场 <code>claude-plugins-community</code> 同时登上 trending，叠加 <code>claude-obsidian</code>、<code>andrej-karpathy-skills</code>、<code>learn-claude-code</code>，Claude Code 的「插件 / 技能 / 第二大脑」周边工具链是今日最清晰的热点。Anthropic 正把 Claude Code 从「单一 CLI」扩成「可扩展平台」。</li>
-<li><strong>local-first AI workspace 成批上榜</strong>：apache/maka、openhuman、omarchy 指向「本地优先、隐私优先」的 AI 工作区趋势，与 OpenClaw 生态的「家庭边缘网格」方向相互印证。</li>
-<li><strong>agent harness 性能优化是暗线</strong>：ECC（agent harness 性能优化系统，243k）、hermes-agent（236k）在 LLM 与 Agent 双榜登顶，说明社区焦点从「能跑」转向「跑得快、跑得省」。</li>
-</ol>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Open Source Trends 2026-08-26</title>
-      <link>https://huang-yi-dae.github.io/agents-radar/#2026-08-26/ai-trending-en</link>
-      <guid isPermaLink="true">https://huang-yi-dae.github.io/agents-radar/#2026-08-26/ai-trending-en</guid>
-      <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
-      <description>Open-Source Trends Daily Report 2026-08-26 Generated: 2026-08-26 02:30 (GMT+8) Data source: GitHub Trending page + gh search repos across 6 AI topics (7-day window from 2026-08-19). No LLM was used. This digest is produced by the agents-radar local automation. All summaries and writing are done by the executing agent — no external LLM API was called. Open-Source Trends Overview Open-Source Trends Daily Report (2026-08-26) 1. GitHub Trending (daily) Note: the trending page did not expose a &amp;quot;...</description>
-      <content:encoded><![CDATA[<h1>Open-Source Trends Daily Report 2026-08-26</h1>
-<blockquote>
-<p>Generated: 2026-08-26 02:30 (GMT+8)
-Data source: GitHub Trending page + <code>gh search repos</code> across 6 AI topics (7-day window from 2026-08-19). No LLM was used.
-This digest is produced by the agents-radar local automation. All summaries and writing are done by the executing agent — no external LLM API was called.</p>
-</blockquote>
-<hr>
-<h2>Open-Source Trends Overview</h2>
-<h1>Open-Source Trends Daily Report (2026-08-26)</h1>
-<h2>1. GitHub Trending (daily)</h2>
-<blockquote>
-<p>Note: the trending page did not expose a &quot;stars today&quot; field this run, so projects are listed in ranking order without fabricated numbers.</p>
-</blockquote>
-<ul>
-<li><a href="https://github.com/anthropics/claude-plugins-official">anthropics/claude-plugins-official</a> — Anthropic&#39;s officially maintained directory of high-quality Claude Code plugins.</li>
-<li><a href="https://github.com/anthropics/claude-plugins-community">anthropics/claude-plugins-community</a> — Community plugin marketplace for Claude Cowork and Claude Code.</li>
-<li><a href="https://github.com/AgriciDaniel/claude-obsidian">AgriciDaniel/claude-obsidian</a> — Self-organizing AI second brain for Obsidian + Claude Code.</li>
-<li><a href="https://github.com/multica-ai/andrej-karpathy-skills">multica-ai/andrej-karpathy-skills</a> — A single CLAUDE.md derived from Karpathy&#39;s methodology to improve Claude Code behavior.</li>
-<li><a href="https://github.com/apache/maka">apache/maka</a> — Apache (Incubating) local-first AI agent workspace.</li>
-<li><a href="https://github.com/tinyhumansai/openhuman">tinyhumansai/openhuman</a> — Your local-first personal AI super-intelligence &quot;brain.&quot;</li>
-<li><a href="https://github.com/freestylefly/awesome-gpt-image-2">freestylefly/awesome-gpt-image-2</a> — GPT-Image2 industrial prompt engine and template library (530+ reverse-engineered cases).</li>
-<li><a href="https://github.com/TauricResearch/TradingAgents">TauricResearch/TradingAgents</a> — Multi-Agent LLM financial trading framework.</li>
-<li><a href="https://github.com/Shubhamsaboo/awesome-llm-apps">Shubhamsaboo/awesome-llm-apps</a> — 100+ open-source AI Agents, Agent Skills and RAG apps.</li>
-<li><a href="https://github.com/basecamp/omarchy">basecamp/omarchy</a> — Beautiful, modern, opinionated Linux from Basecamp.</li>
-<li><a href="https://github.com/rohitg00/ai-engineering-from-scratch">rohitg00/ai-engineering-from-scratch</a> — Learn it, build it, ship it for others.</li>
-<li><a href="https://github.com/marin-community/marin">marin-community/marin</a> — Open-source framework for foundation-model research and development.</li>
-<li><a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a> — Makes your AI agent think like the laziest senior dev in the room.</li>
-<li><a href="https://github.com/openai/codex">openai/codex</a> — OpenAI&#39;s lightweight terminal coding agent (long-standing trending resident).</li>
-<li><a href="https://github.com/asciimoo/hister">asciimoo/hister</a> — Your own search engine.</li>
-</ul>
-<h2>2. Topic Search Signals (7-day window, sorted by stars)</h2>
-<table>
-<thead>
-<tr>
-<th>Topic</th>
-<th>Representative repos (stars)</th>
-<th>Signal</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>AI Agent frameworks</td>
-<td>hermes-agent (236k), learn-claude-code (75k), Agent-Reach (75k), career-ops (68k)</td>
-<td>agent harness + Claude Code learning material stay hot</td>
-</tr>
-<tr>
-<td>LLM</td>
-<td>ECC (243k), hermes-agent (236k), AutoGPT (186k), ollama (179k), firecrawl (172k)</td>
-<td>agent-harness perf optimization + self-hosted inference (ollama now serves Kimi-K2.6/GLM-5.2)</td>
-</tr>
-<tr>
-<td>RAG</td>
-<td>open-webui (149k), langchain (144k), awesome-llm-apps (134k), claude-mem (91k)</td>
-<td>persistent context (claude-mem) enters mainstream view</td>
-</tr>
-<tr>
-<td>Vector DB</td>
-<td>anything-llm (65k), meilisearch (59k), llm-app (58k), llama_index (51k), milvus (45k)</td>
-<td>hybrid search / enterprise RAG pipeline templates</td>
-</tr>
-<tr>
-<td>LLM models</td>
-<td>minimind (55k), ScrapeGraphAI (29k), PocketFlow (11k)</td>
-<td>train small models from scratch + 100-line LLM frameworks</td>
-</tr>
-<tr>
-<td>Machine Learning</td>
-<td>tensorflow (197k), prompts.chat (167k), transformers (164k), LLMs-from-scratch (103k), pytorch (102k)</td>
-<td>classic ML frameworks remain evergreen</td>
-</tr>
-</tbody></table>
-<h2>3. Key Observations</h2>
-<ol>
-<li><strong>The Claude Code plugin ecosystem erupted today</strong>: the official <code>claude-plugins-official</code> directory and the <code>claude-plugins-community</code> marketplace both hit trending, joined by <code>claude-obsidian</code>, <code>andrej-karpathy-skills</code>, and <code>learn-claude-code</code>. Claude Code&#39;s &quot;plugins / skills / second-brain&quot; toolchain is today&#39;s clearest hotspot — Anthropic is expanding Claude Code from a single CLI into an extensible platform.</li>
-<li><strong>Local-first AI workspaces arrived in a batch</strong>: apache/maka, openhuman, and omarchy point to a &quot;local-first, privacy-first&quot; AI workspace trend, echoing the OpenClaw ecosystem&#39;s &quot;household edge mesh&quot; direction.</li>
-<li><strong>Agent-harness performance optimization is the hidden thread</strong>: ECC (agent harness perf system, 243k) and hermes-agent (236k) top both the LLM and Agent charts, signaling the community&#39;s focus shifting from &quot;can it run&quot; to &quot;does it run fast and cheap.&quot;</li>
 </ol>
 ]]></content:encoded>
     </item>
